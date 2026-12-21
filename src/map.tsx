@@ -74,7 +74,8 @@ const THEMED: [string, string, unknown, unknown, unknown][] = [
   ['runs-part-casing', 'line-color', '#ffffff', '#0b1020', '#1a1033'],
   ['runs-todo-casing', 'line-opacity', 0, 0, ['case', ['get', 'locked'], 0, 0.75]],
   ['runs-todo', 'line-opacity', ['case', ['get', 'locked'], 0.45, 0.7], ['case', ['get', 'locked'], 0.35, 0.7], ['case', ['get', 'locked'], 0.4, 0.95]],
-  ['lifts', 'line-color', unlessLocked(['case', ['get', 'done'], '#0f172a', '#475569']), unlessLocked(['case', ['get', 'done'], '#ffffff', '#9aa6c8'], '#5b6478'), unlessLocked(['case', ['get', 'done'], '#1a1033', '#5b4b8a'])],
+  ['lifts', 'line-color', unlessLocked(['case', ['get', 'done'], '#0f172a', '#475569']), unlessLocked(['case', ['get', 'done'], '#e2e8f0', '#9aa6c8'], '#5b6478'), unlessLocked(['case', ['get', 'done'], '#1a1033', '#5b4b8a'])],
+  ['lifts-done-inner', 'line-color', '#f5b301', '#ffd166', '#ffd23f'],
   ['lift-ends', 'circle-color', '#ffffff', '#0e1630', '#ffd23f'],
   ['lift-ends', 'circle-stroke-color', '#0f172a', '#cfd8ee', '#1a1033'],
   ['labels', 'text-color', unlessLocked(['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', ['==', ['get', 'level'], 'black'], '#111827', ['match', ['get', 'level'], 'blue', '#1e6fd9', 'red', '#e02424', '#111827']]),
@@ -171,7 +172,10 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
       map.addLayer({ id: 'closed', type: 'line', source: 'items', filter: ['all', ['get', 'closed'], ['!', ['get', 'locked']]], paint: { 'line-color': '#ea580c', 'line-width': 2.5, 'line-dasharray': [0.5, 1.5] } });
       // Remontées : traits droits, pointillés si pas encore prises
       map.addLayer({ id: 'lifts', type: 'line', source: 'items', filter: ['==', ['get', 'kind'], 'lift'],
-        paint: { 'line-color': ['case', ['get', 'done'], '#0f172a', '#475569'], 'line-opacity': ['case', ['get', 'locked'], 0.3, ['get', 'done'], 1, 0.75], 'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['get', 'done'], 2, 1.2], 15, ['case', ['get', 'done'], 3.5, 2]], 'line-dasharray': ['case', ['get', 'done'], ['literal', [1, 0]], ['literal', [3, 2]]] } });
+        paint: { 'line-color': ['case', ['get', 'done'], '#0f172a', '#475569'], 'line-opacity': ['case', ['get', 'locked'], 0.3, ['get', 'done'], 1, 0.75], 'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['get', 'done'], 3.2, 1.2], 15, ['case', ['get', 'done'], 6.5, 2]], 'line-dasharray': ['case', ['get', 'done'], ['literal', [1, 0]], ['literal', [3, 2]]] } });
+      // Remontée prise : « rail » à tirets dorés, pour ne pas la confondre avec une piste noire
+      map.addLayer({ id: 'lifts-done-inner', type: 'line', source: 'items', filter: ['all', ['==', ['get', 'kind'], 'lift'], ['get', 'done'], ['!', ['get', 'locked']]],
+        paint: { 'line-color': '#f5b301', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.4, 15, 3], 'line-dasharray': [2, 1.5] } });
       map.addLayer({ id: 'lift-ends', type: 'circle', source: 'lift-ends', minzoom: 13.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 13.5, 2.2, 16, 4.5], 'circle-color': '#ffffff', 'circle-stroke-color': '#0f172a', 'circle-stroke-width': 1.5 } });
       // La Plagne verrouillée : zone « pas encore découverte » sous un brouillard, comme sur la carte d'un jeu.
       // Seul le Vanoise Express (la porte d'entrée) reste visible et doré.
@@ -206,7 +210,7 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
       applyTheme(map, themeRef.current);
       map.on('click', (e: MapMouseEvent) => {
         const pad = 14;
-        const feats = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['runs-todo', 'runs-done', 'runs-part', 'lifts'] });
+        const feats = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['runs-todo', 'runs-done', 'runs-part', 'lifts', 'lifts-done-inner'] });
         let id: string | null = null;
         if (feats.length) {
           // l'élément le plus proche du doigt
