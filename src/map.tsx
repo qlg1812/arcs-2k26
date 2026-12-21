@@ -76,7 +76,7 @@ export function homeCenter(index: DomainIndex): [number, number] {
 }
 // Couleurs de la carte selon le thème : [calque, propriété, clair, sombre, jeu vidéo]
 const GREY = '#9ca3af';
-const unlessLocked = (expr: any, grey = GREY): any => ['case', ['get', 'locked'], grey, expr];
+const unlessLocked = (expr: any, grey = GREY): any => ['case', ['==', ['get', 'locked'], true], grey, expr];
 const THEMED: [string, string, unknown, unknown, unknown][] = [
   ['bg', 'background-color', '#f4f7fb', '#0e1630', '#eef0ff'],
   ['hill', 'hillshade-shadow-color', '#5f7390', '#050814', '#7a6ad8'],
@@ -126,7 +126,7 @@ function partialGeoJSON(index: DomainIndex) {
   if (c) for (const [id, v] of c.entries()) {
     if (v.complete || !v.covered) continue;
     const it = index.byId.get(id); if (!it) continue;
-    for (const piece of coveredPieces(it, v.covered)) features.push({ type: 'Feature', properties: { id, level: it.level }, geometry: { type: 'LineString', coordinates: piece } });
+    for (const piece of coveredPieces(it, v.covered)) features.push({ type: 'Feature', properties: { id, level: it.level, locked: false }, geometry: { type: 'LineString', coordinates: piece } });
   }
   return { type: 'FeatureCollection' as const, features };
 }
