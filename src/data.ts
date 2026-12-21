@@ -36,7 +36,7 @@ export interface Domain {
 // edges : [from, to, secondes, ref élément | null, mètres, dénivelé négatif]
 export interface Graph { nodes: Coord[]; edges: [number, number, number, string | null, number, number][] }
 
-export const LEVEL_COLORS: Record<Level, string> = { green: '#18c964', blue: '#3fa9ff', red: '#ff4d6d', black: '#e8e8f0' };
+export const LEVEL_COLORS: Record<Level, string> = { green: '#1f9d4c', blue: '#1e6fd9', red: '#e02424', black: '#111827' };
 export const LEVEL_NAMES: Record<Level, string> = { green: 'Verte', blue: 'Bleue', red: 'Rouge', black: 'Noire' };
 export const LEVELS: Level[] = ['green', 'blue', 'red', 'black'];
 

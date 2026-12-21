@@ -20,7 +20,7 @@ export function Me({ index, stats }: { index: DomainIndex; stats: Stats }) {
         <div class="grow">
           <input class="name-input" value={p.name} onChange={(e) => setProfile({ name: (e.target as HTMLInputElement).value.slice(0, 20) || p.name })} />
           <div class="muted">Niveau {lv.level} · {lv.title}</div>
-          <Bar pct={(100 * lv.into) / lv.need} color="#ffd166" />
+          <Bar pct={(100 * lv.into) / lv.need} color="#f59e0b" />
           <div class="muted tiny">{fmtNum(stats.xp)} XP · encore {fmtNum(lv.need - lv.into)} XP pour le niveau {lv.level + 1}</div>
         </div>
       </div>

@@ -15,8 +15,8 @@ export default defineConfig({
         name: 'Arcs 2k26',
         short_name: 'Arcs 2k26',
         description: 'Remplis le domaine Paradiski piste après piste.',
-        theme_color: '#0b1020',
-        background_color: '#0b1020',
+        theme_color: '#ffffff',
+        background_color: '#f3f6fa',
         display: 'standalone',
         orientation: 'portrait',
         icons: [

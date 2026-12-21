@@ -4,7 +4,7 @@ import { loadData } from './data';
 import { Router, type Route } from './routing';
 import { state, tab, selectedId, toast, createProfile, addLog, showToast, closedSet, markBadgesSeen, type Tab } from './store';
 import { computeStats, buildBadges, levelFromXp, xpFor, type Badge } from './game';
-import { DomainMap, type MapApi } from './map';
+import { DomainMap, homeCenter, HOME_ZOOM, type MapApi } from './map';
 import { useGeolocation } from './geo';
 import { ItemSheet } from './ui/ItemSheet';
 import { RoutePanel, type RouteState } from './ui/RoutePanel';
@@ -124,6 +124,7 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
       {t === 'map' && !routeOpen && !selectedId.value && (
         <div class="fabs">
           {onItem && <button class="fab wide" onClick={() => { addLog([onItem.id]); showToast(`${onItem.name} cochée !`, xpFor(onItem)); }}>📍 Sur <b>{onItem.name}</b> ? ✓</button>}
+          <button class="fab" onClick={() => { const [lng, lat] = homeCenter(index); api.current?.flyTo(lng, lat, HOME_ZOOM); }} aria-label="Retour à Transarc">🏠</button>
           <button class={`fab ${gpsOn ? 'on' : ''}`} onClick={() => { if (gpsOn && fix) api.current?.flyTo(fix.lng, fix.lat); else setGpsOn(true); }} aria-label="Ma position">◎</button>
           <button class="fab primary" onClick={() => { setRs({ from: rs.from, to: null, picking: rs.from ? 'to' : 'from' }); setRouteOpen(true); }} aria-label="Itinéraire">🧭</button>
         </div>

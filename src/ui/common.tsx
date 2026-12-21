@@ -2,12 +2,12 @@ import type { ComponentChildren } from 'preact';
 import type { Item, Level } from '../data';
 import { LEVEL_COLORS, LEVEL_NAMES } from '../data';
 
-export function Ring({ pct, size = 56, stroke = 6, color = '#5ad1ff', children }: { pct: number; size?: number; stroke?: number; color?: string; children?: ComponentChildren }) {
+export function Ring({ pct, size = 56, stroke = 6, color = '#1e6fd9', children }: { pct: number; size?: number; stroke?: number; color?: string; children?: ComponentChildren }) {
   const r = (size - stroke) / 2; const c = 2 * Math.PI * r;
   return (
     <div class="ring" style={{ width: size, height: size }}>
       <svg width={size} height={size}>
-        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(255,255,255,.12)" stroke-width={stroke} fill="none" />
+        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(15,23,42,.08)" stroke-width={stroke} fill="none" />
         <circle cx={size / 2} cy={size / 2} r={r} stroke={color} stroke-width={stroke} fill="none" stroke-linecap="round"
           stroke-dasharray={`${(c * Math.min(100, pct)) / 100} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} style={{ transition: 'stroke-dasharray .6s ease' }} />
       </svg>
@@ -15,7 +15,7 @@ export function Ring({ pct, size = 56, stroke = 6, color = '#5ad1ff', children }
     </div>
   );
 }
-export function Bar({ pct, color = '#5ad1ff' }: { pct: number; color?: string }) {
+export function Bar({ pct, color = '#1e6fd9' }: { pct: number; color?: string }) {
   return <div class="bar"><div style={{ width: `${Math.min(100, pct)}%`, background: color }} /></div>;
 }
 export function LevelDot({ level }: { level: Level | null }) {

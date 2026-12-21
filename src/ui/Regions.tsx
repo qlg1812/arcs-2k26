@@ -52,7 +52,7 @@ export function Regions({ index, stats }: { index: DomainIndex; stats: Stats }) 
   return (
     <div class="page">
       <div class="hero">
-        <Ring pct={stats.arcs.pct} size={120} stroke={10} color="#5ad1ff"><div><b class="xl">{stats.arcs.pct.toFixed(1)}%</b><div class="muted small">Les Arcs</div></div></Ring>
+        <Ring pct={stats.arcs.pct} size={120} stroke={10} color="#1e6fd9"><div><b class="xl">{stats.arcs.pct.toFixed(1)}%</b><div class="muted small">Les Arcs</div></div></Ring>
         <div>
           <div class="muted">Domaine Les Arcs / Peisey-Vallandry</div>
           <div class="big-num">{stats.arcs.done}<span class="muted">/{stats.arcs.total}</span></div>
