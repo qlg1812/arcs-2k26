@@ -31,7 +31,10 @@ drop policy if exists "mise à jour" on public.players;
 drop policy if exists "lecture du groupe" on public.players;
 create policy "lecture du groupe" on public.players for select to anon, authenticated using (true);
 
-revoke insert, update, delete on public.players from anon, authenticated;
+-- Droits explicites : on retire tout (y compris TRUNCATE, qui contourne la sécurité ligne à ligne) puis on
+-- n'accorde que la lecture. Les droits par défaut d'un projet Supabase varient selon sa date de création.
+revoke all on public.players from anon, authenticated;
+grant select on public.players to anon, authenticated;
 revoke all on public.player_keys from anon, authenticated;
 
 create or replace function public.save_player(
