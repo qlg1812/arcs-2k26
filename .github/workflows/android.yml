@@ -28,7 +28,10 @@ jobs:
         run: |
           if [ -z "${{ secrets.ANDROID_KEYSTORE_B64 }}" ]; then echo "::error::Secret ANDROID_KEYSTORE_B64 manquant (voir README)"; exit 1; fi
           # tolère espaces / retours à la ligne ajoutés au copier-coller (téléphone)
-          printf '%s' "${{ secrets.ANDROID_KEYSTORE_B64 }}" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$RUNNER_TEMP/arcs2k26.keystore" || { echo "::error::ANDROID_KEYSTORE_B64 illisible : recolle le texte complet"; exit 1; }
+          CLEAN=$(printf '%s' "${{ secrets.ANDROID_KEYSTORE_B64 }}" | tr -cd 'A-Za-z0-9+/=')
+          # diagnostic sans révéler la clé : longueur attendue 3516 caractères
+          echo "Longueur du secret nettoyé : ${#CLEAN} caractères (attendu : 3516)"
+          printf '%s' "$CLEAN" | base64 -d > "$RUNNER_TEMP/arcs2k26.keystore" || { echo "::error::ANDROID_KEYSTORE_B64 illisible (${#CLEAN} caractères au lieu de 3516) : recolle le texte complet"; exit 1; }
           # empreinte de la clé attendue (même clé qu'avant : mises à jour par-dessus l'ancienne version)
           echo "b69381e2dc2d9a440059b37814be281632c6337522e9cf9524bdee629042953e  $RUNNER_TEMP/arcs2k26.keystore" | sha256sum -c - || { echo "::error::Clé de signature différente de celle attendue : recolle ANDROID_KEYSTORE_B64"; exit 1; }
       - name: Gradle assembleRelease
