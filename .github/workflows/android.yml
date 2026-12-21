@@ -24,8 +24,15 @@ jobs:
       - run: npx cap sync android
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
+      - name: Clé de signature (secret)
+        run: |
+          if [ -z "${{ secrets.ANDROID_KEYSTORE_B64 }}" ]; then echo "::error::Secret ANDROID_KEYSTORE_B64 manquant (voir README)"; exit 1; fi
+          echo "${{ secrets.ANDROID_KEYSTORE_B64 }}" | base64 -d > "$RUNNER_TEMP/arcs2k26.keystore"
       - name: Gradle assembleRelease
         working-directory: android
+        env:
+          ANDROID_KEYSTORE_FILE: ${{ runner.temp }}/arcs2k26.keystore
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: chmod +x gradlew && ./gradlew assembleRelease --no-daemon
       - name: Renommer l'APK
         run: cp android/app/build/outputs/apk/release/app-release.apk arcs-2k26.apk

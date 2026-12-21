@@ -22,14 +22,17 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    // Clé de signature fixe (commitée volontairement : dépôt privé, appli perso installée à la main).
-    // Elle permet d'installer les nouvelles versions PAR-DESSUS l'ancienne sans perdre la progression.
+    // Clé de signature fixe, fournie par la CI (secret ANDROID_KEYSTORE_B64) ou en local
+    // via android/app/arcs2k26.keystore (non versionné). Même clé à chaque build : les mises à
+    // jour s'installent PAR-DESSUS l'ancienne version sans perdre la progression.
+    def ksFile = file(System.getenv('ANDROID_KEYSTORE_FILE') ?: 'arcs2k26.keystore')
+    def ksPass = System.getenv('ANDROID_KEYSTORE_PASSWORD') ?: ''
     signingConfigs {
         arcs {
-            storeFile file('arcs2k26.keystore')
-            storePassword 'arcs2k26'
+            storeFile ksFile
+            storePassword ksPass
             keyAlias 'arcs2k26'
-            keyPassword 'arcs2k26'
+            keyPassword ksPass
         }
     }
     buildTypes {

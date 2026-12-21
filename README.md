@@ -15,10 +15,10 @@ Le domaine **Les Arcs / Peisey-Vallandry** en mode jeu vidéo : chaque piste et 
 
 ## Installer
 - **Android (APK)** : onglet *Releases* du dépôt → `apk-latest` → `arcs-2k26.apk`. Ouvre-le sur le téléphone et autorise l'installation. Les mises à jour s'installent par-dessus sans perdre la progression.
-- **iPhone, et Android sans APK** : ouvre l'URL de la web app dans Safari (ou Chrome), puis *Partager → Sur l'écran d'accueil*. Elle fonctionne ensuite hors ligne.
+- **iPhone, et Android sans APK** : ouvre **https://qlg1812.github.io/arcs-2k26/** dans Safari (ou Chrome), puis *Partager → Sur l'écran d'accueil*. Elle fonctionne ensuite hors ligne.
 
 ## Données et vérification
-L'**officiel fait foi** : la liste du plan interactif officiel Paradiski, recoupée avec lesarcs.com et la-plagne.com. Les tracés GPS viennent d'OpenStreetMap (ODbL). Voir le **[rapport de vérification](docs/VERIFICATION.md)**.
+L'**officiel fait foi** : la liste du plan interactif officiel Paradiski, recoupée avec lesarcs.com et la-plagne.com. Les tracés GPS viennent d'OpenStreetMap (ODbL). Voir le **[rapport de vérification](docs/VERIFICATION.md)**. Les copies brutes des sources officielles ne sont pas publiées : voir [data/official/README.md](data/official/README.md) pour les retélécharger.
 
 ```
 npm run data:osm -- <dossier des exports OpenSkiMap>   # extrait Paradiski des exports mondiaux
@@ -34,5 +34,9 @@ npm run dev        # http://localhost:5173
 npm test           # tests (dont totaux officiels et itinéraires)
 npm run build && npx cap sync android   # APK : voir .github/workflows/android.yml
 ```
+
+**Signature de l'APK** : la clé n'est pas dans le dépôt. La CI la lit dans les secrets GitHub `ANDROID_KEYSTORE_B64` (fichier `.keystore` encodé en base64) et `ANDROID_KEYSTORE_PASSWORD`. En local, poser le fichier dans `android/app/arcs2k26.keystore` et exporter `ANDROID_KEYSTORE_PASSWORD`.
+
+Carte : © contributeurs OpenStreetMap (ODbL), via OpenSkiMap. Relief : Terrarium / AWS Open Data.
 
 Arcs 2k26 n'est pas une application officielle des stations. Itinéraires indicatifs : le balisage et les pisteurs priment toujours.
