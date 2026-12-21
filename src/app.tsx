@@ -58,7 +58,7 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
   const [newBadge, setNewBadge] = useState<Badge | null>(null);
   useEffect(() => startLive(index), [index]);
   const avoid = useMemo(() => new Set([...closedSet.value, ...liveClosed()]), [closedSet.value, live.value]);
-  const homeNode = useMemo(() => { const ch = index.domain.items.find((i) => i.kind === 'lift' && i.name === 'Charmettoger'); return ch ? router.entryOf(ch.id) : null; }, [router]);
+  const homeNode = useMemo(() => { const ch = index.domain.items.find((i) => i.kind === 'lift' && i.name === 'Transarc 1'); return ch ? router.entryOf(ch.id) : null; }, [router]);
 
   // Itinéraire recalculé quand départ/arrivée/couleurs/fermetures changent
   const route: Route | null = useMemo(() => {
@@ -97,7 +97,7 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
     const it = index.byId.get(id)!; selectedId.value = null;
     let from = rs.from;
     if (fix) { const n = router.nearestNode(fix.lng, fix.lat); if (n) from = { label: 'Ma position', node: n.node }; }
-    else if (!from && homeNode != null) from = { label: '🏠 Charmettoger (Archeboc)', node: homeNode };
+    else if (!from && homeNode != null) from = { label: "🏠 Jardin d'enfants · Transarc", node: homeNode };
     setRs({ from, to: { label: it.name, ref: id }, picking: from ? null : 'from' }); setRouteOpen(true);
   };
 

@@ -26,7 +26,7 @@ export function RoutePanel({ index, router, rs, setRs, route, me, onClose, homeN
     const ref = router.nodeRef(n.node); const name = ref ? index.byId.get(ref)?.name ?? index.connectorById.get(ref)?.name : null;
     setRs({ ...rs, from: { label: `Ma position${name ? ` (${name})` : ''}`, node: n.node }, picking: rs.to ? null : 'to' });
   };
-  const useHome = () => homeNode != null && setRs({ ...rs, from: { label: '🏠 Charmettoger (Archeboc)', node: homeNode }, picking: rs.to ? null : 'to' });
+  const useHome = () => homeNode != null && setRs({ ...rs, from: { label: "🏠 Jardin d'enfants · Transarc", node: homeNode }, picking: rs.to ? null : 'to' });
   const doneAll = () => {
     if (!route) return;
     const ids = route.steps.filter((s) => s.kind !== 'connector').map((s) => s.ref);

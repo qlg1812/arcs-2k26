@@ -114,9 +114,9 @@ p('- **Remontée « Jardin Alpin » (Arc 1800)** : non reliée au reste du rése
 p('- **Homonymes** : « Maitaz » (Arc 1800 et Peisey) et « Aiguille Rouge » (noire à Arc 2000, rouge à Villaroger) sont distinguées par secteur, comme sur la liste officielle.');
 p('- **Altitudes / longueurs** : celles de la liste officielle quand elles existent ; sinon calculées à partir du relief OSM.');
 p();
-p('## 6. Logement : Archeboc');
+p('## 6. Point de départ : Transarc');
 p();
-p('« Archeboc » n\'apparaît dans **aucune source officielle** (ni lesarcs.com, ni le plan des pistes, ni OpenStreetMap). Les annonces d\'hébergement (Snowtrex, Ski-Planet, Travelski) situent la résidence Archeboc dans le **village de Charmettoger, à Arc 1800**, desservi par le télésiège officiel « Charmettoger » (secteur Arc 1800). Le point de départ « 🏠 Logement » des itinéraires est donc le **départ du télésiège Charmettoger** — **à confirmer sur place**.');
+p('Le groupe loge à Archeboc (Arc 1800) et **choisit lui-même** son point de départ : le **jardin d\'enfants du front de neige d\'Arc 1800, à côté du départ de la télécabine Transarc**. Le point « 🏠 » des itinéraires est donc le **départ de la télécabine officielle « Transarc 1 »** (secteur Arc 1800, départ 1707 m, arrivée 2108 m), qui est aussi la remontée de base du groupe. Le jardin d\'enfants lui-même n\'a pas de tracé dans les données officielles (zone « Espace ESF 1800 » sans géométrie) : il n\'est pas cochable comme piste, seule sa position de départ sert de repère.');
 p();
 p('## 7. Ce qui n\'est PAS garanti');
 p();

@@ -291,7 +291,7 @@ const meta = {
     official: 'Plan interactif officiel Paradiski (Lumiplan) — lumiplay.link, relevé du 2026-12-21 ; recoupé avec lesarcs.com et la-plagne.com',
     geometry: '© contributeurs OpenStreetMap (ODbL), via OpenSkiMap — export du 2026-12-21',
   },
-  home: { name: 'Charmettoger (Archeboc)', note: 'À confirmer : résidence Archeboc, village de Charmettoger, Arc 1800' },
+  home: { name: "Jardin d'enfants · Transarc (Arc 1800)", lift: 'Transarc 1', note: "Point de départ choisi par le groupe : front de neige d'Arc 1800, au jardin d'enfants à côté du départ de la télécabine Transarc 1" },
   liveStatus: { url: 'https://lumiplay.link/interactive-map/v1/map/49e0e3f9-d0a6-40c1-858e-6afeca4e7b75/dynamicPoiData?lang=fr' },
 };
 // Enveloppe convexe (légèrement élargie) de chaque région, pour l'affichage des zones sur la carte
