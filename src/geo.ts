@@ -13,7 +13,7 @@ export function useGeolocation(enabled: boolean) {
     let stop = () => {};
     let cancelled = false;
     const onPos = (p: { coords: GeolocationCoordinates | { latitude: number; longitude: number; accuracy: number; altitude: number | null }; timestamp: number }) =>
-      setFix({ lng: p.coords.longitude, lat: p.coords.latitude, acc: p.coords.accuracy, alt: p.coords.altitude ?? null, t: p.timestamp });
+      { setFix({ lng: p.coords.longitude, lat: p.coords.latitude, acc: p.coords.accuracy, alt: p.coords.altitude ?? null, t: p.timestamp }); setError(null); };
     const onErr = (e: { message?: string }) => setError(e?.message || 'Position indisponible');
     (async () => {
       try {

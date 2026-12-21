@@ -1,8 +1,15 @@
 // État local persistant (localStorage) : profil, journal des pistes faites, amis, préférences.
 import { signal, computed, effect } from '@preact/signals';
-import type { Level } from './data';
+import type { DomainIndex, Level } from './data';
+import { CoverageTracker } from './coverage';
 
-export interface LogEntry { id: string; t: number }
+// p : portion parcourue (indices de tronçons, cf. coverage.ts) ; absent = piste entière.
+// src : 'gps' si enregistrée automatiquement par la trace.
+export interface LogEntry { id: string; t: number; p?: string; src?: 'gps' | 'manual' }
+export type Theme = 'light' | 'dark';
+export interface Prefs { theme: Theme; autoTrack: boolean }
+// Trace GPS du jour : [lng, lat, altitude | null, temps ms, précision m]
+export type TrackPoint = [number, number, number | null, number, number];
 export interface Friend { id: string; name: string; emoji: string; color: string; done: string[]; xp: number; updated: number; source: 'qr' | 'online' }
 export interface Profile { id: string; name: string; emoji: string; color: string; allowed: Level[] }
 export interface State {
@@ -13,6 +20,8 @@ export interface State {
   friends: Record<string, Friend>;
   challengesDone: Record<string, number>; // id défi -> date
   seenBadges: string[];
+  prefs?: Prefs;
+  track?: { day: string; pts: TrackPoint[] };
 }
 
 const KEY = 'arcs2k26:v1';
@@ -31,7 +40,22 @@ effect(() => { localStorage.setItem(KEY, JSON.stringify(state.value)); });
 
 export const update = (fn: (s: State) => State) => { state.value = fn(state.value); };
 
-export const doneSet = computed(() => new Set(state.value.log.map((l) => l.id)));
+export const prefs = computed<Prefs>(() => ({ theme: 'light', autoTrack: false, ...state.value.prefs }));
+export function setPrefs(p: Partial<Prefs>) { update((s) => ({ ...s, prefs: { ...prefs.value, ...p } })); }
+
+// Index du domaine (fixé au chargement) : nécessaire pour calculer la couverture des pistes.
+export const domainIndex = signal<DomainIndex | null>(null);
+export const coverage = computed(() => {
+  const idx = domainIndex.value; if (!idx) return null;
+  const c = new CoverageTracker(idx);
+  for (const e of [...state.value.log].sort((a, b) => a.t - b.t)) if (idx.byId.has(e.id)) c.add(e.id, e.p);
+  return c;
+});
+/** Éléments terminés (pistes couvertes à 80 % ou plus, remontées prises). */
+export const doneSet = computed(() => {
+  const c = coverage.value; if (!c) return new Set(state.value.log.filter((l) => !l.p).map((l) => l.id));
+  return new Set([...c.entries()].filter(([, v]) => v.complete).map(([k]) => k));
+});
 export const closedSet = computed(() => new Set(state.value.closed));
 
 export function createProfile(name: string, emoji: string, color: string) {
@@ -40,8 +64,15 @@ export function createProfile(name: string, emoji: string, color: string) {
 export function setProfile(p: Partial<Profile>) {
   update((s) => ({ ...s, profile: { ...s.profile!, ...p } }));
 }
-export function addLog(ids: string[], t = Date.now()) {
-  update((s) => ({ ...s, log: [...s.log, ...ids.map((id, k) => ({ id, t: t + k }))] }));
+export function addLog(ids: string[], t = Date.now(), extra: { p?: string; src?: 'gps' | 'manual' } = {}) {
+  update((s) => ({ ...s, log: [...s.log, ...ids.map((id, k) => ({ id, t: t + k, ...(extra.p ? { p: extra.p } : {}), ...(extra.src ? { src: extra.src } : {}) }))] }));
+}
+export function appendTrack(pts: TrackPoint[], day: string) {
+  update((s) => {
+    const cur = s.track && s.track.day === day ? s.track.pts : [];
+    const all = cur.concat(pts);
+    return { ...s, track: { day, pts: all.length > 20000 ? all.slice(-20000) : all } };
+  });
 }
 export function undoLast(id: string) {
   update((s) => {
@@ -49,6 +80,9 @@ export function undoLast(id: string) {
     if (idx < 0) return s;
     const log = s.log.slice(); log.splice(idx, 1); return { ...s, log };
   });
+}
+export function clearItem(id: string) {
+  update((s) => ({ ...s, log: s.log.filter((l) => l.id !== id) }));
 }
 export function toggleClosed(id: string) {
   update((s) => ({ ...s, closed: s.closed.includes(id) ? s.closed.filter((x) => x !== id) : [...s.closed, id] }));

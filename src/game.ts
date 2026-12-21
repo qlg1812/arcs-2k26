@@ -1,6 +1,7 @@
 // Règles du jeu : XP, niveaux, progression par région, statistiques journalières, badges et défis.
 import type { DomainIndex, Item, Level } from './data';
 import type { LogEntry } from './store';
+import { CoverageTracker, credit } from './coverage';
 
 const RUN_XP: Record<Level, number> = { green: 10, blue: 20, red: 35, black: 50 };
 const SMALL_LIFTS = new Set(['MAGIC_CARPET', 'ROPE_TOW']);
@@ -28,9 +29,10 @@ export function levelFromXp(xp: number) {
 export const dayKey = (t: number) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 export interface RegionProgress { id: string; done: number; total: number; runsDone: number; runs: number; liftsDone: number; lifts: number; pct: number }
-export interface DayStats { day: string; runs: number; lifts: number; drop: number; km: number; xp: number; regions: Set<string>; newItems: number; items: string[] }
+export interface DayStats { day: string; portions: number; runs: number; lifts: number; drop: number; km: number; xp: number; regions: Set<string>; newItems: number; items: string[] }
 export interface Stats {
   xp: number; done: Set<string>;
+  partial: Map<string, number>; // pistes commencées mais pas terminées : id -> fraction couverte
   regions: Map<string, RegionProgress>;
   arcs: { done: number; total: number; pct: number };
   plagne: { done: number; total: number; pct: number; unlocked: boolean };
@@ -40,42 +42,53 @@ export interface Stats {
 }
 
 export function computeStats(index: DomainIndex, log: LogEntry[]): Stats {
-  const seen = new Set<string>();
+  const cov = new CoverageTracker(index);
   let xp = 0, totalDrop = 0, totalKm = 0;
   const days = new Map<string, DayStats>();
   for (const e of [...log].sort((a, b) => a.t - b.t)) {
     const it = index.byId.get(e.id); if (!it) continue;
-    const first = !seen.has(e.id); seen.add(e.id);
-    const gain = first ? xpFor(it) : REPEAT_XP; xp += gain;
+    const { entryFrac, before, after } = cov.add(e.id, e.p);
+    // XP au prorata de la partie nouvellement couverte ; sinon petit bonus de « re-descente »
+    const fresh = credit(after) - credit(before);
+    const gain = fresh > 0 ? Math.round(xpFor(it) * fresh) : entryFrac >= 0.5 ? REPEAT_XP : 1;
+    xp += gain;
     const k = dayKey(e.t);
-    if (!days.has(k)) days.set(k, { day: k, runs: 0, lifts: 0, drop: 0, km: 0, xp: 0, regions: new Set(), newItems: 0, items: [] });
-    const d = days.get(k)!; d.xp += gain; d.regions.add(it.region); d.items.push(it.id); if (first) d.newItems++;
+    if (!days.has(k)) days.set(k, { day: k, portions: 0, runs: 0, lifts: 0, drop: 0, km: 0, xp: 0, regions: new Set(), newItems: 0, items: [] });
+    const d = days.get(k)!; d.xp += gain; d.regions.add(it.region);
+    // une portion d'au moins la moitié compte comme une descente (défis, historique)
+    if (entryFrac >= 0.5) d.items.push(it.id);
+    if (credit(before) < 1 && credit(after) >= 1) d.newItems++;
     if (it.kind === 'run') {
-      d.runs++; const drop = (it.top ?? 0) - (it.bottom ?? 0); d.drop += drop; totalDrop += drop;
-      d.km += (it.length ?? 0) / 1000; totalKm += (it.length ?? 0) / 1000;
+      if (entryFrac >= 0.5) d.runs++; else d.portions++;
+      const drop = ((it.top ?? 0) - (it.bottom ?? 0)) * entryFrac; d.drop += drop; totalDrop += drop;
+      const km = ((it.length ?? 0) / 1000) * entryFrac; d.km += km; totalKm += km;
     } else d.lifts++;
   }
+  const seen = new Set<string>(); const partial = new Map<string, number>();
+  for (const [id, c] of cov.entries()) { if (c.complete) seen.add(id); else if (c.frac > 0) partial.set(id, c.frac); }
   const regions = new Map<string, RegionProgress>();
-  const agg = { arcs: { done: 0, total: 0 }, plagne: { done: 0, total: 0 } };
+  const agg = { arcs: { done: 0, total: 0, credit: 0 }, plagne: { done: 0, total: 0, credit: 0 } };
   const byLevel = { green: { done: 0, total: 0 }, blue: { done: 0, total: 0 }, red: { done: 0, total: 0 }, black: { done: 0, total: 0 } } as Stats['byLevel'];
   for (const r of index.domain.regions) {
     const list = index.itemsByRegion.get(r.id)!;
     const p: RegionProgress = { id: r.id, done: 0, total: list.length, runsDone: 0, runs: 0, liftsDone: 0, lifts: 0, pct: 0 };
+    let creditSum = 0;
     for (const it of list) {
       const ok = seen.has(it.id);
+      creditSum += ok ? 1 : credit(partial.get(it.id) ?? 0);
       if (it.kind === 'run') { p.runs++; if (ok) p.runsDone++; if (r.resort === 'arcs') { byLevel[it.level!].total++; if (ok) byLevel[it.level!].done++; } } else { p.lifts++; if (ok) p.liftsDone++; }
       if (ok) p.done++;
     }
-    p.pct = p.total ? (100 * p.done) / p.total : 0;
+    p.pct = p.total ? (100 * creditSum) / p.total : 0;
     regions.set(r.id, p);
-    agg[r.resort].done += p.done; agg[r.resort].total += p.total;
+    agg[r.resort].done += p.done; agg[r.resort].total += p.total; agg[r.resort].credit += creditSum;
   }
-  const pct = (a: { done: number; total: number }) => (a.total ? (100 * a.done) / a.total : 0);
+  const pct = (a: { credit: number; total: number }) => (a.total ? (100 * a.credit) / a.total : 0);
   const plagneUnlocked = agg.plagne.done > 0 || [...seen].some((id) => /vanoise express/i.test(index.byId.get(id)?.name ?? ''));
   return {
-    xp, done: seen, regions,
-    arcs: { ...agg.arcs, pct: pct(agg.arcs) },
-    plagne: { ...agg.plagne, pct: pct(agg.plagne), unlocked: plagneUnlocked },
+    xp, done: seen, partial, regions,
+    arcs: { done: agg.arcs.done, total: agg.arcs.total, pct: pct(agg.arcs) },
+    plagne: { done: agg.plagne.done, total: agg.plagne.total, pct: pct(agg.plagne), unlocked: plagneUnlocked },
     days: [...days.values()].sort((a, b) => (a.day < b.day ? 1 : -1)),
     totalDrop, totalKm, byLevel,
   };

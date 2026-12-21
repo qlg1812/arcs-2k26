@@ -7,7 +7,7 @@ export function Ring({ pct, size = 56, stroke = 6, color = '#1e6fd9', children }
   return (
     <div class="ring" style={{ width: size, height: size }}>
       <svg width={size} height={size}>
-        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(15,23,42,.08)" stroke-width={stroke} fill="none" />
+        <circle cx={size / 2} cy={size / 2} r={r} stroke="rgba(127,140,160,.2)" stroke-width={stroke} fill="none" />
         <circle cx={size / 2} cy={size / 2} r={r} stroke={color} stroke-width={stroke} fill="none" stroke-linecap="round"
           stroke-dasharray={`${(c * Math.min(100, pct)) / 100} ${c}`} transform={`rotate(-90 ${size / 2} ${size / 2})`} style={{ transition: 'stroke-dasharray .6s ease' }} />
       </svg>

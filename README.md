@@ -9,6 +9,9 @@ Le domaine **Les Arcs / Peisey-Vallandry** en mode jeu vidéo : chaque piste et 
 - **Défis** : un défi du jour, le même pour tout le groupe, et des défis de secteur.
 - **Itinéraires A → B** : départ depuis ta position GPS, le logement ou un point touché sur la carte. Arrivée sur une piste ou une remontée touchée. Tu coches les **couleurs autorisées**.
 - **État officiel des pistes en direct**, quand il y a du réseau : les pistes fermées sont évitées par les itinéraires.
+- **Enregistrement automatique** (activable dans *Moi*) : la trace GPS reconnaît toute seule les remontées prises et les pistes descendues, même en partie. Dans l'APK, ça marche écran éteint (notification permanente). Sur iPhone / navigateur, seulement appli ouverte.
+- **Portions de pistes** : une piste compte comme faite quand 80 % de son dénivelé a été parcouru, en une ou plusieurs fois. Saisie manuelle possible (Haut / Milieu / Bas).
+- **Thème clair ou sombre** au choix.
 - **GPS** : propose de cocher la piste sur laquelle tu te trouves.
 - **Stats et historique** jour par jour : descentes, dénivelé, km.
 - **Groupe** : classement par **QR code**, sans réseau, ou **en ligne** via Supabase ([docs/SUPABASE.md](docs/SUPABASE.md)).

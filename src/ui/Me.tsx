@@ -3,7 +3,8 @@ import type { DomainIndex } from '../data';
 import { LEVELS, LEVEL_COLORS } from '../data';
 import type { Stats } from '../game';
 import { levelFromXp } from '../game';
-import { state, setProfile, exportBackup, importBackup, showToast } from '../store';
+import { state, setProfile, exportBackup, importBackup, showToast, prefs, setPrefs } from '../store';
+import { backgroundCapable } from '../autotrack';
 import { Bar, fmtNum } from './common';
 
 export const EMOJIS = ['⛷️', '🏂', '🦊', '🐻', '🦅', '🐐', '🐧', '🦌', '🐺', '🦄', '🤖', '👽'];
@@ -27,6 +28,27 @@ export function Me({ index, stats }: { index: DomainIndex; stats: Stats }) {
       <div class="row gap wrap">{EMOJIS.map((e) => <button class={`chip ${p.emoji === e ? 'on' : ''}`} onClick={() => setProfile({ emoji: e })}>{e}</button>)}</div>
       <div class="row gap wrap" style={{ marginTop: 8 }}>{COLORS.map((c) => <button class={`swatch ${p.color === c ? 'on' : ''}`} style={{ background: c }} onClick={() => setProfile({ color: c })} />)}</div>
 
+      <h2>⚙️ Réglages</h2>
+      <div class="card">
+        <div class="row gap"><div class="grow"><div class="card-title">Thème</div><div class="muted small">Clair façon plan des pistes, ou sombre.</div></div>
+          <div class="seg">
+            <button class={prefs.value.theme === 'light' ? 'on' : ''} onClick={() => setPrefs({ theme: 'light' })}>☀️ Clair</button>
+            <button class={prefs.value.theme === 'dark' ? 'on' : ''} onClick={() => setPrefs({ theme: 'dark' })}>🌙 Sombre</button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <label class="row gap switch-row">
+          <div class="grow"><div class="card-title">📡 Enregistrement automatique</div>
+            <div class="muted small">Les pistes (même en partie) et les remontées s'ajoutent toutes seules d'après ta trace GPS.</div></div>
+          <input type="checkbox" class="switch" checked={prefs.value.autoTrack} onChange={(e) => setPrefs({ autoTrack: (e.target as HTMLInputElement).checked })} />
+        </label>
+        {prefs.value.autoTrack && <p class="hint" style={{ marginTop: 10 }}>{backgroundCapable
+          ? 'Fonctionne écran éteint, téléphone dans la poche : une notification « Arcs 2k26 enregistre tes pistes » reste affichée tant que c\'est actif. Choisis « Toujours autoriser » pour la localisation et, sur Samsung, mets l\'appli en « Non restreinte » (Paramètres › Applis › Arcs 2k26 › Batterie) pour qu\'elle ne soit pas coupée.'
+          : 'Sur iPhone et dans le navigateur, l\'enregistrement ne marche que tant que l\'appli reste ouverte à l\'écran. Pense à cocher à la main ce qui manque.'}</p>}
+        <p class="muted tiny" style={{ marginTop: 8 }}>Une piste compte comme faite quand 80 % de son dénivelé a été parcouru, en une ou plusieurs fois. La trace reste sur ton téléphone.</p>
+      </div>
+
       <h2>📊 Ma saison</h2>
       <div class="facts">
         <div><b>{fmtNum(stats.totalDrop)} m</b><span>dénivelé</span></div>
@@ -44,7 +66,7 @@ export function Me({ index, stats }: { index: DomainIndex; stats: Stats }) {
         <details class="card day">
           <summary class="row gap">
             <div class="grow"><b>{new Date(d.day + 'T12:00').toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</b>
-              <div class="muted small">{d.runs} descentes · {d.lifts} remontées · {fmtNum(d.drop)} m · {d.newItems} nouveautés</div></div>
+              <div class="muted small">{d.runs} descentes{d.portions ? ` + ${d.portions} portions` : ''} · {d.lifts} remontées · {fmtNum(d.drop)} m · {d.newItems} nouveautés</div></div>
             <span class="pill small">+{fmtNum(d.xp)} XP</span>
           </summary>
           <ol class="day-list">{d.items.map((id) => { const it = index.byId.get(id); return it ? <li><span class="dot" style={{ background: it.level ? LEVEL_COLORS[it.level] : '#fff' }} /> {it.kind === 'lift' ? '⤴️ ' : ''}{it.name}</li> : null; })}</ol>

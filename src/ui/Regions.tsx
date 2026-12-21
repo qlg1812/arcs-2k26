@@ -3,7 +3,7 @@ import { useState } from 'preact/hooks';
 import type { DomainIndex } from '../data';
 import type { Stats } from '../game';
 import { xpFor } from '../game';
-import { addLog, undoLast, selectedId, tab, focusRegion, showToast } from '../store';
+import { addLog, clearItem, selectedId, tab, focusRegion, showToast } from '../store';
 import { Ring, Bar, ItemIcon, itemSubtitle } from './common';
 
 export function Regions({ index, stats }: { index: DomainIndex; stats: Stats }) {
@@ -30,10 +30,10 @@ export function Regions({ index, stats }: { index: DomainIndex; stats: Stats }) 
             </div>
             <ul class="checklist">
               {items.map((it) => {
-                const done = stats.done.has(it.id);
+                const done = stats.done.has(it.id); const part = stats.partial.get(it.id);
                 return (
                   <li class={done ? 'done' : ''}>
-                    <button class="check" aria-label="Cocher" onClick={() => { if (done) undoLast(it.id); else { addLog([it.id]); showToast(`${it.name} débloquée !`, xpFor(it)); } }}>{done ? '✓' : ''}</button>
+                    <button class={`check ${part ? 'part' : ''}`} aria-label="Cocher" onClick={() => { if (done) { if (confirm(`Décocher ${it.name} ?`)) clearItem(it.id); } else { addLog([it.id]); showToast(`${it.name} débloquée !`, xpFor(it)); } }}>{done ? '✓' : part ? `${Math.round(part * 100)}` : ''}</button>
                     <ItemIcon item={it} />
                     <div class="grow" onClick={() => { if (it.lines.length) { selectedId.value = it.id; tab.value = 'map'; } }}>
                       <div>{it.name}</div><div class="muted small">{itemSubtitle(it)}</div>

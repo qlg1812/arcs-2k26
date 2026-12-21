@@ -269,6 +269,22 @@ const simplify = (line, tol = 6) => { // Douglas-Peucker en XY
   return line.filter((_, i) => keep[i]);
 };
 const toCoords = (line) => simplify(line).map((p) => { const [lng, lat] = toLL(p); return [round(lng), round(lat), p[2] != null ? Math.round(p[2]) : null]; });
+// Altitudes manquantes : certains points OSM ont une altitude 0 (inconnue) et les tracés officiels
+// sans altitudes de référence n'en ont aucune. Le point le plus bas du domaine étant à ~800 m, toute
+// altitude < 500 m est considérée inconnue, puis comblée par interpolation le long du tracé.
+function fillZ(line) {
+  const z = line.map((p) => (p[2] != null && p[2] >= 500 ? p[2] : null));
+  const known = z.map((v, i) => (v != null ? i : -1)).filter((i) => i >= 0);
+  if (!known.length) return line.map((p) => [p[0], p[1], null]);
+  return line.map((p, i) => {
+    if (z[i] != null) return [p[0], p[1], z[i]];
+    const prev = [...known].reverse().find((k) => k < i), next = known.find((k) => k > i);
+    if (prev == null) return [p[0], p[1], z[next]];
+    if (next == null) return [p[0], p[1], z[prev]];
+    return [p[0], p[1], z[prev] + ((z[next] - z[prev]) * (i - prev)) / (next - prev)];
+  });
+}
+for (const it of items) it.lines = it.lines.map(fillZ);
 const outItems = items.map((it) => {
   const zs = it.lines.flat().map((p) => p[2]).filter((z) => z != null);
   return {

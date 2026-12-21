@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { DomainIndex, Graph } from './data';
 import { loadData } from './data';
 import { Router, type Route } from './routing';
-import { state, tab, selectedId, toast, createProfile, addLog, showToast, closedSet, markBadgesSeen, type Tab } from './store';
+import { state, tab, selectedId, toast, createProfile, addLog, showToast, closedSet, markBadgesSeen, domainIndex, prefs, type Tab } from './store';
+import { useAutoTrack } from './autotrack';
 import { computeStats, buildBadges, levelFromXp, xpFor, type Badge } from './game';
 import { DomainMap, homeCenter, HOME_ZOOM, type MapApi } from './map';
 import { useGeolocation } from './geo';
@@ -18,7 +19,8 @@ import { startLive, live, liveClosed } from './live';
 export function App() {
   const [data, setData] = useState<{ index: DomainIndex; graph: Graph } | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  useEffect(() => { loadData().then(setData).catch((e) => setErr(String(e))); }, []);
+  useEffect(() => { loadData().then((d) => { domainIndex.value = d.index; setData(d); }).catch((e) => setErr(String(e))); }, []);
+  useEffect(() => { document.documentElement.dataset.theme = prefs.value.theme; document.querySelector('meta[name=theme-color]')?.setAttribute('content', prefs.value.theme === 'dark' ? '#0b1020' : '#ffffff'); }, [prefs.value.theme]);
   if (err) return <div class="splash"><p>Impossible de charger les données : {err}</p></div>;
   if (!data) return <div class="splash"><div class="logo">ARCS<span>2K26</span></div><p class="muted">Préparation du domaine…</p></div>;
   if (!state.value.profile) return <Onboarding />;
@@ -51,7 +53,10 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
   const lv = levelFromXp(stats.xp);
   const api = useRef<MapApi | null>(null);
   const [gpsOn, setGpsOn] = useState(false);
-  const { fix, error: gpsError } = useGeolocation(gpsOn);
+  const auto = useAutoTrack(index, prefs.value.autoTrack);
+  const manual = useGeolocation(gpsOn && !prefs.value.autoTrack);
+  const fix = prefs.value.autoTrack ? auto.fix : manual.fix;
+  const gpsError = prefs.value.autoTrack ? auto.error : manual.error;
   const [routeOpen, setRouteOpen] = useState(false);
   const [rs, setRs] = useState<RouteState>({ from: null, to: null, picking: null });
   const [showFriends, setShowFriends] = useState(false);
@@ -77,7 +82,7 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
 
   // Suggestion GPS : « tu es sur … ? »
   const onItem = useMemo(() => {
-    if (!fix || fix.acc > 60) return null;
+    if (!fix || fix.acc > 60 || prefs.value.autoTrack) return null;
     const n = router.nearestNode(fix.lng, fix.lat, { maxMeters: 35 }); if (!n) return null;
     const ref = router.nodeRef(n.node); return ref ? index.byId.get(ref) ?? null : null;
   }, [fix]);
@@ -106,13 +111,13 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
 
   return (
     <div class="app">
-      <DomainMap index={index} route={route} liveStatus={live.value?.status} me={fix} pick={pick} plagneUnlocked={stats.plagne.unlocked} friendsDone={friendsDone} onReady={(a) => (api.current = a)} />
+      <DomainMap index={index} theme={prefs.value.theme} route={route} liveStatus={live.value?.status} me={fix} pick={pick} plagneUnlocked={stats.plagne.unlocked} friendsDone={friendsDone} onReady={(a) => (api.current = a)} />
 
       <header class="hud">
         <div class="hud-card" onClick={() => (tab.value = 'regions')}>
           <Ring pct={stats.arcs.pct} size={46} stroke={5}><b class="small">{Math.floor(stats.arcs.pct)}%</b></Ring>
           <div class="grow">
-            <div class="hud-title">ARCS <span>2K26</span></div>
+            <div class="hud-title">ARCS <span>2K26</span>{prefs.value.autoTrack && <span class="rec" title="Enregistrement GPS actif">● REC{auto.count ? ` · ${auto.count}` : ''}</span>}</div>
             <div class="xpbar"><div style={{ width: `${(100 * lv.into) / lv.need}%` }} /></div>
             <div class="muted tiny">Niv. {lv.level} · {lv.title} · {stats.xp.toLocaleString('fr')} XP</div>
           </div>
@@ -125,11 +130,11 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
         <div class="fabs">
           {onItem && <button class="fab wide" onClick={() => { addLog([onItem.id]); showToast(`${onItem.name} cochée !`, xpFor(onItem)); }}>📍 Sur <b>{onItem.name}</b> ? ✓</button>}
           <button class="fab" onClick={() => { const [lng, lat] = homeCenter(index); api.current?.flyTo(lng, lat, HOME_ZOOM); }} aria-label="Retour à Transarc">🏠</button>
-          <button class={`fab ${gpsOn ? 'on' : ''}`} onClick={() => { if (gpsOn && fix) api.current?.flyTo(fix.lng, fix.lat); else setGpsOn(true); }} aria-label="Ma position">◎</button>
+          <button class={`fab ${gpsOn || prefs.value.autoTrack ? 'on' : ''}`} onClick={() => { if ((gpsOn || prefs.value.autoTrack) && fix) api.current?.flyTo(fix.lng, fix.lat); else setGpsOn(true); }} aria-label="Ma position">◎</button>
           <button class="fab primary" onClick={() => { setRs({ from: rs.from, to: null, picking: rs.from ? 'to' : 'from' }); setRouteOpen(true); }} aria-label="Itinéraire">🧭</button>
         </div>
       )}
-      {gpsOn && gpsError && t === 'map' && <div class="gps-err">{gpsError}</div>}
+      {(gpsOn || prefs.value.autoTrack) && gpsError && t === 'map' && <div class="gps-err">{gpsError}</div>}
 
       {t === 'map' && routeOpen && <RoutePanel index={index} router={router} rs={rs} setRs={setRs} route={route} me={fix} homeNode={homeNode} onClose={() => { setRouteOpen(false); setRs({ ...rs, to: null, picking: null }); }} />}
       {t === 'map' && !routeOpen && <ItemSheet index={index} onGo={openRouteTo} plagneUnlocked={stats.plagne.unlocked} />}
