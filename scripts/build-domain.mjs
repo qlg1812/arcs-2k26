@@ -73,6 +73,23 @@ for (const r of REGIONS) {
   const list = items.filter((i) => i.region === r.id);
   if (list.filter((i) => i.unreliableGeoref).length > list.length / 2) for (const i of list) { i.geoPath = []; i.geoXY = []; i.unreliableGeoref = true; }
 }
+// Tracés officiels aberrants : un tracé recalé loin de son secteur (ex. « Mont Blanc » d'Arc 1600 dont un tronçon
+// tombait à Montchavin) est écarté. Référence robuste : médiane des tracés du secteur.
+const median = (a) => { const b = [...a].sort((x, y) => x - y); return b.length ? b[Math.floor(b.length / 2)] : 0; };
+for (const r of REGIONS) {
+  const list = items.filter((i) => i.region === r.id);
+  const cens = list.flatMap((i) => i.geoXY.map((l) => [l.reduce((a, p) => a + p[0], 0) / l.length, l.reduce((a, p) => a + p[1], 0) / l.length]));
+  if (cens.length < 5) continue;
+  const mx = median(cens.map((c) => c[0])), my = median(cens.map((c) => c[1]));
+  const spread = median(cens.map((c) => Math.hypot(c[0] - mx, c[1] - my)));
+  const lim = Math.max(2500, 4 * spread);
+  for (const it of list) {
+    const keep = it.geoXY.map((l) => { const cx = l.reduce((a, p) => a + p[0], 0) / l.length, cy = l.reduce((a, p) => a + p[1], 0) / l.length; return Math.hypot(cx - mx, cy - my) <= lim; });
+    if (keep.every(Boolean)) continue;
+    console.log(`tracé officiel écarté (hors secteur ${r.id}) : ${it.officialName} — ${keep.filter((k) => !k).length} tronçon(s)`);
+    it.geoXY = it.geoXY.filter((_, k) => keep[k]); it.geoPath = it.geoPath.filter((_, k) => keep[k]);
+  }
+}
 // Le Vanoise Express est compté deux fois dans la liste officielle (une ligne par cabine) : on le fusionne.
 const vePeisey = items.find((i) => norm(i.officialName) === 'VANOISE EXPRESS PEISEY');
 const veMontchavin = items.find((i) => norm(i.officialName) === 'VANOISE EXPRESS MONTCHAVIN');
@@ -115,7 +132,11 @@ function considerAll(cands, kindItems) {
       let cost, why;
       if (ns === 'exact' || ns === 'close') {
         // même nom : on tolère l'imprécision du calage, mais on départage les homonymes par la distance
-        if (hasPath(it)) { const d = meanDistTo(c.xy, it.geoXY); if (d > 600) continue; cost = d + (ns === 'close' ? 30 : 0); }
+        if (hasPath(it)) {
+          // homonymes dans un autre secteur (ex. « Mont Blanc » à Arc 1600 et à Montchavin) : le tronçon doit être dans le secteur
+          if (!inRegion(it, c)) continue;
+          const d = meanDistTo(c.xy, it.geoXY); if (d > 600) continue; cost = d + (ns === 'close' ? 30 : 0);
+        }
         else {
           const cen = regionCentroid[it.region];
           if (cen) { const p = c.xy[Math.floor(c.xy.length / 2)]; const dc = Math.hypot(p[0] - cen[0], p[1] - cen[1]); if (dc > regionRadius[it.region] * 1.2) continue; cost = 300 + dc / 20; }
@@ -140,6 +161,11 @@ function considerAll(cands, kindItems) {
   }
 }
 const regionCentroid = {}, regionRadius = {};
+function inRegion(it, c) {
+  const cen = regionCentroid[it.region]; if (!cen) return true;
+  const p = c.xy[Math.floor(c.xy.length / 2)];
+  return Math.hypot(p[0] - cen[0], p[1] - cen[1]) <= regionRadius[it.region] * 1.2 + 500;
+}
 for (const r of REGIONS) {
   const pts = items.filter((i) => i.region === r.id).flatMap((i) => i.geoXY.flat());
   if (pts.length < 20) { regionCentroid[r.id] = null; continue; } // pas de calage fiable pour ce secteur

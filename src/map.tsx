@@ -11,7 +11,7 @@ import { doneSet, closedSet, selectedId, focusRegion, coverage, type Theme } fro
 import { coveredPieces } from './coverage';
 import type { Route } from './routing';
 
-export interface MapApi { map: MLMap; flyTo: (lng: number, lat: number, zoom?: number) => void; fitItem: (id: string) => void; fitRoute: (r: Route) => void }
+export interface MapApi { map: MLMap; flyTo: (lng: number, lat: number, zoom?: number) => void; home: () => void; fitItem: (id: string) => void; fitRoute: (r: Route) => void }
 
 interface Props {
   index: DomainIndex;
@@ -34,7 +34,7 @@ function itemsGeoJSON(index: DomainIndex, done: Set<string>, closed: Set<string>
     features: index.domain.items.filter((i) => i.lines.length).map((i) => ({
       type: 'Feature' as const,
       id: hashId(i.id),
-      properties: { id: i.id, kind: i.kind, level: i.level ?? 'lift', name: i.name, done: done.has(i.id), closed: closed.has(i.id) || liveSt?.get(i.id) === 'closed' || liveSt?.get(i.id) === 'off', open: liveSt?.get(i.id) === 'open', locked: i.resort === 'plagne' && !plagneUnlocked, friend: !!friends?.has(i.id) && !done.has(i.id) },
+      properties: { id: i.id, kind: i.kind, level: i.level ?? 'lift', name: i.name, done: done.has(i.id), closed: closed.has(i.id) || liveSt?.get(i.id) === 'closed' || liveSt?.get(i.id) === 'off', open: liveSt?.get(i.id) === 'open', locked: i.resort === 'plagne' && !plagneUnlocked, gate: /vanoise express/i.test(i.name), friend: !!friends?.has(i.id) && !done.has(i.id) },
       geometry: { type: 'MultiLineString' as const, coordinates: i.lines.map((l) => l.map((c) => [c[0], c[1]])) },
     })),
   };
@@ -48,6 +48,9 @@ function regionsGeoJSON(index: DomainIndex) {
 // Centre de départ : la télécabine Transarc 1 (remontée de base du groupe, Arc 1800).
 export const HOME_LIFT = 'Transarc 1';
 export const HOME_ZOOM = 14.2;
+// Orientation « plan des pistes » : vue depuis la vallée de l'Isère, Arc 1800 en bas, Arc 2000 en haut à gauche,
+// comme sur le plan officiel des Arcs (et la capture fournie par le groupe).
+export const HOME_BEARING = 110;
 export function homeCenter(index: DomainIndex): [number, number] {
   const t = index.domain.items.find((i) => i.kind === 'lift' && i.name === HOME_LIFT);
   const pts = t?.lines.flat() ?? [];
@@ -58,32 +61,49 @@ export function homeCenter(index: DomainIndex): [number, number] {
   const [a, b] = ends;
   return [a[0] * 0.78 + b[0] * 0.22, a[1] * 0.78 + b[1] * 0.22];
 }
-// Couleurs de la carte selon le thème : [calque, propriété, clair, sombre]
-const THEMED: [string, string, unknown, unknown][] = [
-  ['bg', 'background-color', '#f4f7fb', '#0e1630'],
-  ['hill', 'hillshade-shadow-color', '#5f7390', '#050814'],
-  ['hill', 'hillshade-highlight-color', '#ffffff', '#3a4a7a'],
-  ['hill', 'hillshade-accent-color', '#9fb1c9', '#101a3a'],
-  ['runs-done-glow', 'line-color', '#ffffff', '#0b1020'],
-  ['runs-part-casing', 'line-color', '#ffffff', '#0b1020'],
-  ['lifts', 'line-color', ['case', ['get', 'done'], '#0f172a', '#475569'], ['case', ['get', 'done'], '#ffffff', '#9aa6c8']],
-  ['lift-ends', 'circle-color', '#ffffff', '#0e1630'],
-  ['lift-ends', 'circle-stroke-color', '#0f172a', '#cfd8ee'],
-  ['labels', 'text-color', ['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', ['==', ['get', 'level'], 'black'], '#111827', ['match', ['get', 'level'], 'blue', '#1e6fd9', 'red', '#e02424', '#111827']],
-                       ['case', ['==', ['get', 'kind'], 'lift'], '#ffffff', ['match', ['get', 'level'], 'green', '#4ade80', 'blue', '#60a5fa', 'red', '#f87171', '#e5e7eb']]],
-  ['labels', 'text-halo-color', '#ffffff', '#0b1020'],
-  ['region-labels', 'text-color', '#334155', '#c7d2fe'],
-  ['region-labels', 'text-halo-color', '#ffffff', '#0b1020'],
-  ['home-label', 'text-halo-color', '#ffffff', '#0b1020'],
-  ['route-casing', 'line-color', '#ffffff', '#000000'],
-  ['runs-todo', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark')],
-  ['runs-done', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark')],
-  ['runs-part', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark')],
+// Couleurs de la carte selon le thème : [calque, propriété, clair, sombre, jeu vidéo]
+const GREY = '#9ca3af';
+const unlessLocked = (expr: any, grey = GREY): any => ['case', ['get', 'locked'], grey, expr];
+const THEMED: [string, string, unknown, unknown, unknown][] = [
+  ['bg', 'background-color', '#f4f7fb', '#0e1630', '#eef0ff'],
+  ['hill', 'hillshade-shadow-color', '#5f7390', '#050814', '#7a6ad8'],
+  ['hill', 'hillshade-highlight-color', '#ffffff', '#3a4a7a', '#ffffff'],
+  ['hill', 'hillshade-accent-color', '#9fb1c9', '#101a3a', '#b7adf5'],
+  ['hill', 'hillshade-exaggeration', 0.7, 0.7, 0.75],
+  ['runs-done-glow', 'line-color', '#ffffff', '#0b1020', '#1a1033'],
+  ['runs-part-casing', 'line-color', '#ffffff', '#0b1020', '#1a1033'],
+  ['runs-todo-casing', 'line-opacity', 0, 0, ['case', ['get', 'locked'], 0, 0.75]],
+  ['runs-todo', 'line-opacity', ['case', ['get', 'locked'], 0.45, 0.7], ['case', ['get', 'locked'], 0.35, 0.7], ['case', ['get', 'locked'], 0.4, 0.95]],
+  ['lifts', 'line-color', unlessLocked(['case', ['get', 'done'], '#0f172a', '#475569']), unlessLocked(['case', ['get', 'done'], '#ffffff', '#9aa6c8'], '#5b6478'), unlessLocked(['case', ['get', 'done'], '#1a1033', '#5b4b8a'])],
+  ['lift-ends', 'circle-color', '#ffffff', '#0e1630', '#ffd23f'],
+  ['lift-ends', 'circle-stroke-color', '#0f172a', '#cfd8ee', '#1a1033'],
+  ['labels', 'text-color', unlessLocked(['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', ['==', ['get', 'level'], 'black'], '#111827', ['match', ['get', 'level'], 'blue', '#1e6fd9', 'red', '#e02424', '#111827']]),
+                       unlessLocked(['case', ['==', ['get', 'kind'], 'lift'], '#ffffff', ['match', ['get', 'level'], 'green', '#4ade80', 'blue', '#60a5fa', 'red', '#f87171', '#e5e7eb']]),
+                       '#ffffff'],
+  ['labels', 'text-halo-color', '#ffffff', '#0b1020', unlessLocked(['case', ['==', ['get', 'kind'], 'lift'], '#1a1033', ['match', ['get', 'level'], 'green', '#0f7a3a', 'blue', '#1554b8', 'red', '#b3121f', '#1a1033']], '#4b5563')],
+  ['region-labels', 'text-color', '#334155', '#c7d2fe', '#ffffff'],
+  ['region-labels', 'text-halo-color', '#ffffff', '#0b1020', '#1a1033'],
+  ['home-label', 'text-halo-color', '#ffffff', '#0b1020', '#ffffff'],
+  ['route-casing', 'line-color', '#ffffff', '#000000', '#1a1033'],
+  // mode jeu : pistes à découvrir en couleurs pâles (« pas encore peintes »), pistes faites en couleurs vives
+  ['runs-todo', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark'), unlessLocked(['match', ['get', 'level'], 'green', '#9be8b8', 'blue', '#9cc4ff', 'red', '#ffa3b3', 'black', '#8c84a8', '#f59e0b'])],
+  ['runs-done', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark'), levelColorExprFor('game')],
+  ['runs-part', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark'), levelColorExprFor('game')],
+  ['fog', 'fill-color', '#e2e8f0', '#1b2240', '#2a1f55'],
+  ['fog-edge', 'line-color', '#94a3b8', '#56608a', '#ffd23f'],
+  ['fog-label', 'text-color', '#475569', '#c7d2fe', '#ffd23f'],
+  ['fog-label', 'text-halo-color', '#ffffff', '#0b1020', '#1a1033'],
 ];
-// en sombre, les noires sont dessinées en gris clair pour rester visibles
-function levelColorExprFor(theme: Theme): any { return ['match', ['get', 'level'], 'green', LEVEL_COLORS.green, 'blue', theme === 'dark' ? '#3fa9ff' : LEVEL_COLORS.blue, 'red', theme === 'dark' ? '#ff4d6d' : LEVEL_COLORS.red, 'black', theme === 'dark' ? '#e8e8f0' : LEVEL_COLORS.black, '#f59e0b']; }
+// en sombre, les noires sont dessinées en gris clair pour rester visibles ; La Plagne verrouillée est grise.
+function levelColorExprFor(theme: Theme): any {
+  const pal = theme === 'game'
+    ? { green: '#2bd96b', blue: '#2f8bff', red: '#ff3b5c', black: '#2a2340' }
+    : { green: LEVEL_COLORS.green, blue: theme === 'dark' ? '#3fa9ff' : LEVEL_COLORS.blue, red: theme === 'dark' ? '#ff4d6d' : LEVEL_COLORS.red, black: theme === 'dark' ? '#e8e8f0' : LEVEL_COLORS.black };
+  return unlessLocked(['match', ['get', 'level'], 'green', pal.green, 'blue', pal.blue, 'red', pal.red, 'black', pal.black, '#f59e0b'], theme === 'dark' ? '#5b6478' : GREY);
+}
 function applyTheme(map: MLMap, theme: Theme) {
-  for (const [layer, prop, light, dark] of THEMED) if (map.getLayer(layer)) map.setPaintProperty(layer, prop as any, theme === 'dark' ? dark : light);
+  const k = theme === 'dark' ? 3 : theme === 'game' ? 4 : 2;
+  for (const row of THEMED) if (map.getLayer(row[0])) map.setPaintProperty(row[0], row[1] as any, row[k]);
 }
 function partialGeoJSON(index: DomainIndex) {
   const c = coverage.value; const features: any[] = [];
@@ -109,7 +129,7 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
     const map = new maplibregl.Map({
       container: el.current!,
       attributionControl: false,
-      center: homeCenter(index), zoom: HOME_ZOOM, minZoom: 10.5, maxZoom: 17.5, pitch: 0,
+      center: homeCenter(index), zoom: HOME_ZOOM, bearing: HOME_BEARING, minZoom: 10.5, maxZoom: 17.5, pitch: 0,
       maxBounds: [[6.55, 45.40], [7.0, 45.68]],
       style: {
         version: 8,
@@ -131,11 +151,12 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
       map.addSource('lift-ends', { type: 'geojson', data: { type: 'FeatureCollection', features: index.domain.items.filter((i) => i.kind === 'lift' && i.lines.length).flatMap((i) => { const l = i.lines[0]; return [l[0], l[l.length - 1]].map((c) => ({ type: 'Feature' as const, properties: {}, geometry: { type: 'Point' as const, coordinates: [c[0], c[1]] } })); }) } });
       map.addSource('route', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addSource('me', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-      // La Plagne verrouillée : simple voile gris
-      map.addLayer({ id: 'region-fill', type: 'fill', source: 'regions', filter: ['==', ['get', 'resort'], 'plagne'], paint: { 'fill-color': '#94a3b8', 'fill-opacity': plagneUnlocked ? 0 : 0.12 } });
+      // Contour sombre des pistes à découvrir (mode jeu vidéo uniquement)
+      map.addLayer({ id: 'runs-todo-casing', type: 'line', source: 'items', filter: ['all', ['==', ['get', 'kind'], 'run'], ['!', ['get', 'done']]], layout: { 'line-cap': 'round', 'line-join': 'round' },
+        paint: { 'line-color': '#1a1033', 'line-opacity': 0, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.6, 14, 4.2, 16, 6.5] } });
       // Pistes non faites : fines et ternes (le « brouillard »)
       map.addLayer({ id: 'runs-todo', type: 'line', source: 'items', filter: ['all', ['==', ['get', 'kind'], 'run'], ['!', ['get', 'done']]], layout: { 'line-cap': 'round', 'line-join': 'round' },
-        paint: { 'line-color': levelColorExpr, 'line-opacity': ['case', ['get', 'locked'], 0.25, 0.7], 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.3, 14, 2.4, 16, 4] } });
+        paint: { 'line-color': levelColorExpr, 'line-opacity': ['case', ['get', 'locked'], 0.45, 0.7], 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.3, 14, 2.4, 16, 4] } });
       map.addLayer({ id: 'runs-friend', type: 'line', source: 'items', filter: ['all', ['==', ['get', 'kind'], 'run'], ['get', 'friend']], layout: { 'line-cap': 'round' },
         paint: { 'line-color': '#f59e0b', 'line-opacity': 0.8, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 15, 2.5], 'line-dasharray': [1, 2] } });
       // Pistes faites : halo + trait vif
@@ -147,18 +168,31 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
       map.addSource('partial', { type: 'geojson', data: partialGeoJSON(index) });
       map.addLayer({ id: 'runs-part-casing', type: 'line', source: 'partial', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 4.5, 14, 7.5, 16, 11] } });
       map.addLayer({ id: 'runs-part', type: 'line', source: 'partial', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': levelColorExpr, 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 2.6, 14, 4.5, 16, 7] } });
-      map.addLayer({ id: 'closed', type: 'line', source: 'items', filter: ['get', 'closed'], paint: { 'line-color': '#ea580c', 'line-width': 2.5, 'line-dasharray': [0.5, 1.5] } });
+      map.addLayer({ id: 'closed', type: 'line', source: 'items', filter: ['all', ['get', 'closed'], ['!', ['get', 'locked']]], paint: { 'line-color': '#ea580c', 'line-width': 2.5, 'line-dasharray': [0.5, 1.5] } });
       // Remontées : traits droits, pointillés si pas encore prises
       map.addLayer({ id: 'lifts', type: 'line', source: 'items', filter: ['==', ['get', 'kind'], 'lift'],
         paint: { 'line-color': ['case', ['get', 'done'], '#0f172a', '#475569'], 'line-opacity': ['case', ['get', 'locked'], 0.3, ['get', 'done'], 1, 0.75], 'line-width': ['interpolate', ['linear'], ['zoom'], 11, ['case', ['get', 'done'], 2, 1.2], 15, ['case', ['get', 'done'], 3.5, 2]], 'line-dasharray': ['case', ['get', 'done'], ['literal', [1, 0]], ['literal', [3, 2]]] } });
       map.addLayer({ id: 'lift-ends', type: 'circle', source: 'lift-ends', minzoom: 13.5, paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 13.5, 2.2, 16, 4.5], 'circle-color': '#ffffff', 'circle-stroke-color': '#0f172a', 'circle-stroke-width': 1.5 } });
+      // La Plagne verrouillée : zone « pas encore découverte » sous un brouillard, comme sur la carte d'un jeu.
+      // Seul le Vanoise Express (la porte d'entrée) reste visible et doré.
+      map.addSource('fog', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addSource('fog-label', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      map.addLayer({ id: 'fog', type: 'fill', source: 'fog', paint: { 'fill-color': '#e2e8f0', 'fill-opacity': plagneUnlocked ? 0 : 0.78, 'fill-opacity-transition': { duration: 1500 } } });
+      map.addLayer({ id: 'fog-edge', type: 'line', source: 'fog', paint: { 'line-color': '#94a3b8', 'line-width': 2, 'line-dasharray': [2, 2], 'line-opacity': plagneUnlocked ? 0 : 0.9, 'line-opacity-transition': { duration: 1500 } } });
+      map.addLayer({ id: 'gate-glow', type: 'line', source: 'items', filter: ['all', ['get', 'locked'], ['==', ['get', 'gate'], true]], layout: { 'line-cap': 'round' }, paint: { 'line-color': '#ffd23f', 'line-width': 9, 'line-opacity': 0.55, 'line-blur': 3 } });
+      map.addLayer({ id: 'gate', type: 'line', source: 'items', filter: ['all', ['get', 'locked'], ['==', ['get', 'gate'], true]], paint: { 'line-color': '#b45309', 'line-width': 3, 'line-dasharray': [2, 1] } });
+      map.addLayer({ id: 'fog-label', type: 'symbol', source: 'fog-label', layout: { 'text-field': 'LA PLAGNE · ZONE BONUS\nVerrouillée : prends le\nVanoise Express pour l\'ouvrir', 'text-font': ['Noto Sans Medium'], 'text-size': ['interpolate', ['linear'], ['zoom'], 10.5, 12, 13, 15], 'text-letter-spacing': 0.04, 'text-max-width': 30, 'text-allow-overlap': true }, paint: { 'text-color': '#475569', 'text-halo-color': '#ffffff', 'text-halo-width': 2.2, 'text-opacity': plagneUnlocked ? 0 : 1, 'text-opacity-transition': { duration: 1500 } } });
+      fetch(`${base}data/plagne-fog.json`).then((r) => r.json()).then((f) => {
+        (map.getSource('fog') as GeoJSONSource).setData(f.fog);
+        (map.getSource('fog-label') as GeoJSONSource).setData({ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: f.label } });
+      }).catch(() => { /* hors ligne au premier lancement : pas de brouillard */ });
       map.addLayer({ id: 'selected', type: 'line', source: 'items', filter: ['==', ['get', 'id'], ''], layout: { 'line-cap': 'round' }, paint: { 'line-color': '#f59e0b', 'line-width': 12, 'line-opacity': 0.45 } });
       map.addLayer({ id: 'route-casing', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffffff', 'line-width': 10, 'line-opacity': 1 } });
       map.addLayer({ id: 'route', type: 'line', source: 'route', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#7c3aed', 'line-width': 5.5, 'line-dasharray': [1.5, 1] } });
       map.addLayer({ id: 'labels', type: 'symbol', source: 'items', minzoom: 13.6, layout: { 'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': ['Noto Sans Medium'], 'text-size': ['interpolate', ['linear'], ['zoom'], 13.6, 11, 16, 13], 'text-max-angle': 30, 'symbol-spacing': 350, 'text-padding': 6 },
-        paint: { 'text-color': ['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', levelColorExpr], 'text-halo-color': '#ffffff', 'text-halo-width': 2, 'text-opacity': ['case', ['get', 'locked'], 0.45, 1] } });
-      map.addSource('region-centers', { type: 'geojson', data: { type: 'FeatureCollection', features: index.domain.regions.filter((r) => r.center).map((r) => ({ type: 'Feature', properties: { name: r.name, color: r.color }, geometry: { type: 'Point', coordinates: r.center! } })) } });
-      map.addLayer({ id: 'region-labels', type: 'symbol', source: 'region-centers', maxzoom: 13.6, layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': ['Noto Sans Medium'], 'text-size': 13, 'text-letter-spacing': 0.12 }, paint: { 'text-color': '#334155', 'text-halo-color': '#ffffff', 'text-halo-width': 2.2 } });
+        paint: { 'text-color': ['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', levelColorExpr], 'text-halo-color': '#ffffff', 'text-halo-width': 2, 'text-opacity': ['case', ['get', 'locked'], ['case', ['get', 'gate'], 1, 0], 1] } });
+      map.addSource('region-centers', { type: 'geojson', data: { type: 'FeatureCollection', features: index.domain.regions.filter((r) => r.center).map((r) => ({ type: 'Feature', properties: { name: r.name, color: r.color, resort: r.resort }, geometry: { type: 'Point', coordinates: r.center! } })) } });
+      map.addLayer({ id: 'region-labels', type: 'symbol', source: 'region-centers', maxzoom: 13.6, layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': ['Noto Sans Medium'], 'text-size': 13, 'text-letter-spacing': 0.12 }, paint: { 'text-color': '#334155', 'text-halo-color': '#ffffff', 'text-halo-width': 2.2, 'text-opacity': plagneUnlocked ? 1 : ['case', ['==', ['get', 'resort'], 'plagne'], 0, 1] } });
       const t = index.domain.items.find((i) => i.kind === 'lift' && i.name === HOME_LIFT);
       if (t?.lines.length) {
         const st = [t.lines[0][0], t.lines[0][t.lines[0].length - 1]].sort((p, q) => (p[2] ?? 0) - (q[2] ?? 0))[0];
@@ -185,11 +219,13 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
         if (pickRef.current) pickRef.current(e.lngLat.lng, e.lngLat.lat, id);
         else selectedId.value = id;
       });
+      (window as any).__arcsMap = map; // accès de débogage (tests de rendu)
       onReady({
         map,
         flyTo: (lng, lat, zoom = 14.5) => map.flyTo({ center: [lng, lat], zoom, duration: 900 }),
-        fitItem: (id) => { const it = index.byId.get(id); if (!it?.lines.length) return; const b = new maplibregl.LngLatBounds(); it.lines.flat().forEach((c) => b.extend([c[0], c[1]])); map.fitBounds(b, { padding: { top: 90, bottom: 320, left: 50, right: 50 }, maxZoom: 15.5, duration: 900 }); },
-        fitRoute: (r) => { const b = new maplibregl.LngLatBounds(); r.coords.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: { top: 90, bottom: 360, left: 40, right: 40 }, maxZoom: 15, duration: 900 }); },
+        home: () => map.flyTo({ center: homeCenter(index), zoom: HOME_ZOOM, bearing: HOME_BEARING, pitch: 0, duration: 900 }),
+        fitItem: (id) => { const it = index.byId.get(id); if (!it?.lines.length) return; const b = new maplibregl.LngLatBounds(); it.lines.flat().forEach((c) => b.extend([c[0], c[1]])); map.fitBounds(b, { padding: { top: 90, bottom: 320, left: 50, right: 50 }, maxZoom: 15.5, duration: 900, bearing: map.getBearing() }); },
+        fitRoute: (r) => { const b = new maplibregl.LngLatBounds(); r.coords.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: { top: 90, bottom: 360, left: 40, right: 40 }, maxZoom: 15, duration: 900, bearing: map.getBearing() }); },
       });
     });
     return () => map.remove();
@@ -211,6 +247,15 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
     if (map.getLayer('bg')) applyTheme(map, theme);
   }, [theme]);
   useEffect(() => {
+    const map = mapRef.current; if (!map) return;
+    whenReady(map, () => {
+      map.setPaintProperty('fog', 'fill-opacity', plagneUnlocked ? 0 : theme === 'game' ? 0.86 : 0.78);
+      map.setPaintProperty('fog-edge', 'line-opacity', plagneUnlocked ? 0 : 0.9);
+      map.setPaintProperty('fog-label', 'text-opacity', plagneUnlocked ? 0 : 1);
+      map.setPaintProperty('region-labels', 'text-opacity', plagneUnlocked ? 1 : ['case', ['==', ['get', 'resort'], 'plagne'], 0, 1]);
+    });
+  }, [plagneUnlocked, theme]);
+  useEffect(() => {
     const map = mapRef.current; if (!map?.getLayer('selected')) return;
     map.setFilter('selected', ['==', ['get', 'id'], selectedId.value ?? '']);
   }, [selectedId.value]);
@@ -227,7 +272,7 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
   useEffect(() => {
     const map = mapRef.current; const r = focusRegion.value && index.regionById.get(focusRegion.value);
     if (!map || !r || !r.hull) return;
-    const b = new maplibregl.LngLatBounds(); r.hull.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: 40, duration: 900 });
+    const b = new maplibregl.LngLatBounds(); r.hull.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: 40, duration: 900, bearing: map.getBearing() });
     focusRegion.value = null;
   }, [focusRegion.value]);
 

@@ -876,6 +876,13 @@
     "why": "proximité"
    },
    {
+    "id": "way/1227846193",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 71,
+    "why": "nom"
+   },
+   {
     "id": "way/48069761",
     "name": "Mont Blanc",
     "level": "blue",
@@ -3920,7 +3927,7 @@
     "id": "way/769356643",
     "name": "Petite Rochette",
     "level": "blue",
-    "cost": 366,
+    "cost": 369,
     "why": "nom"
    }
   ]
@@ -4085,13 +4092,6 @@
   "source": "osm",
   "coverage": 100,
   "osm": [
-   {
-    "id": "way/669189284",
-    "name": null,
-    "level": null,
-    "cost": 448,
-    "why": "proximité"
-   },
    {
     "id": "way/218242131",
     "name": "Verdons",
@@ -5422,13 +5422,6 @@
   "source": "osm+official-georef",
   "coverage": 88,
   "osm": [
-   {
-    "id": "way/1227846193",
-    "name": "Mont Blanc",
-    "level": "blue",
-    "cost": 44,
-    "why": "nom"
-   },
    {
     "id": "way/430166745",
     "name": "Mont-Blanc",

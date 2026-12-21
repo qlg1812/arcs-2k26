@@ -7,28 +7,26 @@ import type { Stats } from '../game';
 import { computeStats, levelFromXp } from '../game';
 import { state, upsertFriend, removeFriend, showToast } from '../store';
 import { encodeCard, decodeCard } from '../share';
-import { onlineAvailable, pushMe, pullGroup, GROUP } from '../sync';
+import { onlineAvailable, syncNow, syncStatus, GROUP } from '../sync';
 import { Bar } from './common';
 
 export function Group({ index, stats, showFriends, setShowFriends }: { index: DomainIndex; stats: Stats; showFriends: boolean; setShowFriends: (b: boolean) => void }) {
   const p = state.value.profile!;
   const [qr, setQr] = useState<string | null>(null);
   const [scan, setScan] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState<string | null>(null);
 
   const showQr = async () => setQr(await QRCode.toDataURL(encodeCard(index, p, stats.done, stats.xp), { margin: 1, width: 640, errorCorrectionLevel: 'M', color: { dark: '#0b1020', light: '#ffffff' } }));
   const sync = async () => {
-    setBusy(true); setErr(null);
-    try { await pushMe(index, p, stats.done, stats.xp); const fs = await pullGroup(index, p.id); fs.forEach(upsertFriend); showToast(`Synchronisé : ${fs.length} ami(s)`); }
-    catch (e: any) { setErr(e.message ?? String(e)); } finally { setBusy(false); }
+    if (!navigator.onLine) { showToast('Pas de réseau : réessaie plus tard'); return; }
+    try { const n = await syncNow(index, stats); showToast(`Synchronisé : ${n} ami(s)`); } catch { /* affiché ci-dessous */ }
   };
-  useEffect(() => { if (onlineAvailable && navigator.onLine) sync(); }, []);
+  useEffect(() => { if (onlineAvailable && navigator.onLine) syncNow(index, stats).catch(() => {}); }, []);
+  const ss = syncStatus.value;
 
   const friends = Object.values(state.value.friends);
   const board = [
     { id: p.id, name: p.name, emoji: p.emoji, color: p.color, xp: stats.xp, pct: stats.arcs.pct, me: true, updated: Date.now(), source: '' },
-    ...friends.map((f) => { const s = computeStats(index, f.done.map((id) => ({ id, t: 0 }))); return { id: f.id, name: f.name, emoji: f.emoji, color: f.color, xp: f.xp, pct: s.arcs.pct, me: false, updated: f.updated, source: f.source }; }),
+    ...friends.map((f) => { const s = computeStats(index, f.done.map((id) => ({ id, t: 0 }))); return { id: f.id, name: f.name, emoji: f.emoji, color: f.color, xp: f.xp, pct: f.pct ?? s.arcs.pct, me: false, updated: f.updated, source: f.source }; }),
   ].sort((a, b) => b.pct - a.pct || b.xp - a.xp);
 
   return (
@@ -64,9 +62,10 @@ export function Group({ index, stats, showFriends, setShowFriends }: { index: Do
       <h2>🌐 Classement en ligne</h2>
       {onlineAvailable ? (
         <>
-          <p class="muted small">Groupe « {GROUP} ». Seuls ton pseudo, ton XP et tes pistes cochées sont partagés (jamais ta position).</p>
-          <button class="btn" disabled={busy} onClick={sync}>{busy ? 'Synchro…' : '🔄 Synchroniser'}</button>
-          {err && <p class="warn">{err}</p>}
+          <p class="muted small">Groupe « {GROUP} ». Le classement se met à jour tout seul dès qu'il y a du réseau. Seuls ton pseudo, ton XP et tes pistes faites sont partagés (jamais ta position).</p>
+          <button class="btn" disabled={ss.busy} onClick={sync}>{ss.busy ? 'Synchro…' : '🔄 Synchroniser maintenant'}</button>
+          {ss.at && <p class="muted tiny">Dernière synchro : {new Date(ss.at).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</p>}
+          {ss.error && <p class="warn">Synchro impossible : {ss.error}</p>}
         </>
       ) : <p class="hint">Pas encore activé : il faut brancher la base en ligne (gratuite). En attendant, le QR code fait le travail.</p>}
     </div>

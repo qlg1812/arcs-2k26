@@ -1,37 +1,26 @@
-# Activer le classement en ligne (Supabase, gratuit)
+# Classement en ligne (Supabase, gratuit)
 
-Sans cette étape, l'appli marche entièrement, et le groupe se compare par **QR code**. Avec elle, le classement se met à jour tout seul dès qu'il y a du réseau.
-
-## 1. Créer la base (5 min)
-1. Crée un compte sur https://supabase.com (gratuit), puis **New project** (région : Europe).
-2. Menu **SQL Editor** → colle et exécute :
-
-```sql
-create table if not exists players (
-  id uuid primary key,
-  group_code text not null,
-  name text not null,
-  emoji text,
-  color text,
-  xp integer default 0,
-  done text,                -- pistes cochées, format compact
-  updated_at timestamptz default now()
-);
-create index if not exists players_group on players (group_code);
-alter table players enable row level security;
-create policy "lecture du groupe" on players for select using (true);
-create policy "inscription" on players for insert with check (true);
-create policy "mise à jour" on players for update using (true);
-```
-
-3. Menu **Project Settings → API** : note l'**URL** du projet et la clé **anon public**.
-
-## 2. Brancher l'appli
-Dans le dépôt GitHub : **Settings → Secrets and variables → Actions**
-- onglet *Secrets* : `VITE_SUPABASE_URL` = l'URL, `VITE_SUPABASE_ANON_KEY` = la clé anon ;
-- onglet *Variables* (facultatif) : `VITE_GROUP_CODE` = un code de groupe (par défaut `arcs2k26`).
-
-Relance ensuite les workflows (onglet **Actions**) : le nouvel APK et la web app intègrent le classement en ligne.
+Sans cette étape, l'appli marche entièrement et le groupe se compare par **QR code**. Avec elle, le classement se met à jour tout seul dès qu'il y a du réseau : quelques secondes après chaque nouvelle piste, toutes les 5 minutes, et au retour du réseau.
 
 ## Ce qui est partagé
-Pseudo, emoji, couleur, XP et la liste des pistes cochées. **Jamais la position GPS.** La clé « anon » est publique par nature : ne mets rien de confidentiel dans les pseudos.
+Pseudo, emoji, couleur, XP, % du domaine et la liste des pistes faites. **Jamais la position GPS ni la trace.**
+
+## Sécurité
+- La base est créée par [`supabase/schema.sql`](../supabase/schema.sql), qu'on peut rejouer sans risque.
+- **Lecture** du classement : publique pour l'appli.
+- **Écriture** : uniquement par la fonction `save_player`. Chaque téléphone tire au hasard une clé secrète au premier envoi, et la base n'en garde que l'empreinte SHA-256.
+  - Personne ne peut modifier ou effacer le score d'un autre, même avec la clé « anon », qui est publique par nature.
+  - La table des clés n'est lisible par personne.
+- Testé sur PostgreSQL 16 :
+  - mise à jour refusée avec une mauvaise clé ;
+  - écriture directe dans la table refusée ;
+  - lecture des clés refusée ;
+  - pseudo de plus de 20 caractères refusé.
+- **Sauvegarde** : l'export de « Moi › Sauvegarde » contient la clé. Restaurer une sauvegarde sur un nouveau téléphone garde donc ta place dans le classement.
+
+## Mise en place
+1. Crée un projet Supabase gratuit (région Europe), puis exécute `supabase/schema.sql` dans le **SQL Editor**.
+2. Renseigne l'URL du projet et la clé **anon public** (*Project Settings › API*) dans `src/config.ts`. On peut aussi les passer en variables `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` au moment du build.
+3. Pousse sur `main` : l'APK et la version web sont republiés avec le classement en ligne.
+
+Un projet Supabase gratuit est mis en pause après 7 jours sans activité. Il se réveille depuis le tableau de bord Supabase.

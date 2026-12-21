@@ -6,12 +6,13 @@ import { CoverageTracker } from './coverage';
 // p : portion parcourue (indices de tronçons, cf. coverage.ts) ; absent = piste entière.
 // src : 'gps' si enregistrée automatiquement par la trace.
 export interface LogEntry { id: string; t: number; p?: string; src?: 'gps' | 'manual' }
-export type Theme = 'light' | 'dark';
+export type Theme = 'light' | 'dark' | 'game';
 export interface Prefs { theme: Theme; autoTrack: boolean }
 // Trace GPS du jour : [lng, lat, altitude | null, temps ms, précision m]
 export type TrackPoint = [number, number, number | null, number, number];
-export interface Friend { id: string; name: string; emoji: string; color: string; done: string[]; xp: number; updated: number; source: 'qr' | 'online' }
-export interface Profile { id: string; name: string; emoji: string; color: string; allowed: Level[] }
+export interface Friend { id: string; name: string; emoji: string; color: string; done: string[]; xp: number; pct?: number; updated: number; source: 'qr' | 'online' }
+// secret : clé propre à ce téléphone pour le classement en ligne (jamais partagée par QR code).
+export interface Profile { id: string; name: string; emoji: string; color: string; allowed: Level[]; secret?: string }
 export interface State {
   version: 1;
   profile: Profile | null;

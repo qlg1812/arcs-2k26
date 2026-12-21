@@ -14,7 +14,8 @@ Le domaine **Les Arcs / Peisey-Vallandry** en mode jeu vidéo : chaque piste et 
 - **Thème clair ou sombre** au choix.
 - **GPS** : propose de cocher la piste sur laquelle tu te trouves.
 - **Stats et historique** jour par jour : descentes, dénivelé, km.
-- **Groupe** : classement par **QR code**, sans réseau, ou **en ligne** via Supabase ([docs/SUPABASE.md](docs/SUPABASE.md)).
+- **Groupe** : classement par **QR code**, sans réseau, ou **en ligne** via Supabase, synchronisé automatiquement et protégé par une clé par téléphone ([docs/SUPABASE.md](docs/SUPABASE.md)).
+- **Affichage** : clair (plan des pistes), sombre ou **jeu vidéo**. Carte orientée comme le plan officiel (vue depuis la vallée). **La Plagne** reste sous un brouillard tant que le Vanoise Express n'a pas été pris.
 
 ## Installer
 - **Android (APK)** : onglet *Releases* du dépôt → `apk-latest` → `arcs-2k26.apk`. Ouvre-le sur le téléphone et autorise l'installation. Les mises à jour s'installent par-dessus sans perdre la progression.

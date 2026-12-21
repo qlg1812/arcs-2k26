@@ -101,6 +101,8 @@ Ces écarts viennent d'erreurs ou de données anciennes dans OpenStreetMap ; ils
 - **Remontée « Jardin Alpin » (Arc 1800)** : non reliée au reste du réseau dans les tracés (zone débutants) ; elle reste cochable.
 - **Homonymes** : « Maitaz » (Arc 1800 et Peisey) et « Aiguille Rouge » (noire à Arc 2000, rouge à Villaroger) sont distinguées par secteur, comme sur la liste officielle.
 - **Altitudes / longueurs** : celles de la liste officielle quand elles existent ; sinon calculées à partir du relief OSM.
+- **Homonymes entre stations** : « Mont Blanc » existe à Arc 1600 et à Montchavin (La Plagne). Un tronçon de Montchavin était rattaché par erreur à la piste d'Arc 1600 (corrigé le 21/12/2026) : un tracé officiel recalé loin de son secteur est désormais écarté, et un tronçon OSM n'est associé par son nom qu'à une piste de son secteur. Même contrôle appliqué partout : seuls « Mont Blanc » (Arc 1600), « Mira » et « Verdons » (Plagne Centre) étaient concernés.
+- **La Plagne verrouillée** : la zone grisée de la carte (« brouillard ») est construite autour des pistes de La Plagne ; contrôle automatique : aucun point d'une piste des Arcs / Peisey-Vallandry n'est dedans.
 
 ## 6. Point de départ : Transarc
 

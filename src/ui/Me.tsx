@@ -30,10 +30,11 @@ export function Me({ index, stats }: { index: DomainIndex; stats: Stats }) {
 
       <h2>⚙️ Réglages</h2>
       <div class="card">
-        <div class="row gap"><div class="grow"><div class="card-title">Thème</div><div class="muted small">Clair façon plan des pistes, ou sombre.</div></div>
-          <div class="seg">
+        <div><div class="card-title">Affichage</div><div class="muted small">Clair façon plan des pistes, sombre, ou jeu vidéo.</div>
+          <div class="seg full">
             <button class={prefs.value.theme === 'light' ? 'on' : ''} onClick={() => setPrefs({ theme: 'light' })}>☀️ Clair</button>
             <button class={prefs.value.theme === 'dark' ? 'on' : ''} onClick={() => setPrefs({ theme: 'dark' })}>🌙 Sombre</button>
+            <button class={prefs.value.theme === 'game' ? 'on' : ''} onClick={() => setPrefs({ theme: 'game' })}>🎮 Jeu</button>
           </div>
         </div>
       </div>

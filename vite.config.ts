@@ -26,7 +26,7 @@ export default defineConfig({
         ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,json,pbf}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json,pbf,woff2}'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         runtimeCaching: [
           { // relief (tuiles d'altitude) : mis en cache au fil de la consultation
