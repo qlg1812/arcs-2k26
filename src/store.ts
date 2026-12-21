@@ -10,6 +10,9 @@ export type Theme = 'light' | 'dark' | 'game';
 export interface Prefs { theme: Theme; autoTrack: boolean }
 // Trace GPS du jour : [lng, lat, altitude | null, temps ms, précision m]
 export type TrackPoint = [number, number, number | null, number, number];
+// Tournée des bars : une boisson prise dans un point de vente (gps : validée à moins de 100 m du lieu)
+export type DrinkKind = 'beer' | 'wine' | 'soft';
+export interface Drink { id: string; t: number; kind: DrinkKind; gps: boolean }
 export interface Friend { id: string; name: string; emoji: string; color: string; done: string[]; xp: number; pct?: number; updated: number; source: 'qr' | 'online' }
 // secret : clé propre à ce téléphone pour le classement en ligne (jamais partagée par QR code).
 export interface Profile { id: string; name: string; emoji: string; color: string; allowed: Level[]; secret?: string }
@@ -23,6 +26,7 @@ export interface State {
   seenBadges: string[];
   prefs?: Prefs;
   track?: { day: string; pts: TrackPoint[] };
+  drinks?: Drink[];
 }
 
 const KEY = 'arcs2k26:v1';
@@ -84,6 +88,10 @@ export function undoLast(id: string) {
 }
 export function clearItem(id: string) {
   update((s) => ({ ...s, log: s.log.filter((l) => l.id !== id) }));
+}
+export function addDrink(d: Drink) { update((s) => ({ ...s, drinks: [...(s.drinks ?? []), d] })); }
+export function undoDrink(id: string) {
+  update((s) => { const list = s.drinks ?? []; const k = list.map((d) => d.id).lastIndexOf(id); if (k < 0) return s; const drinks = list.slice(); drinks.splice(k, 1); return { ...s, drinks }; });
 }
 export function toggleClosed(id: string) {
   update((s) => ({ ...s, closed: s.closed.includes(id) ? s.closed.filter((x) => x !== id) : [...s.closed, id] }));

@@ -1,6 +1,7 @@
 // Règles du jeu : XP, niveaux, progression par région, statistiques journalières, badges et défis.
 import type { DomainIndex, Item, Level } from './data';
-import type { LogEntry } from './store';
+import { VILLAGES } from './data';
+import type { LogEntry, Drink, DrinkKind } from './store';
 import { CoverageTracker, credit } from './coverage';
 
 const RUN_XP: Record<Level, number> = { green: 10, blue: 20, red: 35, black: 50 };
@@ -39,9 +40,38 @@ export interface Stats {
   days: DayStats[];
   totalDrop: number; totalKm: number;
   byLevel: Record<Level, { done: number; total: number }>; // Les Arcs uniquement
+  tour: TourStats;
+}
+// Tournée des bars : un lieu compte dès la première boisson (bière, vin chaud ou joker sans alcool).
+export interface TourStats {
+  done: Set<string>; total: number; xp: number;
+  cat: Record<'altitude' | 'station', { done: number; total: number }>;
+  villages: Map<string, { done: number; total: number }>;
+  kinds: Record<DrinkKind, number>;
+  days: Map<string, { places: Set<string>; altitude: number; kinds: Set<DrinkKind> }>;
+}
+export const BAR_XP = { altitude: 25, station: 15 };
+export function computeTour(index: DomainIndex, drinks: Drink[]): TourStats {
+  const done = new Set<string>(); let xp = 0;
+  const kinds: Record<DrinkKind, number> = { beer: 0, wine: 0, soft: 0 };
+  const days: TourStats['days'] = new Map();
+  for (const d of [...drinks].sort((a, b) => a.t - b.t)) {
+    const b = index.barById.get(d.id); if (!b) continue;
+    kinds[d.kind]++;
+    if (!done.has(d.id)) { done.add(d.id); xp += BAR_XP[b.cat]; }
+    const k = dayKey(d.t); if (!days.has(k)) days.set(k, { places: new Set(), altitude: 0, kinds: new Set() });
+    const day = days.get(k)!; if (!day.places.has(d.id) && b.cat === 'altitude') day.altitude++; day.places.add(d.id); day.kinds.add(d.kind);
+  }
+  const cat = { altitude: { done: 0, total: 0 }, station: { done: 0, total: 0 } };
+  const villages = new Map(VILLAGES.map((v) => [v, { done: 0, total: 0 }]));
+  for (const b of index.bars) {
+    cat[b.cat].total++; if (done.has(b.id)) cat[b.cat].done++;
+    const v = villages.get(b.village); if (v) { v.total++; if (done.has(b.id)) v.done++; }
+  }
+  return { done, total: index.bars.length, xp, cat, villages, kinds, days };
 }
 
-export function computeStats(index: DomainIndex, log: LogEntry[]): Stats {
+export function computeStats(index: DomainIndex, log: LogEntry[], drinks: Drink[] = []): Stats {
   const cov = new CoverageTracker(index);
   let xp = 0, totalDrop = 0, totalKm = 0;
   const days = new Map<string, DayStats>();
@@ -85,8 +115,9 @@ export function computeStats(index: DomainIndex, log: LogEntry[]): Stats {
   }
   const pct = (a: { credit: number; total: number }) => (a.total ? (100 * a.credit) / a.total : 0);
   const plagneUnlocked = agg.plagne.done > 0 || [...seen].some((id) => /vanoise express/i.test(index.byId.get(id)?.name ?? ''));
+  const tour = computeTour(index, drinks);
   return {
-    xp, done: seen, partial, regions,
+    xp: xp + tour.xp, done: seen, partial, regions, tour,
     arcs: { done: agg.arcs.done, total: agg.arcs.total, pct: pct(agg.arcs) },
     plagne: { done: agg.plagne.done, total: agg.plagne.total, pct: pct(agg.plagne), unlocked: plagneUnlocked },
     days: [...days.values()].sort((a, b) => (a.day < b.day ? 1 : -1)),
@@ -119,6 +150,19 @@ export function buildBadges(idx: DomainIndex): Badge[] {
     { id: 'plagne', icon: '🚡', name: 'Passe-frontière', desc: 'Prendre le Vanoise Express', test: (s) => [...s.done].some((id) => /vanoise express/i.test(idx.byId.get(id)?.name ?? '')) },
     { id: 'plagne25', icon: '🎁', name: 'Bonus Plagne', desc: '25 % de La Plagne', test: (s) => s.plagne.pct >= 25 },
   ];
+  if (idx.bars.length) {
+    const highest = [...idx.bars].sort((a, b) => barZ(idx, b) - barZ(idx, a))[0];
+    b.push(
+      { id: 'bar1', icon: '🍻', name: 'Santé !', desc: 'Ta première boisson de la tournée', test: (s) => s.tour.done.size >= 1 },
+      { id: 'wine1', icon: '🍷', name: 'Vin chaud', desc: 'Ton premier vin chaud', test: (s) => s.tour.kinds.wine >= 1 },
+      { id: 'beer1', icon: '🍺', name: 'Mousse', desc: 'Ta première bière', test: (s) => s.tour.kinds.beer >= 1 },
+      { id: 'bar10', icon: '🪑', name: 'Pilier de comptoir', desc: '10 lieux différents', test: (s) => s.tour.done.size >= 10 },
+      { id: 'barvillages', icon: '🏘️', name: 'Tour des villages', desc: 'Une boisson à Arc 1600, 1800, 1950 et 2000', test: (s) => [...s.tour.villages.values()].every((v) => v.done > 0) },
+      { id: 'baralt', icon: '⛰️', name: 'Tournée d\'altitude', desc: `Tous les lieux d\'altitude (${idx.bars.filter((x) => x.cat === 'altitude').length})`, test: (s) => s.tour.cat.altitude.done >= s.tour.cat.altitude.total },
+      { id: 'barall', icon: '👑', name: 'Grand Chelem des bars', desc: `Les ${idx.bars.length} lieux des Arcs`, test: (s) => s.tour.done.size >= s.tour.total },
+    );
+    if (highest) b.push({ id: 'barhigh', icon: '🏔️', name: 'Tout là-haut', desc: `Un verre au ${highest.name}, le lieu le plus haut de la tournée`, test: (s) => s.tour.done.has(highest.id) });
+  }
   const aig = byName(idx, /^Aiguille Rouge$/, 'lift');
   if (aig.length) b.push({ id: 'aiguille', icon: '🗻', name: 'Le toit des Arcs', desc: 'Monter à l\'Aiguille Rouge (3 226 m)', test: (s) => aig.some((i) => s.done.has(i.id)) });
   const glacier = idx.itemsByRegion.get('glacier') ?? [];
@@ -130,8 +174,19 @@ export function buildBadges(idx: DomainIndex): Badge[] {
   return b;
 }
 
+// altitude approximative d'un lieu : celle du point de piste le plus proche
+const zCache = new Map<string, number>();
+export function barZ(idx: DomainIndex, b: { id: string; lng: number; lat: number }): number {
+  if (zCache.has(b.id)) return zCache.get(b.id)!;
+  let best = Infinity, z = 0;
+  for (const it of idx.domain.items) if (it.resort === 'arcs') for (const l of it.lines) for (const c of l) {
+    const d = Math.hypot((c[0] - b.lng) * 78000, (c[1] - b.lat) * 111000); if (d < best && c[2] != null) { best = d; z = c[2]; }
+  }
+  zCache.set(b.id, z); return z;
+}
+
 // ---------------- Défis ----------------
-export interface Challenge { id: string; icon: string; title: string; desc: string; region?: string; targets?: string[]; xp: number; progress: (s: Stats) => { cur: number; max: number } }
+export interface Challenge { id: string; icon: string; title: string; desc: string; region?: string; targets?: string[]; bar?: boolean; xp: number; progress: (s: Stats) => { cur: number; max: number } }
 
 export function sectorChallenges(idx: DomainIndex): Challenge[] {
   const out: Challenge[] = [];
@@ -147,6 +202,13 @@ export function sectorChallenges(idx: DomainIndex): Challenge[] {
     const greens = list.filter((i) => i.kind === 'run' && (i.level === 'green' || i.level === 'blue'));
     if (greens.length >= 4) add({ id: `cruise-${r.id}`, icon: '🌤️', title: `Balade à ${r.name}`, desc: `Toutes les vertes et bleues du secteur (${greens.length})`, region: r.id, targets: greens.map((i) => i.id), xp: 70 });
   }
+  // Tournée des bars : un défi par village + l'altitude
+  for (const v of VILLAGES) {
+    const list = idx.bars.filter((b) => b.village === v);
+    if (list.length >= 2) out.push({ id: `bars-${v}`, icon: '🍺', title: `Tournée d'${v}`, desc: `Une bière, un vin chaud (ou un joker ☕) dans les ${list.length} lieux d'${v}`, xp: 40 + list.length * 5, targets: list.map((b) => b.id), bar: true, progress: (s) => ({ cur: list.filter((b) => s.tour.done.has(b.id)).length, max: list.length }) });
+  }
+  const alt = idx.bars.filter((b) => b.cat === 'altitude');
+  if (alt.length) out.push({ id: 'bars-altitude', icon: '⛰️', title: 'Les terrasses d\'altitude', desc: `Les ${alt.length} restaurants et bars au bord des pistes`, xp: 150, targets: alt.map((b) => b.id), bar: true, progress: (s) => ({ cur: alt.filter((b) => s.tour.done.has(b.id)).length, max: alt.length }) });
   return out;
 }
 
@@ -165,6 +227,13 @@ export function dailyChallenge(idx: DomainIndex, day: string): Challenge {
     () => { const n = 3 + Math.floor(r() * 3); return { icon: '🧭', title: `${n} secteurs`, desc: `Skie dans ${n} secteurs différents aujourd'hui`, xp: 30 + n * 15, progress: (s: Stats) => ({ cur: Math.min(n, today(s)?.regions.size ?? 0), max: n }) }; },
     () => { const lvl: Level = r() < 0.5 ? 'red' : 'black'; const n = lvl === 'black' ? 2 : 4; return { icon: lvl === 'black' ? '⚫' : '🔴', title: `${n} ${lvl === 'black' ? 'noires' : 'rouges'}`, desc: `Descends ${n} pistes ${lvl === 'black' ? 'noires' : 'rouges'} aujourd'hui`, xp: 60, progress: (s: Stats) => ({ cur: Math.min(n, (today(s)?.items ?? []).filter((id) => idx.byId.get(id)?.level === lvl).length), max: n }) }; },
   ];
+  // Défis du jour « tournée » (pas de quantité : un lieu = une validation, le joker ☕ compte)
+  const alts = idx.bars.filter((b) => b.cat === 'altitude');
+  const tday = (s: Stats) => s.tour.days.get(day);
+  if (alts.length) kinds.push(
+    () => { const b = alts[Math.floor(r() * alts.length)]; return { icon: '🍷', title: `Apéro au ${b.name}`, desc: `Un vin chaud (ou une bière, ou un ☕) au ${b.name} (${b.village}) aujourd'hui`, xp: 60, progress: (s: Stats) => ({ cur: tday(s)?.places.has(b.id) ? 1 : 0, max: 1 }), targets: [b.id], bar: true }; },
+    () => ({ icon: '🏔️', title: 'Pause en altitude', desc: '2 terrasses d\'altitude différentes aujourd\'hui', xp: 50, progress: (s: Stats) => ({ cur: Math.min(2, tday(s)?.altitude ?? 0), max: 2 }), bar: true }),
+  );
   const c = kinds[Math.floor(r() * kinds.length)]();
   return { id: `daily-${day}`, ...c };
 }

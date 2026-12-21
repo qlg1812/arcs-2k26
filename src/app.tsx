@@ -8,6 +8,7 @@ import { computeStats, buildBadges, levelFromXp, xpFor, type Badge } from './gam
 import { DomainMap, type MapApi } from './map';
 import { useGeolocation } from './geo';
 import { ItemSheet } from './ui/ItemSheet';
+import { BarSheet } from './ui/BarSheet';
 import { RoutePanel, type RouteState } from './ui/RoutePanel';
 import { Regions } from './ui/Regions';
 import { Quests } from './ui/Quests';
@@ -49,7 +50,7 @@ function Onboarding() {
 
 function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
   const router = useMemo(() => new Router(graph, index), [graph, index]);
-  const stats = useMemo(() => computeStats(index, state.value.log), [state.value.log]);
+  const stats = useMemo(() => computeStats(index, state.value.log, state.value.drinks ?? []), [state.value.log, state.value.drinks]);
   const badges = useMemo(() => buildBadges(index), [index]);
   const lv = levelFromXp(stats.xp);
   useAutoSync(index, stats);
@@ -142,6 +143,7 @@ function Game({ index, graph }: { index: DomainIndex; graph: Graph }) {
 
       {t === 'map' && routeOpen && <RoutePanel index={index} router={router} rs={rs} setRs={setRs} route={route} me={fix} homeNode={homeNode} onClose={() => { setRouteOpen(false); setRs({ ...rs, to: null, picking: null }); }} />}
       {t === 'map' && !routeOpen && <ItemSheet index={index} onGo={openRouteTo} plagneUnlocked={stats.plagne.unlocked} />}
+      {t === 'map' && !routeOpen && <BarSheet index={index} router={router} me={fix} onGo={openRouteTo} />}
 
       {t !== 'map' && (
         <main class="panel">

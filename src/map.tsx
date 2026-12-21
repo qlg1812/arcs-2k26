@@ -7,7 +7,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 maplibregl.setWorkerUrl(workerUrl);
 import type { DomainIndex } from './data';
 import { LEVEL_COLORS } from './data';
-import { doneSet, closedSet, selectedId, focusRegion, coverage, type Theme } from './store';
+import { doneSet, closedSet, selectedId, focusRegion, coverage, state, type Theme } from './store';
 import { coveredPieces } from './coverage';
 import type { Route } from './routing';
 
@@ -38,6 +38,19 @@ function itemsGeoJSON(index: DomainIndex, done: Set<string>, closed: Set<string>
       geometry: { type: 'MultiLineString' as const, coordinates: i.lines.map((l) => l.map((c) => [c[0], c[1]])) },
     })),
   };
+}
+function barsGeoJSON(index: DomainIndex) {
+  const done = new Set((state.value.drinks ?? []).map((d) => d.id));
+  return { type: 'FeatureCollection' as const, features: index.bars.map((b) => ({ type: 'Feature' as const, properties: { id: b.id, name: b.name, cat: b.cat, done: done.has(b.id) }, geometry: { type: 'Point' as const, coordinates: [b.lng, b.lat] } })) };
+}
+// Pastille 🍺 dessinée en canvas (les polices de la carte n'ont pas d'emoji)
+function barIcon(done: boolean, alt: boolean) {
+  const S = 64, c = document.createElement('canvas'); c.width = c.height = S; const g = c.getContext('2d')!;
+  g.beginPath(); g.arc(S / 2, S / 2, S / 2 - 4, 0, Math.PI * 2);
+  g.fillStyle = done ? '#f5b301' : '#ffffff'; g.fill(); g.lineWidth = 5; g.strokeStyle = alt ? '#7c2d12' : '#92400e'; g.stroke();
+  g.font = `${S * 0.5}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (!done) g.globalAlpha = 0.75; g.fillText(alt ? '🍷' : '🍺', S / 2, S / 2 + 3);
+  return g.getImageData(0, 0, S, S);
 }
 function regionsGeoJSON(index: DomainIndex) {
   return {
@@ -85,6 +98,8 @@ const THEMED: [string, string, unknown, unknown, unknown][] = [
   ['region-labels', 'text-color', '#334155', '#c7d2fe', '#ffffff'],
   ['region-labels', 'text-halo-color', '#ffffff', '#0b1020', '#1a1033'],
   ['home-label', 'text-halo-color', '#ffffff', '#0b1020', '#ffffff'],
+  ['bars', 'text-color', '#7c2d12', '#fcd34d', '#ffffff'],
+  ['bars', 'text-halo-color', '#ffffff', '#0b1020', '#1a1033'],
   ['route-casing', 'line-color', '#ffffff', '#000000', '#1a1033'],
   // mode jeu : pistes à découvrir en couleurs pâles (« pas encore peintes »), pistes faites en couleurs vives
   ['runs-todo', 'line-color', levelColorExprFor('light'), levelColorExprFor('dark'), unlessLocked(['match', ['get', 'level'], 'green', '#9be8b8', 'blue', '#9cc4ff', 'red', '#ffa3b3', 'black', '#8c84a8', '#f59e0b'])],
@@ -197,6 +212,11 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
         paint: { 'text-color': ['case', ['==', ['get', 'kind'], 'lift'], '#0f172a', ['==', ['get', 'level'], 'green'], '#15803d', levelColorExpr], 'text-halo-color': '#ffffff', 'text-halo-width': 2, 'text-opacity': ['case', ['get', 'locked'], ['case', ['get', 'gate'], 1, 0], 1] } });
       map.addSource('region-centers', { type: 'geojson', data: { type: 'FeatureCollection', features: index.domain.regions.filter((r) => r.center).map((r) => ({ type: 'Feature', properties: { name: r.name, color: r.color, resort: r.resort }, geometry: { type: 'Point', coordinates: r.center! } })) } });
       map.addLayer({ id: 'region-labels', type: 'symbol', source: 'region-centers', maxzoom: 13.6, layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': ['Noto Sans Medium'], 'text-size': 13, 'text-letter-spacing': 0.12 }, paint: { 'text-color': '#334155', 'text-halo-color': '#ffffff', 'text-halo-width': 2.2, 'text-opacity': plagneUnlocked ? 1 : ['case', ['==', ['get', 'resort'], 'plagne'], 0, 1] } });
+      // Tournée des bars
+      for (const done of [false, true]) for (const alt of [false, true]) map.addImage(`bar-${done ? 1 : 0}${alt ? 1 : 0}`, barIcon(done, alt), { pixelRatio: 2 });
+      map.addSource('bars', { type: 'geojson', data: barsGeoJSON(index) });
+      map.addLayer({ id: 'bars', type: 'symbol', source: 'bars', minzoom: 12.8, layout: { 'icon-image': ['concat', 'bar-', ['case', ['get', 'done'], '1', '0'], ['case', ['==', ['get', 'cat'], 'altitude'], '1', '0']], 'icon-size': ['interpolate', ['linear'], ['zoom'], 12.8, 0.6, 15, 1], 'icon-allow-overlap': true,
+        'text-field': ['step', ['zoom'], '', 15, ['get', 'name']], 'text-font': ['Noto Sans Medium'], 'text-size': 11, 'text-offset': [0, 1.5], 'text-anchor': 'top', 'text-optional': true }, paint: { 'text-color': '#7c2d12', 'text-halo-color': '#ffffff', 'text-halo-width': 1.8 } });
       const t = index.domain.items.find((i) => i.kind === 'lift' && i.name === HOME_LIFT);
       if (t?.lines.length) {
         const st = [t.lines[0][0], t.lines[0][t.lines[0].length - 1]].sort((p, q) => (p[2] ?? 0) - (q[2] ?? 0))[0];
@@ -212,6 +232,8 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
         const pad = 14;
         const feats = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['runs-todo', 'runs-done', 'runs-part', 'lifts', 'lifts-done-inner'] });
         let id: string | null = null;
+        const bar = !pickRef.current && map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['bars'] })[0];
+        if (bar) { selectedId.value = bar.properties!.id; return; }
         if (feats.length) {
           // l'élément le plus proche du doigt
           let best = Infinity;
@@ -228,7 +250,7 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
         map,
         flyTo: (lng, lat, zoom = 14.5) => map.flyTo({ center: [lng, lat], zoom, duration: 900 }),
         home: () => map.flyTo({ center: homeCenter(index), zoom: HOME_ZOOM, bearing: HOME_BEARING, pitch: 0, duration: 900 }),
-        fitItem: (id) => { const it = index.byId.get(id); if (!it?.lines.length) return; const b = new maplibregl.LngLatBounds(); it.lines.flat().forEach((c) => b.extend([c[0], c[1]])); map.fitBounds(b, { padding: { top: 90, bottom: 320, left: 50, right: 50 }, maxZoom: 15.5, duration: 900, bearing: map.getBearing() }); },
+        fitItem: (id) => { const bb = index.barById.get(id); if (bb) { map.flyTo({ center: [bb.lng, bb.lat], zoom: Math.max(map.getZoom(), 15), duration: 900, offset: [0, -120] }); return; } const it = index.byId.get(id); if (!it?.lines.length) return; const b = new maplibregl.LngLatBounds(); it.lines.flat().forEach((c) => b.extend([c[0], c[1]])); map.fitBounds(b, { padding: { top: 90, bottom: 320, left: 50, right: 50 }, maxZoom: 15.5, duration: 900, bearing: map.getBearing() }); },
         fitRoute: (r) => { const b = new maplibregl.LngLatBounds(); r.coords.forEach((c) => b.extend(c)); map.fitBounds(b, { padding: { top: 90, bottom: 360, left: 40, right: 40 }, maxZoom: 15, duration: 900, bearing: map.getBearing() }); },
       });
     });
@@ -241,6 +263,10 @@ export function DomainMap({ index, theme, route, me, pick, onReady, plagneUnlock
     const apply = () => (map.getSource('items') as GeoJSONSource | undefined)?.setData(itemsGeoJSON(index, doneSet.value, closedSet.value, plagneUnlocked, friendsDone, liveStatus));
     whenReady(map, apply);
   }, [doneSet.value, closedSet.value, plagneUnlocked, friendsDone, liveStatus]);
+  useEffect(() => {
+    const map = mapRef.current; if (!map) return;
+    whenReady(map, () => (map.getSource('bars') as GeoJSONSource | undefined)?.setData(barsGeoJSON(index)));
+  }, [state.value.drinks]);
   useEffect(() => {
     const map = mapRef.current; if (!map) return;
     const apply = () => (map.getSource('partial') as GeoJSONSource | undefined)?.setData(partialGeoJSON(index));
