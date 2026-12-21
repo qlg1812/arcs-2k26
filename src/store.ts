@@ -1,0 +1,81 @@
+// État local persistant (localStorage) : profil, journal des pistes faites, amis, préférences.
+import { signal, computed, effect } from '@preact/signals';
+import type { Level } from './data';
+
+export interface LogEntry { id: string; t: number }
+export interface Friend { id: string; name: string; emoji: string; color: string; done: string[]; xp: number; updated: number; source: 'qr' | 'online' }
+export interface Profile { id: string; name: string; emoji: string; color: string; allowed: Level[] }
+export interface State {
+  version: 1;
+  profile: Profile | null;
+  log: LogEntry[];
+  closed: string[]; // pistes/remontées marquées fermées à la main (évitées par les itinéraires)
+  friends: Record<string, Friend>;
+  challengesDone: Record<string, number>; // id défi -> date
+  seenBadges: string[];
+}
+
+const KEY = 'arcs2k26:v1';
+const uuid = () => (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36));
+
+function load(): State {
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (s && s.version === 1) return s;
+  } catch { /* ignore */ }
+  return { version: 1, profile: null, log: [], closed: [], friends: {}, challengesDone: {}, seenBadges: [] };
+}
+
+export const state = signal<State>(load());
+effect(() => { localStorage.setItem(KEY, JSON.stringify(state.value)); });
+
+export const update = (fn: (s: State) => State) => { state.value = fn(state.value); };
+
+export const doneSet = computed(() => new Set(state.value.log.map((l) => l.id)));
+export const closedSet = computed(() => new Set(state.value.closed));
+
+export function createProfile(name: string, emoji: string, color: string) {
+  update((s) => ({ ...s, profile: { id: uuid(), name, emoji, color, allowed: ['green', 'blue', 'red', 'black'] } }));
+}
+export function setProfile(p: Partial<Profile>) {
+  update((s) => ({ ...s, profile: { ...s.profile!, ...p } }));
+}
+export function addLog(ids: string[], t = Date.now()) {
+  update((s) => ({ ...s, log: [...s.log, ...ids.map((id, k) => ({ id, t: t + k }))] }));
+}
+export function undoLast(id: string) {
+  update((s) => {
+    const idx = s.log.map((l) => l.id).lastIndexOf(id);
+    if (idx < 0) return s;
+    const log = s.log.slice(); log.splice(idx, 1); return { ...s, log };
+  });
+}
+export function toggleClosed(id: string) {
+  update((s) => ({ ...s, closed: s.closed.includes(id) ? s.closed.filter((x) => x !== id) : [...s.closed, id] }));
+}
+export function upsertFriend(f: Friend) {
+  update((s) => {
+    const prev = s.friends[f.id];
+    if (prev && prev.updated > f.updated) return s;
+    return { ...s, friends: { ...s.friends, [f.id]: f } };
+  });
+}
+export function removeFriend(id: string) {
+  update((s) => { const friends = { ...s.friends }; delete friends[id]; return { ...s, friends }; });
+}
+export function markChallenge(id: string) {
+  update((s) => (s.challengesDone[id] ? s : { ...s, challengesDone: { ...s.challengesDone, [id]: Date.now() } }));
+}
+export function markBadgesSeen(ids: string[]) {
+  update((s) => ({ ...s, seenBadges: [...new Set([...s.seenBadges, ...ids])] }));
+}
+export function exportBackup() { return JSON.stringify(state.value); }
+export function importBackup(json: string) { const s = JSON.parse(json); if (s.version !== 1) throw new Error('Format inconnu'); state.value = s; }
+
+// UI éphémère
+export type Tab = 'map' | 'regions' | 'quests' | 'group' | 'me';
+export const tab = signal<Tab>('map');
+export const selectedId = signal<string | null>(null);
+export const toast = signal<{ text: string; xp?: number; key: number } | null>(null);
+export function showToast(text: string, xp?: number) { toast.value = { text, xp, key: Date.now() }; }
+export const focusRegion = signal<string | null>(null);

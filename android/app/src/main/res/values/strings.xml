@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Arcs 2k26</string>
+    <string name="title_activity_main">Arcs 2k26</string>
+    <string name="package_name">fr.arcs2k26.app</string>
+    <string name="custom_url_scheme">fr.arcs2k26.app</string>
+</resources>

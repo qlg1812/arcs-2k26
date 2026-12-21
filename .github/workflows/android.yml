@@ -1,0 +1,45 @@
+# Compile l'APK Android à chaque push sur main et le publie dans la release « apk-latest ».
+name: APK Android
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - name: Build web
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+          VITE_GROUP_CODE: ${{ vars.VITE_GROUP_CODE }}
+      - run: npx cap sync android
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+      - name: Gradle assembleRelease
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleRelease --no-daemon
+      - name: Renommer l'APK
+        run: cp android/app/build/outputs/apk/release/app-release.apk arcs-2k26.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: arcs-2k26-apk, path: arcs-2k26.apk }
+      - name: Publier dans la release apk-latest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: Arcs 2k26 — APK (dernière version)
+          body: |
+            APK Android compilé automatiquement (build #${{ github.run_number }}, commit ${{ github.sha }}).
+            Installation : télécharger arcs-2k26.apk sur le téléphone, l'ouvrir, autoriser « sources inconnues ».
+            Les mises à jour s'installent par-dessus sans perdre la progression.
+          files: arcs-2k26.apk
+          make_latest: true

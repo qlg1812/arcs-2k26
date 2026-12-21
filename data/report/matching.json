@@ -1,0 +1,10073 @@
+[
+ {
+  "id": "P3638",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Bergerie",
+  "officialName": "BERGERIE",
+  "level": "green",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P12112",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Bouquetins",
+  "officialName": "BOUQUETINS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/223966513",
+    "name": "Bouquetin",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   },
+   {
+    "id": "way/733981343",
+    "name": "Bouquetin",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3641",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Bozelet",
+  "officialName": "BOZELET",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/227760148",
+    "name": "Bozelet",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   },
+   {
+    "id": "way/262854246",
+    "name": "Bozelet",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3642",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Crepines",
+  "officialName": "CREPINES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/146351718",
+    "name": "Les Crepines",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3643",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Eterlou",
+  "officialName": "ETERLOU",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/644064013",
+    "name": "Éterlou",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3644",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Geisha",
+  "officialName": "GEISHA",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/146368965",
+    "name": "Geisha",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3648",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Levasset Bas",
+  "officialName": "LEVASSET BAS",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3649",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Liaison Verdons",
+  "officialName": "LIAISON VERDONS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/850577195",
+    "name": "Liaison Verdons",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   },
+   {
+    "id": "way/850577190",
+    "name": "Liaison Verdons",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3651",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Ravine",
+  "officialName": "RAVINE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/386763141",
+    "name": "Ravines",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3653",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Rossa",
+  "officialName": "ROSSA ",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3654",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Serac",
+  "officialName": "SERAC",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/146351717",
+    "name": "Le Serac",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3655",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Tome",
+  "officialName": "TOME",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/48117687",
+    "name": "La Tome",
+    "level": "blue",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3639",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Borseliers",
+  "officialName": "BORSELIERS",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/227635035",
+    "name": "Les Borseliers",
+    "level": "red",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3645",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Hara-Kiri",
+  "officialName": "HARA-KIRI",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/224256812",
+    "name": "Hara Kiri",
+    "level": "red",
+    "cost": 350,
+    "why": "nom"
+   },
+   {
+    "id": "way/52755271",
+    "name": "Hara-Kiri",
+    "level": "red",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3646",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Kamikaze",
+  "officialName": "KAMIKAZE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/769356642",
+    "name": "Kamikaze",
+    "level": "red",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3650",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Mont de la Guerre",
+  "officialName": "MONT DE LA GUERRE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/146368967",
+    "name": "Mont de la Guerre",
+    "level": "red",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11041",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Roc",
+  "officialName": "ROC",
+  "level": "red",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3652",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Tetras",
+  "officialName": "TETRAS",
+  "level": "red",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3640",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Bosses",
+  "officialName": "BOSSES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/676919403",
+    "name": "Bosses",
+    "level": "black",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3647",
+  "kind": "run",
+  "region": "champagny",
+  "name": "Les Bois",
+  "officialName": "LES BOIS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/227295526",
+    "name": "Les Bois",
+    "level": "black",
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3659",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Champagny",
+  "officialName": "CHAMPAGNY",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/818116195",
+    "name": "Champagny",
+    "level": null,
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3658",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Borseliers",
+  "officialName": "BORSELIERS.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/818116194",
+    "name": "Borseliers",
+    "level": null,
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3661",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Rossa",
+  "officialName": "ROSSA",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/818116191",
+    "name": "Rossa",
+    "level": null,
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3662",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Verdons Sud",
+  "officialName": "VERDONS SUD",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/32204938",
+    "name": "Verdons Sud",
+    "level": null,
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3656",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Aiglon",
+  "officialName": "AIGLON",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/223966510",
+    "name": "Aiglon",
+    "level": null,
+    "cost": 350,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3657",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Borseliers Iii",
+  "officialName": "BORSELIERS III",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L3660",
+  "kind": "lift",
+  "region": "champagny",
+  "name": "Eterlou",
+  "officialName": "ETERLOU.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3631",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Frete",
+  "officialName": "FRETE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1246248554",
+    "name": null,
+    "level": "blue",
+    "cost": 427,
+    "why": "proximité"
+   },
+   {
+    "id": "way/218242150",
+    "name": "La Frête",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3628",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Combe",
+  "officialName": "COMBE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 50,
+  "osm": [
+   {
+    "id": "way/770748267",
+    "name": "La Combe",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   },
+   {
+    "id": "way/227321076",
+    "name": "La Combe",
+    "level": "red",
+    "cost": 103,
+    "why": "nom"
+   },
+   {
+    "id": "way/1031029852",
+    "name": null,
+    "level": "red",
+    "cost": 424,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3632",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Lanche Ronde",
+  "officialName": "LANCHE RONDE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/218242138",
+    "name": "Lanche Ronde",
+    "level": "red",
+    "cost": 26,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3626",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Bellecote",
+  "officialName": "BELLECOTE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 83,
+  "osm": [
+   {
+    "id": "way/222285833",
+    "name": "Bellecôte",
+    "level": "black",
+    "cost": 47,
+    "why": "nom"
+   },
+   {
+    "id": "way/1160764230",
+    "name": "Bellecôte",
+    "level": "black",
+    "cost": 22,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3629",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Derochoir",
+  "officialName": "DEROCHOIR",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199569715",
+    "name": "Dérochoir",
+    "level": "black",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/770748266",
+    "name": "Dérochoir",
+    "level": "black",
+    "cost": 24,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3633",
+  "kind": "run",
+  "region": "glacier",
+  "name": "Rochu",
+  "officialName": "ROCHU",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 57,
+  "osm": [
+   {
+    "id": "way/222285834",
+    "name": "Le Rochu",
+    "level": "black",
+    "cost": 91,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L12864",
+  "kind": "lift",
+  "region": "glacier",
+  "name": "Glaciers 1 - Retour Roche de Mio",
+  "officialName": "GLACIERS 1 - Retour Roche de Mio",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L12837",
+  "kind": "lift",
+  "region": "glacier",
+  "name": "Glaciers 1 - Vers Live3000",
+  "officialName": "GLACIERS 1 - Vers Live3000",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L12865",
+  "kind": "lift",
+  "region": "glacier",
+  "name": "Glaciers 2",
+  "officialName": "GLACIERS 2",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "official-georef",
+  "coverage": 5,
+  "osm": [
+   {
+    "id": "way/1246919965",
+    "name": "Glaciers",
+    "level": null,
+    "cost": 39,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3635",
+  "kind": "lift",
+  "region": "glacier",
+  "name": "Chalet de Bellecôte",
+  "officialName": "CHALET DE BELLECÔTE",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/4303669",
+    "name": "Chalet de Bellecôte",
+    "level": null,
+    "cost": 330,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3663",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Barrieres",
+  "officialName": "BARRIERES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 93,
+  "osm": [
+   {
+    "id": "way/770408920",
+    "name": null,
+    "level": "blue",
+    "cost": 426,
+    "why": "proximité"
+   },
+   {
+    "id": "way/770408921",
+    "name": null,
+    "level": "blue",
+    "cost": 429,
+    "why": "proximité"
+   },
+   {
+    "id": "way/32204936",
+    "name": "Les Barrieres",
+    "level": "blue",
+    "cost": 37,
+    "why": "nom"
+   },
+   {
+    "id": "way/23961179",
+    "name": "Les Teppes, Les Barrieres",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3664",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Bauches",
+  "officialName": "BAUCHES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 64,
+  "osm": [
+   {
+    "id": "way/50811225",
+    "name": "Bauches",
+    "level": "blue",
+    "cost": 72,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3665",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Bijolin",
+  "officialName": "BIJOLIN",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3666",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Carroley",
+  "officialName": "CARROLEY",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 72,
+  "osm": [
+   {
+    "id": "way/224507379",
+    "name": null,
+    "level": "blue",
+    "cost": 427,
+    "why": "proximité"
+   },
+   {
+    "id": "way/626174633",
+    "name": "Carroley",
+    "level": "blue",
+    "cost": 53,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12074",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Dos Rond",
+  "officialName": "DOS ROND",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/48068269",
+    "name": "Dos Rond",
+    "level": "blue",
+    "cost": 329,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3675",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Mont Blanc",
+  "officialName": "MONT BLANC",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 60,
+  "osm": [
+   {
+    "id": "way/48058286",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 120,
+    "why": "nom"
+   },
+   {
+    "id": "way/1247311308",
+    "name": null,
+    "level": "blue",
+    "cost": 433,
+    "why": "proximité"
+   },
+   {
+    "id": "way/48069761",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 44,
+    "why": "nom"
+   },
+   {
+    "id": "way/1026063039",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 40,
+    "why": "nom"
+   },
+   {
+    "id": "way/1246919968",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 17,
+    "why": "nom"
+   },
+   {
+    "id": "way/1159153708",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/48069762",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/44644749",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/668762999",
+    "name": null,
+    "level": "blue",
+    "cost": 419,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1097038374",
+    "name": null,
+    "level": "blue",
+    "cost": 433,
+    "why": "proximité"
+   },
+   {
+    "id": "way/805795434",
+    "name": null,
+    "level": "blue",
+    "cost": 405,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1097038373",
+    "name": null,
+    "level": "blue",
+    "cost": 424,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1227846196",
+    "name": null,
+    "level": "blue",
+    "cost": 416,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1227846197",
+    "name": null,
+    "level": "blue",
+    "cost": 409,
+    "why": "proximité"
+   },
+   {
+    "id": "way/42838052",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 98,
+    "why": "nom"
+   },
+   {
+    "id": "way/1097038383",
+    "name": null,
+    "level": null,
+    "cost": 417,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1097038375",
+    "name": null,
+    "level": "blue",
+    "cost": 448,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3677",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Mouflon",
+  "officialName": "MOUFLON",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3678",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Myrtilles",
+  "officialName": "MYRTILLES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/977331945",
+    "name": "Myrtilles",
+    "level": "blue",
+    "cost": 13,
+    "why": "nom"
+   },
+   {
+    "id": "way/1227846187",
+    "name": null,
+    "level": "blue",
+    "cost": 439,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3680",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Pierres Blanches",
+  "officialName": "PIERRES BLANCHES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/48044864",
+    "name": "Pierres Blanches",
+    "level": "blue",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/224512202",
+    "name": null,
+    "level": "blue",
+    "cost": 430,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1227863874",
+    "name": null,
+    "level": "blue",
+    "cost": 435,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1227863873",
+    "name": null,
+    "level": "blue",
+    "cost": 451,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3681",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Plan Bois",
+  "officialName": "PLAN BOIS",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3682",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Replat",
+  "officialName": "REPLAT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 69,
+  "osm": [
+   {
+    "id": "way/625542954",
+    "name": null,
+    "level": "blue",
+    "cost": 426,
+    "why": "proximité"
+   },
+   {
+    "id": "way/157010698",
+    "name": "Replat",
+    "level": "blue",
+    "cost": 58,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3683",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Retour Lac Noir",
+  "officialName": "RETOUR LAC NOIR",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3684",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Route des Bauches",
+  "officialName": "ROUTE DES BAUCHES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 81,
+  "osm": [
+   {
+    "id": "way/212908949",
+    "name": "Route des Bauches",
+    "level": "blue",
+    "cost": 48,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3685",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Salla",
+  "officialName": "SALLA",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 33,
+  "osm": [
+   {
+    "id": "way/48068773",
+    "name": "Salla",
+    "level": "blue",
+    "cost": 65,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3687",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Teppes",
+  "officialName": "TEPPES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 29,
+  "osm": [
+   {
+    "id": "way/23961179",
+    "name": "Les Teppes",
+    "level": "blue",
+    "cost": 221,
+    "why": "nom"
+   },
+   {
+    "id": "way/23961179",
+    "name": "Les Teppes",
+    "level": "blue",
+    "cost": 79,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3667",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Coches",
+  "officialName": "COCHES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48058333",
+    "name": "Les Coches",
+    "level": "red",
+    "cost": 24,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3670",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Esselet",
+  "officialName": "ESSELET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 97,
+  "osm": [
+   {
+    "id": "way/48014754",
+    "name": "Esselet",
+    "level": "red",
+    "cost": 31,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3671",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "La Duy",
+  "officialName": "LA DUY",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48063896",
+    "name": "La Duy",
+    "level": "red",
+    "cost": 27,
+    "why": "nom"
+   },
+   {
+    "id": "way/1227846185",
+    "name": null,
+    "level": "red",
+    "cost": 445,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3674",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Marmottes",
+  "officialName": "MARMOTTES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 82,
+  "osm": [
+   {
+    "id": "way/32204935",
+    "name": "Les Marmottes",
+    "level": "red",
+    "cost": 320,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3676",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Montchavin",
+  "officialName": "MONTCHAVIN",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 94,
+  "osm": [
+   {
+    "id": "way/383420444",
+    "name": "Montchavin",
+    "level": "red",
+    "cost": 40,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3668",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Crozats",
+  "officialName": "CROZATS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 61,
+  "osm": [
+   {
+    "id": "way/42838054",
+    "name": "Crozats",
+    "level": "black",
+    "cost": 77,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3672",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Les Murs",
+  "officialName": "LES MURS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1126200590",
+    "name": "Murs",
+    "level": "black",
+    "cost": 15,
+    "why": "nom"
+   },
+   {
+    "id": "way/50837087",
+    "name": "Murs",
+    "level": "black",
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3673",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Malatray",
+  "officialName": "MALATRAY",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 91,
+  "osm": [
+   {
+    "id": "way/1489192836",
+    "name": "Malatray",
+    "level": "black",
+    "cost": 92,
+    "why": "nom"
+   },
+   {
+    "id": "way/1544597999",
+    "name": "Malatray",
+    "level": "black",
+    "cost": 13,
+    "why": "nom"
+   },
+   {
+    "id": "way/266605337",
+    "name": "Malatray",
+    "level": "black",
+    "cost": 102,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3679",
+  "kind": "run",
+  "region": "montchavin",
+  "name": "Pelees",
+  "officialName": "PELEES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48044862",
+    "name": "Les Pelées",
+    "level": "black",
+    "cost": 25,
+    "why": "nom"
+   },
+   {
+    "id": "way/48064235",
+    "name": "Les Pelées",
+    "level": "blue",
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3706",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Vanoise Express",
+  "officialName": "VANOISE EXPRESS MONTCHAVIN",
+  "level": null,
+  "liftType": "TRAM",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L3690",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Coches",
+  "officialName": "COCHES.",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48058430",
+    "name": "Les Coches",
+    "level": null,
+    "cost": 16,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3694",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Lac Noir",
+  "officialName": "LAC NOIR.",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/668763001",
+    "name": "Lac Noir",
+    "level": null,
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3705",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Télébuffette",
+  "officialName": "TÉLÉBUFFETTE",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/668763003",
+    "name": "Télébuffette",
+    "level": null,
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3689",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Bijolin",
+  "officialName": "BIJOLIN.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116199",
+    "name": "Bijolin",
+    "level": null,
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3691",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Crozats",
+  "officialName": "CROZATS.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": 32,
+  "osm": [
+   {
+    "id": "way/818116198",
+    "name": "Crozats",
+    "level": null,
+    "cost": 67,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3695",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Montchavin",
+  "officialName": "MONTCHAVIN.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/44644506",
+    "name": "Montchavin",
+    "level": null,
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3699",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Pierres Blanches",
+  "officialName": "PIERRES BLANCHES.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/44645540",
+    "name": "Pierres Blanches",
+    "level": null,
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3700",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Plan Bois",
+  "officialName": "PLAN BOIS.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48055454",
+    "name": "Plan Bois",
+    "level": null,
+    "cost": 8,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3688",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Bauches",
+  "officialName": "BAUCHES.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/211937636",
+    "name": "Bauches",
+    "level": null,
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3692",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Dos Rond",
+  "officialName": "DOS ROND.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/23024842",
+    "name": "Dos Rond",
+    "level": null,
+    "cost": 21,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3703",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Salla",
+  "officialName": "SALLA.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/23024845",
+    "name": "Salla",
+    "level": null,
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3693",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Ecureuils",
+  "officialName": "ECUREUILS",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/224527005",
+    "name": "Écureuils",
+    "level": null,
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3697",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Petit Sauget",
+  "officialName": "PETIT SAUGET",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48133972",
+    "name": "Petit Sauget",
+    "level": null,
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3701",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Plan Leschaux",
+  "officialName": "PLAN LESCHAUX",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/224512194",
+    "name": "Plan Leschaux",
+    "level": null,
+    "cost": 57,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3698",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Petits Loups",
+  "officialName": "PETITS LOUPS",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1019781484",
+    "name": "Petits Loups",
+    "level": null,
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3696",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Patinoire",
+  "officialName": "PATINOIRE",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/625504018",
+    "name": "Patinoire",
+    "level": null,
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3702",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Replat",
+  "officialName": "REPLAT..",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/23962991",
+    "name": "Replat",
+    "level": null,
+    "cost": 23,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3704",
+  "kind": "lift",
+  "region": "montchavin",
+  "name": "Sucette de Montchavin",
+  "officialName": "SUCETTE DE MONTCHAVIN",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199620658",
+    "name": "Sucette de Montchavin",
+    "level": null,
+    "cost": 8,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11186",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Ecole Aime 2000",
+  "officialName": "ECOLE AIME 2000",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/246488229",
+    "name": "École Aime 2000",
+    "level": "green",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/246488230",
+    "name": "École Aime 2000",
+    "level": "green",
+    "cost": 20,
+    "why": "nom"
+   },
+   {
+    "id": "way/157157586",
+    "name": "École Aime 2000",
+    "level": "green",
+    "cost": 53,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11201",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Praconduit",
+  "officialName": "PRACONDUIT",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 77,
+  "osm": [
+   {
+    "id": "way/224257274",
+    "name": "Praconduit",
+    "level": "green",
+    "cost": 44,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11184",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Edmond Blanchoz",
+  "officialName": "EDMOND BLANCHOZ",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/668715507",
+    "name": null,
+    "level": "blue",
+    "cost": 424,
+    "why": "proximité"
+   },
+   {
+    "id": "way/784766552",
+    "name": "Edmond Blanchoz",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/450070412",
+    "name": null,
+    "level": "blue",
+    "cost": 432,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P12079",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Edmond Blanchoz Bas",
+  "officialName": "EDMOND BLANCHOZ BAS",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P11190",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Golf",
+  "officialName": "GOLF",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 78,
+  "osm": [
+   {
+    "id": "way/260730379",
+    "name": "Golf",
+    "level": "blue",
+    "cost": 72,
+    "why": "nom"
+   },
+   {
+    "id": "way/1014472473",
+    "name": "Golf",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/818116178",
+    "name": "Golf",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/157157583",
+    "name": "Golf",
+    "level": "blue",
+    "cost": 41,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11192",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Halles",
+  "officialName": "HALLES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/399259145",
+    "name": "Les Halles",
+    "level": "blue",
+    "cost": 22,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11194",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Jean Marie",
+  "officialName": "JEAN MARIE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 82,
+  "osm": [
+   {
+    "id": "way/246488233",
+    "name": "Jean-Marie",
+    "level": "blue",
+    "cost": 38,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11195",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Loup Garou",
+  "officialName": "LOUP GAROU",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199571315",
+    "name": "Loup Garou",
+    "level": "blue",
+    "cost": 17,
+    "why": "nom"
+   },
+   {
+    "id": "way/668345477",
+    "name": null,
+    "level": "blue",
+    "cost": 428,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11198",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Mont St Sauveur",
+  "officialName": "MONT ST SAUVEUR",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P11200",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Pavane",
+  "officialName": "PAVANE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 96,
+  "osm": [
+   {
+    "id": "way/146183848",
+    "name": null,
+    "level": "blue",
+    "cost": 430,
+    "why": "proximité"
+   },
+   {
+    "id": "way/42654813",
+    "name": "Pavane",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   },
+   {
+    "id": "way/262853272",
+    "name": null,
+    "level": "blue",
+    "cost": 437,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1192844362",
+    "name": "Pavane",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/668715722",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1211191625",
+    "name": null,
+    "level": null,
+    "cost": 432,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11202",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Reservoir",
+  "officialName": "RESERVOIR",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/668715721",
+    "name": null,
+    "level": "blue",
+    "cost": 402,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1192844356",
+    "name": "Reservoir",
+    "level": "blue",
+    "cost": 33,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11204",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Sapins",
+  "officialName": "SAPINS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 25,
+  "osm": [
+   {
+    "id": "way/1097038370",
+    "name": null,
+    "level": null,
+    "cost": 404,
+    "why": "proximité"
+   },
+   {
+    "id": "way/383420442",
+    "name": null,
+    "level": "blue",
+    "cost": 438,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11182",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Andre Martzolf",
+  "officialName": "ANDRE MARTZOLF",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/247861630",
+    "name": "André Martzolf",
+    "level": "red",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11187",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Emile Allais",
+  "officialName": "EMILE ALLAIS",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/668715509",
+    "name": "Variante Emile Allais, Émile Allais",
+    "level": "blue",
+    "cost": 6,
+    "why": "nom"
+   },
+   {
+    "id": "way/260730377",
+    "name": "Émile Allais",
+    "level": "red",
+    "cost": 214,
+    "why": "nom"
+   },
+   {
+    "id": "way/818116177",
+    "name": "Émile Allais",
+    "level": "red",
+    "cost": 96,
+    "why": "nom"
+   },
+   {
+    "id": "way/818116177",
+    "name": "Émile Allais",
+    "level": "red",
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12108",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Gavotte",
+  "officialName": "GAVOTTE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/1544598000",
+    "name": "Gavotte",
+    "level": "red",
+    "cost": 55,
+    "why": "nom"
+   },
+   {
+    "id": "way/218242112",
+    "name": "Gavotte",
+    "level": "red",
+    "cost": 87,
+    "why": "nom"
+   },
+   {
+    "id": "way/399259147",
+    "name": "Gavotte",
+    "level": "red",
+    "cost": 316,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11193",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Java",
+  "officialName": "JAVA",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/42654806",
+    "name": "Java",
+    "level": "red",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/762726245",
+    "name": null,
+    "level": "red",
+    "cost": 439,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11197",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Les Mines",
+  "officialName": "LES MINES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 83,
+  "osm": [
+   {
+    "id": "way/270185442",
+    "name": "Les Mines",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11196",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Lovatiere",
+  "officialName": "LOVATIERE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/256982367",
+    "name": "Lovatière",
+    "level": "red",
+    "cost": 53,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11203",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Samba",
+  "officialName": "SAMBA",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 42,
+  "osm": [
+   {
+    "id": "way/146225810",
+    "name": "Samba",
+    "level": "red",
+    "cost": 26,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11183",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Coqs",
+  "officialName": "COQS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 48,
+  "osm": [
+   {
+    "id": "way/399721194",
+    "name": "Les Coqs",
+    "level": "black",
+    "cost": 61,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11185",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Crete Cote",
+  "officialName": "CRETE COTE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 83,
+  "osm": [
+   {
+    "id": "way/668715507",
+    "name": "Crête-Côte",
+    "level": "blue",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/232155744",
+    "name": "Crête-Côte",
+    "level": "black",
+    "cost": 38,
+    "why": "nom"
+   },
+   {
+    "id": "way/668715508",
+    "name": "Crête-Côte",
+    "level": "black",
+    "cost": 26,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12107",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Etroits",
+  "officialName": "ETROITS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 84,
+  "osm": [
+   {
+    "id": "way/1544598002",
+    "name": "Les Étroits",
+    "level": "black",
+    "cost": 37,
+    "why": "nom"
+   },
+   {
+    "id": "way/51045644",
+    "name": "Les Étroits",
+    "level": "black",
+    "cost": 40,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12109",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Grande Pente",
+  "officialName": "GRANDE PENTE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 93,
+  "osm": [
+   {
+    "id": "way/1544598001",
+    "name": "Grande Pente",
+    "level": "black",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/218242113",
+    "name": "Grande Pente",
+    "level": "black",
+    "cost": 37,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11580",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Morbleu",
+  "officialName": "MORBLEU",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 71,
+  "osm": [
+   {
+    "id": "way/199571318",
+    "name": "Morbleu",
+    "level": "black",
+    "cost": 52,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12110",
+  "kind": "run",
+  "region": "aime2000",
+  "name": "Palsembleu",
+  "officialName": "PALSEMBLEU",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 94,
+  "osm": [
+   {
+    "id": "way/383420441",
+    "name": "Palsembleu",
+    "level": "black",
+    "cost": 35,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11215",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Télémetro",
+  "officialName": "TÉLÉMETRO",
+  "level": null,
+  "liftType": "TRAM",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/53557729",
+    "name": "Télémétro",
+    "level": null,
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11206",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Bécoin",
+  "officialName": "BÉCOIN",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116181",
+    "name": "Bécoin",
+    "level": null,
+    "cost": 27,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11210",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Golf",
+  "officialName": "GOLF.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295871",
+    "name": "Golf",
+    "level": null,
+    "cost": 28,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11211",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Plagne 1800",
+  "officialName": "PLAGNE 1800",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L11205",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Aime la Plagne",
+  "officialName": "AIME LA PLAGNE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/399259146",
+    "name": "Aime-la-Plagne",
+    "level": null,
+    "cost": 315,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11207",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Cretes",
+  "officialName": "CRETES",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/23046657",
+    "name": "Crêtes",
+    "level": null,
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11208",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Dromadaire",
+  "officialName": "DROMADAIRE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/232448591",
+    "name": "Dromadaire",
+    "level": null,
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11212",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Praconduit",
+  "officialName": "PRACONDUIT.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199571314",
+    "name": "Praconduit",
+    "level": null,
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11214",
+  "kind": "lift",
+  "region": "aime2000",
+  "name": "Stade",
+  "officialName": "STADE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295877",
+    "name": "Stade",
+    "level": null,
+    "cost": 4,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12189",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Belle Plagne Débutant",
+  "officialName": "BELLE PLAGNE DÉBUTANT",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/380399505",
+    "name": null,
+    "level": "green",
+    "cost": 441,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3605",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Ourson",
+  "officialName": "OURSON",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1489192847",
+    "name": null,
+    "level": "green",
+    "cost": 443,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1487756045",
+    "name": "Ourson",
+    "level": "green",
+    "cost": 71,
+    "why": "nom"
+   },
+   {
+    "id": "way/1489192848",
+    "name": null,
+    "level": "green",
+    "cost": 452,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3592",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Arolles",
+  "officialName": "AROLLES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 98,
+  "osm": [
+   {
+    "id": "way/654740468",
+    "name": "Les Arolles",
+    "level": "blue",
+    "cost": 31,
+    "why": "nom"
+   },
+   {
+    "id": "way/654740470",
+    "name": "Les Arolles",
+    "level": "blue",
+    "cost": 18,
+    "why": "nom"
+   },
+   {
+    "id": "way/1159844846",
+    "name": null,
+    "level": "blue",
+    "cost": 415,
+    "why": "proximité"
+   },
+   {
+    "id": "way/380399508",
+    "name": "Arolles",
+    "level": "blue",
+    "cost": 84,
+    "why": "nom"
+   },
+   {
+    "id": "way/1488184087",
+    "name": null,
+    "level": "blue",
+    "cost": 452,
+    "why": "proximité"
+   },
+   {
+    "id": "way/52755273",
+    "name": "Les Arolles",
+    "level": "blue",
+    "cost": 29,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3593",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Arpette",
+  "officialName": "ARPETTE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 75,
+  "osm": [
+   {
+    "id": "way/626144931",
+    "name": "L'Arpette",
+    "level": "blue",
+    "cost": 48,
+    "why": "nom"
+   },
+   {
+    "id": "way/1487756041",
+    "name": null,
+    "level": "blue",
+    "cost": 438,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3594",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Belle Plagne",
+  "officialName": "BELLE PLAGNE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 89,
+  "osm": [
+   {
+    "id": "way/1247201434",
+    "name": null,
+    "level": "blue",
+    "cost": 414,
+    "why": "proximité"
+   },
+   {
+    "id": "way/263344683",
+    "name": null,
+    "level": "blue",
+    "cost": 443,
+    "why": "proximité"
+   },
+   {
+    "id": "way/380399500",
+    "name": "Belle Plagne",
+    "level": "blue",
+    "cost": 47,
+    "why": "nom"
+   },
+   {
+    "id": "way/263344681",
+    "name": "Belle Plagne",
+    "level": "blue",
+    "cost": 51,
+    "why": "nom"
+   },
+   {
+    "id": "way/52755222",
+    "name": null,
+    "level": "blue",
+    "cost": 450,
+    "why": "proximité"
+   },
+   {
+    "id": "way/263344680",
+    "name": "Belle Plagne",
+    "level": "blue",
+    "cost": 21,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3595",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Blanchets",
+  "officialName": "BLANCHETS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/226833481",
+    "name": "Blanchets",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/226833481",
+    "name": "Blanchets",
+    "level": "blue",
+    "cost": 27,
+    "why": "nom"
+   },
+   {
+    "id": "way/226833481",
+    "name": "Blanchets, Les Ours",
+    "level": "blue",
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3596",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Bretelle Trieuse",
+  "officialName": "BRETELLE TRIEUSE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/42838048",
+    "name": "Bretelle Trieuse",
+    "level": "blue",
+    "cost": 37,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3597",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Dunes",
+  "officialName": "DUNES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 79,
+  "osm": [
+   {
+    "id": "way/218242118",
+    "name": "Les Dunes",
+    "level": "blue",
+    "cost": 55,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3599",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Laines",
+  "officialName": "LAINES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 41,
+  "osm": [
+   {
+    "id": "way/508696811",
+    "name": "Les Laines",
+    "level": "blue",
+    "cost": 543,
+    "why": "nom"
+   },
+   {
+    "id": "way/23950900",
+    "name": "Les Laines",
+    "level": "blue",
+    "cost": 237,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3600",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Leitchoums",
+  "officialName": "LEITCHOUMS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1488184081",
+    "name": "Les Leitchoums",
+    "level": "blue",
+    "cost": 24,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3601",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Levasset Haut",
+  "officialName": "LEVASSET HAUT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/227295524",
+    "name": "Levasset",
+    "level": "blue",
+    "cost": 398,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3604",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Ours",
+  "officialName": "OURS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/676885594",
+    "name": "Les Ours",
+    "level": "blue",
+    "cost": 33,
+    "why": "nom"
+   },
+   {
+    "id": "way/508696332",
+    "name": "Les Ours",
+    "level": "blue",
+    "cost": 40,
+    "why": "nom"
+   },
+   {
+    "id": "way/676885594",
+    "name": "Les Ours",
+    "level": "blue",
+    "cost": 48,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3606",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Quillis",
+  "officialName": "QUILLIS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/32204946",
+    "name": "Quillis",
+    "level": "blue",
+    "cost": 392,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3607",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Rhodos",
+  "officialName": "RHODOS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 90,
+  "osm": [
+   {
+    "id": "way/330227002",
+    "name": "Rhodos",
+    "level": "blue",
+    "cost": 42,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3608",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Roc du Diable",
+  "officialName": "ROC DU DIABLE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/330227001",
+    "name": "Roc du Diable",
+    "level": "blue",
+    "cost": 68,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3610",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Trieuse Bas",
+  "officialName": "TRIEUSE BAS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1488184084",
+    "name": "Trieuse Bas",
+    "level": "blue",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3611",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Tunnel",
+  "officialName": "TUNNEL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 83,
+  "osm": [
+   {
+    "id": "way/23949481",
+    "name": "Le Tunnel",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/218242116",
+    "name": "Le Tunnel",
+    "level": "blue",
+    "cost": 20,
+    "why": "nom"
+   },
+   {
+    "id": "way/1487756048",
+    "name": null,
+    "level": "blue",
+    "cost": 454,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1488184082",
+    "name": "Tunnel",
+    "level": "blue",
+    "cost": 11,
+    "why": "nom"
+   },
+   {
+    "id": "way/218242117",
+    "name": "Le Tunnel",
+    "level": "blue",
+    "cost": 87,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12111",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Inversens",
+  "officialName": "INVERSENS",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 97,
+  "osm": [
+   {
+    "id": "way/32204935",
+    "name": "Les Marmottes, Les Inversens",
+    "level": "red",
+    "cost": 5,
+    "why": "nom"
+   },
+   {
+    "id": "way/32204935",
+    "name": "Les Marmottes, Crozats, Les Inversens",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   },
+   {
+    "id": "way/52755209",
+    "name": "Les Inversens",
+    "level": "red",
+    "cost": 31,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3602",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Lognan",
+  "officialName": "LOGNAN",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/218242115",
+    "name": "Lognan",
+    "level": "red",
+    "cost": 34,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3609",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Sources",
+  "officialName": "SOURCES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/23961180",
+    "name": "Les Sources",
+    "level": "red",
+    "cost": 372,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3603",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Mio",
+  "officialName": "MIO",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/1160764231",
+    "name": "La Mio",
+    "level": "black",
+    "cost": 430,
+    "why": "nom"
+   },
+   {
+    "id": "way/1160764232",
+    "name": "La Mio",
+    "level": "black",
+    "cost": 428,
+    "why": "nom"
+   },
+   {
+    "id": "way/226839518",
+    "name": "La Mio",
+    "level": "black",
+    "cost": 416,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P72057",
+  "kind": "run",
+  "region": "bellecote",
+  "name": "Pentue",
+  "officialName": "PENTUE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/1487758109",
+    "name": "Pentue",
+    "level": "black",
+    "cost": 418,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3614",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Belle Plagne",
+  "officialName": "BELLE PLAGNE.",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116183",
+    "name": "Belle Plagne",
+    "level": null,
+    "cost": 8,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L72059",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Roche de Mio 1",
+  "officialName": "ROCHE DE MIO 1",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1445270081",
+    "name": "Roche de Mio 1",
+    "level": null,
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L72060",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Roche de Mio 2",
+  "officialName": "ROCHE DE MIO 2",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/1445270083",
+    "name": "Roche de Mio 2",
+    "level": null,
+    "cost": 378,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3613",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Arpette",
+  "officialName": "ARPETTE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116187",
+    "name": "Arpette",
+    "level": null,
+    "cost": 46,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3616",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Blanchets",
+  "officialName": "BLANCHETS",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/4295796",
+    "name": "Blanchets",
+    "level": null,
+    "cost": 325,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3617",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Carella",
+  "officialName": "CARELLA",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/818116188",
+    "name": "Carella",
+    "level": null,
+    "cost": 402,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3619",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Colosses",
+  "officialName": "COLOSSES",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116184",
+    "name": "Colosses",
+    "level": null,
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3620",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Inversens",
+  "officialName": "INVERSENS.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 93,
+  "osm": [
+   {
+    "id": "way/4295800",
+    "name": "Inversens",
+    "level": null,
+    "cost": 55,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3623",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Quillis",
+  "officialName": "QUILLIS.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/226833473",
+    "name": "Quillis",
+    "level": null,
+    "cost": 387,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3618",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Col de Forcle",
+  "officialName": "COL DE FORCLE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295772",
+    "name": "Col de Forcle",
+    "level": null,
+    "cost": 20,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3625",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Tyrolien",
+  "officialName": "TYROLIEN",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199621743",
+    "name": "Tyrolien",
+    "level": null,
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3612",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Ange",
+  "officialName": "ANGE",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/931397072",
+    "name": "Ange",
+    "level": null,
+    "cost": 27,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3615",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Belle Plagne",
+  "officialName": "BELLE PLAGNE",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/380399497",
+    "name": "Belle Plagne",
+    "level": null,
+    "cost": 21,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3621",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Ourson",
+  "officialName": "OURSON",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/224261272",
+    "name": "Ourson",
+    "level": null,
+    "cost": 4,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3622",
+  "kind": "lift",
+  "region": "bellecote",
+  "name": "Plateau de Carella",
+  "officialName": "PLATEAU DE CARELLA",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/52755195",
+    "name": "Plateau de Carella",
+    "level": null,
+    "cost": 396,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11110",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Biquet",
+  "officialName": "BIQUET",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 79,
+  "osm": [
+   {
+    "id": "way/224256815",
+    "name": null,
+    "level": "green",
+    "cost": 414,
+    "why": "proximité"
+   },
+   {
+    "id": "way/768953244",
+    "name": "Biquet",
+    "level": "green",
+    "cost": 21,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11107",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Indiens",
+  "officialName": "INDIENS",
+  "level": "green",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P11112",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Boulevard",
+  "officialName": "BOULEVARD",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/218242140",
+    "name": "Boulevard",
+    "level": "blue",
+    "cost": 10,
+    "why": "nom"
+   },
+   {
+    "id": "way/246488259",
+    "name": "Boulevard",
+    "level": "blue",
+    "cost": 10,
+    "why": "nom"
+   },
+   {
+    "id": "way/256983047",
+    "name": "Boulevard",
+    "level": "blue",
+    "cost": 78,
+    "why": "nom"
+   },
+   {
+    "id": "way/246488260",
+    "name": "Boulevard",
+    "level": "blue",
+    "cost": 17,
+    "why": "nom"
+   },
+   {
+    "id": "way/668345478",
+    "name": null,
+    "level": "blue",
+    "cost": 424,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11114",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Bridge",
+  "officialName": "BRIDGE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 91,
+  "osm": [
+   {
+    "id": "way/1352353982",
+    "name": "Bridge",
+    "level": "blue",
+    "cost": 10,
+    "why": "nom"
+   },
+   {
+    "id": "way/146343527",
+    "name": "Bridge",
+    "level": "blue",
+    "cost": 112,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11115",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Capella",
+  "officialName": "CAPELLA",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 82,
+  "osm": [
+   {
+    "id": "way/42654783",
+    "name": "Capella",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11117",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Chevrette",
+  "officialName": "CHEVRETTE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 92,
+  "osm": [
+   {
+    "id": "way/1352157891",
+    "name": "Chevrette",
+    "level": "blue",
+    "cost": 72,
+    "why": "nom"
+   },
+   {
+    "id": "way/52755192",
+    "name": null,
+    "level": "blue",
+    "cost": 434,
+    "why": "proximité"
+   },
+   {
+    "id": "way/224256816",
+    "name": "Chevrette",
+    "level": "blue",
+    "cost": 104,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11118",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Dou du Praz",
+  "officialName": "DOU DU PRAZ",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 93,
+  "osm": [
+   {
+    "id": "way/263020502",
+    "name": "Dou du Praz",
+    "level": "blue",
+    "cost": 77,
+    "why": "nom"
+   },
+   {
+    "id": "way/42838043",
+    "name": "Dou du Praz",
+    "level": "blue",
+    "cost": 43,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11119",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Ecartee",
+  "officialName": "ECARTEE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/330663603",
+    "name": "Écartée",
+    "level": "blue",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/1352703242",
+    "name": "Écartée",
+    "level": "blue",
+    "cost": 201,
+    "why": "nom"
+   },
+   {
+    "id": "way/768952270",
+    "name": "Écartée",
+    "level": "blue",
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11121",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Les Croes",
+  "officialName": "LES CROES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 38,
+  "osm": [
+   {
+    "id": "way/768953663",
+    "name": null,
+    "level": "blue",
+    "cost": 417,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11122",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Marie Chantal",
+  "officialName": "MARIE CHANTAL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/51043296",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1352169378",
+    "name": null,
+    "level": null,
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/668112279",
+    "name": "Marie Chantal",
+    "level": "blue",
+    "cost": 59,
+    "why": "nom"
+   },
+   {
+    "id": "way/51043108",
+    "name": "Marie Chantal",
+    "level": "blue",
+    "cost": 30,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11123",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Mira",
+  "officialName": "MIRA",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 87,
+  "osm": [
+   {
+    "id": "way/1344755005",
+    "name": null,
+    "level": "blue",
+    "cost": 457,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1352157890",
+    "name": null,
+    "level": "blue",
+    "cost": 409,
+    "why": "proximité"
+   },
+   {
+    "id": "way/256983323",
+    "name": null,
+    "level": "blue",
+    "cost": 450,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1352157889",
+    "name": null,
+    "level": null,
+    "cost": 407,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1352353988",
+    "name": "Mira",
+    "level": "blue",
+    "cost": 31,
+    "why": "nom"
+   },
+   {
+    "id": "way/1352353983",
+    "name": "Mira",
+    "level": "blue",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/1352703240",
+    "name": "Mira",
+    "level": "blue",
+    "cost": 53,
+    "why": "nom"
+   },
+   {
+    "id": "way/770417739",
+    "name": null,
+    "level": null,
+    "cost": 450,
+    "why": "proximité"
+   },
+   {
+    "id": "way/52755282",
+    "name": null,
+    "level": "blue",
+    "cost": 421,
+    "why": "proximité"
+   },
+   {
+    "id": "way/212908961",
+    "name": null,
+    "level": "blue",
+    "cost": 427,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P12080",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Mira Bas",
+  "officialName": "MIRA BAS",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P11124",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Petite Rochette",
+  "officialName": "PETITE ROCHETTE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/769356643",
+    "name": "Petite Rochette",
+    "level": "blue",
+    "cost": 366,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11125",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Puy du Fou",
+  "officialName": "PUY DU FOU",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/156976326",
+    "name": "Puy du Fou",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   },
+   {
+    "id": "way/676871400",
+    "name": null,
+    "level": "blue",
+    "cost": 425,
+    "why": "proximité"
+   },
+   {
+    "id": "way/668301877",
+    "name": null,
+    "level": null,
+    "cost": 450,
+    "why": "proximité"
+   },
+   {
+    "id": "way/156976326",
+    "name": "Puy du Fou, Colorado Park",
+    "level": "blue",
+    "cost": 5,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11126",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Ramy",
+  "officialName": "RAMY",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 98,
+  "osm": [
+   {
+    "id": "way/1344755004",
+    "name": null,
+    "level": "blue",
+    "cost": 439,
+    "why": "proximité"
+   },
+   {
+    "id": "way/146343529",
+    "name": "Ramy",
+    "level": "blue",
+    "cost": 32,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11128",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Soleil",
+  "officialName": "SOLEIL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 94,
+  "osm": [
+   {
+    "id": "way/269860710",
+    "name": "Soleil",
+    "level": "blue",
+    "cost": 30,
+    "why": "nom"
+   },
+   {
+    "id": "way/768952271",
+    "name": "Soleil",
+    "level": "blue",
+    "cost": 34,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11129",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Trieuse Haut",
+  "officialName": "TRIEUSE HAUT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 71,
+  "osm": [
+   {
+    "id": "way/51044673",
+    "name": "Trieuse",
+    "level": "blue",
+    "cost": 58,
+    "why": "nom"
+   },
+   {
+    "id": "way/42838050",
+    "name": "Trieuse",
+    "level": "blue",
+    "cost": 479,
+    "why": "nom"
+   },
+   {
+    "id": "way/48133052",
+    "name": "Trieuse",
+    "level": "blue",
+    "cost": 307,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11130",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Vega",
+  "officialName": "VEGA",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/224994301",
+    "name": "Vega",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11131",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Verdons",
+  "officialName": "VERDONS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/669189284",
+    "name": null,
+    "level": null,
+    "cost": 448,
+    "why": "proximité"
+   },
+   {
+    "id": "way/218242131",
+    "name": "Verdons",
+    "level": "blue",
+    "cost": 20,
+    "why": "nom"
+   },
+   {
+    "id": "way/1100781003",
+    "name": "Verdons",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   },
+   {
+    "id": "way/1159844847",
+    "name": null,
+    "level": "blue",
+    "cost": 439,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11108",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Banzaï",
+  "officialName": "BANZAÏ",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/51044940",
+    "name": "Banzaï",
+    "level": "red",
+    "cost": 34,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11116",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Carina",
+  "officialName": "CARINA",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 53,
+  "osm": [
+   {
+    "id": "way/218242142",
+    "name": null,
+    "level": "red",
+    "cost": 467,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P11120",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Frisbee",
+  "officialName": "FRISBEE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/676919406",
+    "name": "Frisbee",
+    "level": "black",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P11414",
+  "kind": "run",
+  "region": "plagnecentre",
+  "name": "Rochette",
+  "officialName": "ROCHETTE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 78,
+  "osm": [
+   {
+    "id": "way/218242124",
+    "name": "Rochette",
+    "level": "black",
+    "cost": 33,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11140",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Funiplagne Grande Rochette",
+  "officialName": "FUNIPLAGNE GRANDE ROCHETTE",
+  "level": null,
+  "liftType": "FUNITEL",
+  "source": "osm",
+  "coverage": 86,
+  "osm": [
+   {
+    "id": "way/4295787",
+    "name": "Funiplagne Grande Rochette",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11142",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Télébus",
+  "officialName": "TÉLÉBUS",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/146351719",
+    "name": "Télébus",
+    "level": null,
+    "cost": 3,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11133",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Bergerie",
+  "officialName": "BERGERIE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/51044300",
+    "name": "Bergerie",
+    "level": null,
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11137",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Colorado",
+  "officialName": "COLORADO",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/818116182",
+    "name": "Colorado",
+    "level": null,
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11143",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Lovatière",
+  "officialName": "LOVATIÈRE",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/907401659",
+    "name": "Lovatière",
+    "level": null,
+    "cost": 16,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11135",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Boulevard",
+  "officialName": "BOULEVARD.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/52755279",
+    "name": "Boulevard",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11141",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Mélèzes",
+  "officialName": "MÉLÈZES",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/51044499",
+    "name": "Mélèzes",
+    "level": null,
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11132",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Aollets",
+  "officialName": "AOLLETS",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/31297124",
+    "name": "Aollets",
+    "level": null,
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11134",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Biquet",
+  "officialName": "BIQUET.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/216496594",
+    "name": "Biquet",
+    "level": null,
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11136",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Chevrette",
+  "officialName": "CHEVRETTE.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/31297125",
+    "name": "Chevrette",
+    "level": null,
+    "cost": 34,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11138",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Dou du Praz",
+  "officialName": "DOU DU PRAZ.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/324232742",
+    "name": "Dou du Praz",
+    "level": null,
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11139",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "France",
+  "officialName": "FRANCE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/246488261",
+    "name": "Le France",
+    "level": null,
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11144",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Indiens",
+  "officialName": "INDIENS",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L11153",
+  "kind": "lift",
+  "region": "plagnecentre",
+  "name": "Solu",
+  "officialName": "SOLU",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/52755277",
+    "name": "Solu",
+    "level": null,
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3710",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Ecole Montalbert",
+  "officialName": "ECOLE MONTALBERT",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/146188253",
+    "name": "École Montalbert",
+    "level": "green",
+    "cost": 20,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3719",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Prajourdan",
+  "officialName": "PRAJOURDAN",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1489192842",
+    "name": null,
+    "level": "green",
+    "cost": 421,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1489192841",
+    "name": null,
+    "level": "green",
+    "cost": 422,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1489192839",
+    "name": "Prajourdan",
+    "level": "green",
+    "cost": 45,
+    "why": "nom"
+   },
+   {
+    "id": "way/1489192843",
+    "name": null,
+    "level": "green",
+    "cost": 436,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3707",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Adrets",
+  "officialName": "ADRETS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/363926743",
+    "name": "Les Adrets",
+    "level": "blue",
+    "cost": 29,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3712",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Gentil",
+  "officialName": "GENTIL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 86,
+  "osm": [
+   {
+    "id": "way/1313864620",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 7,
+    "why": "nom"
+   },
+   {
+    "id": "way/407568054",
+    "name": null,
+    "level": "blue",
+    "cost": 408,
+    "why": "proximité"
+   },
+   {
+    "id": "way/366653099",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 15,
+    "why": "nom"
+   },
+   {
+    "id": "way/330371318",
+    "name": "Gentil",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   },
+   {
+    "id": "way/1313864618",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1313864621",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 14,
+    "why": "nom"
+   },
+   {
+    "id": "way/1550318811",
+    "name": null,
+    "level": "blue",
+    "cost": 461,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1078816460",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 14,
+    "why": "nom"
+   },
+   {
+    "id": "way/1313864619",
+    "name": "Le Gentil",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P71375",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Jarsey",
+  "officialName": "JARSEY",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3714",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Lutins",
+  "officialName": "LUTINS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/251220456",
+    "name": "Lutins",
+    "level": "blue",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12076",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Montalbert Bas",
+  "officialName": "MONTALBERT BAS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/377280407",
+    "name": "Montalbert",
+    "level": "blue",
+    "cost": 86,
+    "why": "nom"
+   },
+   {
+    "id": "way/377280403",
+    "name": "Montalbert",
+    "level": "blue",
+    "cost": 264,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3716",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Montalbert Haut",
+  "officialName": "MONTALBERT HAUT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 38,
+  "osm": [
+   {
+    "id": "way/1489192846",
+    "name": null,
+    "level": "blue",
+    "cost": 430,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1489192844",
+    "name": null,
+    "level": "blue",
+    "cost": 415,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1489192845",
+    "name": null,
+    "level": "blue",
+    "cost": 407,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3718",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Plantes",
+  "officialName": "PLANTES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 84,
+  "osm": [
+   {
+    "id": "way/146202428",
+    "name": "Plantes",
+    "level": "blue",
+    "cost": 73,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3720",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Pralioud",
+  "officialName": "PRALIOUD",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/407568063",
+    "name": null,
+    "level": "blue",
+    "cost": 446,
+    "why": "proximité"
+   },
+   {
+    "id": "way/383420439",
+    "name": "Pralioud",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3721",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Pravendue",
+  "officialName": "PRAVENDUE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/330226997",
+    "name": "Pravendue",
+    "level": "blue",
+    "cost": 25,
+    "why": "nom"
+   },
+   {
+    "id": "way/330226998",
+    "name": "Pravendue",
+    "level": "blue",
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3708",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Bois Croizelin",
+  "officialName": "BOIS CROIZELIN",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 89,
+  "osm": [
+   {
+    "id": "way/146202424",
+    "name": "Bois Crozelin",
+    "level": "red",
+    "cost": 42,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3709",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Bovet",
+  "officialName": "BOVET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/146202425",
+    "name": "Bovet",
+    "level": "blue",
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3711",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Fornelet",
+  "officialName": "FORNELET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/402770893",
+    "name": null,
+    "level": "red",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/363926732",
+    "name": "Fornelet",
+    "level": "red",
+    "cost": 10,
+    "why": "nom"
+   },
+   {
+    "id": "way/377280404",
+    "name": "Fornelet",
+    "level": "red",
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P12082",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Fornelet Bas",
+  "officialName": "FORNELET BAS",
+  "level": "red",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3713",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Grenouilles",
+  "officialName": "GRENOUILLES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 84,
+  "osm": [
+   {
+    "id": "way/24424212",
+    "name": "Les Grenouilles",
+    "level": "red",
+    "cost": 47,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3715",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Maignonne",
+  "officialName": "MAIGNONNE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/146202427",
+    "name": "Maignonne",
+    "level": "red",
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3717",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Mur des Adrets",
+  "officialName": "MUR DES ADRETS",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/157157584",
+    "name": "Mur des Adrets",
+    "level": "red",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3722",
+  "kind": "run",
+  "region": "montalbert",
+  "name": "Roclisse",
+  "officialName": "ROCLISSE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/146202430",
+    "name": "Roclisse",
+    "level": "red",
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3728",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Montalbert",
+  "officialName": "MONTALBERT.",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/363926740",
+    "name": "Montalbert",
+    "level": null,
+    "cost": 28,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11209",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Envers",
+  "officialName": "ENVERS",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/450070411",
+    "name": "Envers",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L11213",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Roche",
+  "officialName": "ROCHE",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295861",
+    "name": "La Roche",
+    "level": null,
+    "cost": 17,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3724",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Adrets",
+  "officialName": "ADRETS.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295793",
+    "name": "Adrets",
+    "level": null,
+    "cost": 23,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3725",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Gentil",
+  "officialName": "GENTIL.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L3726",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Grangette",
+  "officialName": "GRANGETTE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/368613187",
+    "name": "Grangette",
+    "level": null,
+    "cost": 16,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3727",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Grenouilles",
+  "officialName": "GRENOUILLES.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/23058566",
+    "name": "Grenouilles",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3729",
+  "kind": "lift",
+  "region": "montalbert",
+  "name": "Montalbert",
+  "officialName": "MONTALBERT..",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/4295887",
+    "name": "Montalbert",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3837",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Jardin Millerette",
+  "officialName": "JARDIN MILLERETTE",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220758948",
+    "name": "Jardin Millerette",
+    "level": "blue",
+    "cost": 8,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3838",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Piste des Animaux",
+  "officialName": "PISTE DES ANIMAUX",
+  "level": "green",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3839",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Vezaille",
+  "officialName": "VEZAILLE",
+  "level": "green",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3840",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Arpette 1",
+  "officialName": "ARPETTE 1",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 98,
+  "osm": [
+   {
+    "id": "way/769363522",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819163072",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 292,
+    "why": "nom"
+   },
+   {
+    "id": "way/1158640170",
+    "name": null,
+    "level": "blue",
+    "cost": 449,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819532443",
+    "name": null,
+    "level": "blue",
+    "cost": 413,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1080302747",
+    "name": null,
+    "level": null,
+    "cost": 456,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1158640167",
+    "name": null,
+    "level": "blue",
+    "cost": 426,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3841",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Belvedere 3",
+  "officialName": "BELVEDERE 3",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/226837864",
+    "name": "Belvédère",
+    "level": "blue",
+    "cost": 320,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3842",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Belvedere 4",
+  "officialName": "BELVEDERE 4",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 55,
+  "osm": [
+   {
+    "id": "way/1246919974",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/931397068",
+    "name": "Belvédère",
+    "level": "blue",
+    "cost": 39,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3843",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Bois de Saule",
+  "officialName": "BOIS DE SAULE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/973151498",
+    "name": "Bois de Saule",
+    "level": "blue",
+    "cost": 11,
+    "why": "nom"
+   },
+   {
+    "id": "way/822092036",
+    "name": "Bois de Saule",
+    "level": "blue",
+    "cost": 39,
+    "why": "nom"
+   },
+   {
+    "id": "way/262845949",
+    "name": "Bois de Saule",
+    "level": "blue",
+    "cost": 18,
+    "why": "nom"
+   },
+   {
+    "id": "way/1311601678",
+    "name": "Bois de Saule",
+    "level": "blue",
+    "cost": 56,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3844",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Clapet",
+  "officialName": "CLAPET",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1084242295",
+    "name": "Clapet",
+    "level": "blue",
+    "cost": 26,
+    "why": "nom"
+   },
+   {
+    "id": "way/226837866",
+    "name": "Clapet",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/1084242294",
+    "name": "Clapet",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/819153494",
+    "name": "Clapet",
+    "level": "blue",
+    "cost": 27,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3845",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Combettes",
+  "officialName": "COMBETTES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 67,
+  "osm": [
+   {
+    "id": "way/226837873",
+    "name": "Combettes",
+    "level": "blue",
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3846",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Gollet",
+  "officialName": "GOLLET",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 13,
+  "osm": [
+   {
+    "id": "way/156813862",
+    "name": "Gollet",
+    "level": "blue",
+    "cost": 135,
+    "why": "nom"
+   },
+   {
+    "id": "way/263347886",
+    "name": "Gollet",
+    "level": "blue",
+    "cost": 141,
+    "why": "nom"
+   },
+   {
+    "id": "way/819532429",
+    "name": "Gollet",
+    "level": "blue",
+    "cost": 570,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3847",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Lutins",
+  "officialName": "LUTINS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/225831788",
+    "name": "Lutins",
+    "level": "blue",
+    "cost": 37,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3848",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Mont Blanc",
+  "officialName": "MONT BLANC",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 88,
+  "osm": [
+   {
+    "id": "way/1227846193",
+    "name": "Mont Blanc",
+    "level": "blue",
+    "cost": 44,
+    "why": "nom"
+   },
+   {
+    "id": "way/430166745",
+    "name": "Mont-Blanc",
+    "level": "blue",
+    "cost": 178,
+    "why": "nom"
+   },
+   {
+    "id": "way/1148321698",
+    "name": "Mont-Blanc",
+    "level": "blue",
+    "cost": 48,
+    "why": "nom"
+   },
+   {
+    "id": "way/971118307",
+    "name": "Mont-Blanc",
+    "level": "blue",
+    "cost": 42,
+    "why": "nom"
+   },
+   {
+    "id": "way/1264973744",
+    "name": null,
+    "level": "blue",
+    "cost": 405,
+    "why": "proximité"
+   },
+   {
+    "id": "way/970386254",
+    "name": null,
+    "level": "blue",
+    "cost": 407,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3850",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Traversee 1",
+  "officialName": "TRAVERSEE 1",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3851",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Arolles",
+  "officialName": "AROLLES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1148307729",
+    "name": "Arolles",
+    "level": "red",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/819539484",
+    "name": "Arolles",
+    "level": "red",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/430166742",
+    "name": "Arolles",
+    "level": "red",
+    "cost": 27,
+    "why": "nom"
+   },
+   {
+    "id": "way/819539483",
+    "name": "Arolles",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3852",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Cachette",
+  "officialName": "CACHETTE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/156819908",
+    "name": "Cachette",
+    "level": "red",
+    "cost": 35,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3853",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Clair Blanc",
+  "officialName": "CLAIR BLANC ",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/430912906",
+    "name": "Clair Blanc",
+    "level": "red",
+    "cost": 11,
+    "why": "nom"
+   },
+   {
+    "id": "way/367871542",
+    "name": "Clair Blanc",
+    "level": "red",
+    "cost": 33,
+    "why": "nom"
+   },
+   {
+    "id": "way/1267479437",
+    "name": null,
+    "level": "red",
+    "cost": 404,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3854",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Clocheret",
+  "officialName": "CLOCHERET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 92,
+  "osm": [
+   {
+    "id": "way/819153491",
+    "name": "Clocheret",
+    "level": "red",
+    "cost": 61,
+    "why": "nom"
+   },
+   {
+    "id": "way/819153493",
+    "name": "Clocheret",
+    "level": "red",
+    "cost": 25,
+    "why": "nom"
+   },
+   {
+    "id": "way/156816864",
+    "name": "Clocheret",
+    "level": "red",
+    "cost": 66,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3855",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Granges",
+  "officialName": "GRANGES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220758951",
+    "name": "Les Granges",
+    "level": "red",
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3859",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Fond Blanc",
+  "officialName": "FOND BLANC",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 86,
+  "osm": [
+   {
+    "id": "way/220721134",
+    "name": "Fond Blanc",
+    "level": "black",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1160764233",
+    "name": "Fond Blanc",
+    "level": "black",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/1544588709",
+    "name": "Fond Blanc",
+    "level": "blue",
+    "cost": 44,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3860",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Malgovert",
+  "officialName": "MALGOVERT",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 59,
+  "osm": [
+   {
+    "id": "way/1273544395",
+    "name": "Malgovert",
+    "level": "black",
+    "cost": 51,
+    "why": "nom"
+   },
+   {
+    "id": "way/682829745",
+    "name": "Malgovert",
+    "level": "black",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/682829747",
+    "name": "Malgovert",
+    "level": "black",
+    "cost": 131,
+    "why": "nom"
+   },
+   {
+    "id": "way/972045647",
+    "name": "Malgovert",
+    "level": "black",
+    "cost": 69,
+    "why": "nom"
+   },
+   {
+    "id": "way/1158361973",
+    "name": "Malgovert",
+    "level": "black",
+    "cost": 48,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3861",
+  "kind": "run",
+  "region": "arc1600",
+  "name": "Rouelles",
+  "officialName": "ROUELLES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/225831772",
+    "name": "Rouelles",
+    "level": "black",
+    "cost": 17,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3862",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Funiculaire",
+  "officialName": "FUNICULAIRE",
+  "level": null,
+  "liftType": "FUNICULAR",
+  "source": "official-georef",
+  "coverage": 14,
+  "osm": [
+   {
+    "id": "way/173434124",
+    "name": "Funiculaire 1",
+    "level": null,
+    "cost": 38,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3863",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Arpette",
+  "officialName": "ARPETTE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48229729",
+    "name": "Arpette",
+    "level": null,
+    "cost": 32,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3864",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Cachette",
+  "officialName": "CACHETTE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15220106",
+    "name": "Cachette",
+    "level": null,
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3865",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Mont Blanc",
+  "officialName": "MONT BLANC.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15220105",
+    "name": "Mont-Blanc",
+    "level": null,
+    "cost": 14,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3866",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Clocheret",
+  "officialName": "CLOCHERET.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/49802727",
+    "name": "Clocheret",
+    "level": null,
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3867",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Combettes",
+  "officialName": "COMBETTES.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/218622728",
+    "name": "Combettes",
+    "level": null,
+    "cost": 4,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3868",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Millerette",
+  "officialName": "MILLERETTE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220758954",
+    "name": "Millerette",
+    "level": null,
+    "cost": 4,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3869",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Snowpark",
+  "officialName": "SNOWPARK",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/49802717",
+    "name": "Snow Park",
+    "level": null,
+    "cost": 35,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3870",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Tommelet",
+  "officialName": "TOMMELET",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220450188",
+    "name": "Tommelet",
+    "level": null,
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3871",
+  "kind": "lift",
+  "region": "arc1600",
+  "name": "Vezaille",
+  "officialName": "VEZAILLE",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220758942",
+    "name": "Vezaille",
+    "level": null,
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3872",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "1ere Glisse 1800",
+  "officialName": "1ERE GLISSE 1800",
+  "level": "green",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3873",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "1ers Virages 1800",
+  "officialName": "1ERS VIRAGES 1800",
+  "level": "green",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3874",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Piste des Minis",
+  "officialName": "Piste des Minis",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 12,
+  "osm": [
+   {
+    "id": "way/1344121889",
+    "name": null,
+    "level": "green",
+    "cost": 454,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3875",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Arpette 2",
+  "officialName": "ARPETTE 2",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 0,
+  "osm": [
+   {
+    "id": "way/367871546",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 54,
+    "why": "nom"
+   },
+   {
+    "id": "way/367871548",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 84,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3876",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Arpette 3",
+  "officialName": "ARPETTE 3",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/769363521",
+    "name": null,
+    "level": "blue",
+    "cost": 410,
+    "why": "proximité"
+   },
+   {
+    "id": "way/367871539",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 55,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080304355",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 50,
+    "why": "nom"
+   },
+   {
+    "id": "way/226837862",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 49,
+    "why": "nom"
+   },
+   {
+    "id": "way/367871536",
+    "name": "Arpette",
+    "level": "blue",
+    "cost": 41,
+    "why": "nom"
+   },
+   {
+    "id": "way/1344121887",
+    "name": null,
+    "level": "blue",
+    "cost": 427,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3878",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Belvedere 2",
+  "officialName": "BELVEDERE 2",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 42,
+  "osm": [
+   {
+    "id": "way/430185493",
+    "name": null,
+    "level": null,
+    "cost": 411,
+    "why": "proximité"
+   },
+   {
+    "id": "way/156813860",
+    "name": null,
+    "level": "blue",
+    "cost": 405,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3879",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Chantel",
+  "officialName": "CHANTEL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1151213296",
+    "name": "Chantel",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/819361575",
+    "name": null,
+    "level": null,
+    "cost": 431,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213299",
+    "name": "Chantel",
+    "level": "blue",
+    "cost": 33,
+    "why": "nom"
+   },
+   {
+    "id": "way/156810422",
+    "name": "Chantel",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   },
+   {
+    "id": "way/1151213287",
+    "name": null,
+    "level": "blue",
+    "cost": 432,
+    "why": "proximité"
+   },
+   {
+    "id": "way/363932957",
+    "name": null,
+    "level": "blue",
+    "cost": 447,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213285",
+    "name": null,
+    "level": "blue",
+    "cost": 425,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213291",
+    "name": null,
+    "level": "blue",
+    "cost": 418,
+    "why": "proximité"
+   },
+   {
+    "id": "way/156814542",
+    "name": null,
+    "level": "blue",
+    "cost": 429,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213286",
+    "name": null,
+    "level": "blue",
+    "cost": 403,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3880",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Charmettoger",
+  "officialName": "CHARMETTOGER",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 67,
+  "osm": [
+   {
+    "id": "way/367871538",
+    "name": "Charmettoger",
+    "level": "blue",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/431040283",
+    "name": null,
+    "level": "blue",
+    "cost": 419,
+    "why": "proximité"
+   },
+   {
+    "id": "way/42838071",
+    "name": null,
+    "level": "blue",
+    "cost": 444,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1080732172",
+    "name": "Charmettoger",
+    "level": "blue",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/819162331",
+    "name": "Charmettoger",
+    "level": "blue",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/367871535",
+    "name": null,
+    "level": "blue",
+    "cost": 407,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1149651049",
+    "name": null,
+    "level": "blue",
+    "cost": 454,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3882",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "L'Alpage",
+  "officialName": "L'ALPAGE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 79,
+  "osm": [
+   {
+    "id": "way/970437415",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/77819463",
+    "name": null,
+    "level": null,
+    "cost": 407,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213293",
+    "name": null,
+    "level": "blue",
+    "cost": 432,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213288",
+    "name": null,
+    "level": "blue",
+    "cost": 440,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213292",
+    "name": null,
+    "level": "blue",
+    "cost": 411,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1148135793",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P71395",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Maitaz",
+  "officialName": "MAITAZ",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3883",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Traversee 2",
+  "officialName": "TRAVERSEE 2",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/819148799",
+    "name": "Traversée 2",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/1423221394",
+    "name": "Traversée 2",
+    "level": "blue",
+    "cost": 67,
+    "why": "nom"
+   },
+   {
+    "id": "way/77825102",
+    "name": "Traversée",
+    "level": "blue",
+    "cost": 105,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3885",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Carreley",
+  "officialName": "CARRELEY",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 97,
+  "osm": [
+   {
+    "id": "way/263347885",
+    "name": "Carreley",
+    "level": "red",
+    "cost": 24,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3886",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Col des Frettes",
+  "officialName": "COL DES FRETTES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/367871543",
+    "name": "Col des Frettes",
+    "level": "red",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/1421523864",
+    "name": "Col des Frettes",
+    "level": "red",
+    "cost": 89,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3887",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Froide Fontaine",
+  "officialName": "FROIDE FONTAINE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 93,
+  "osm": [
+   {
+    "id": "way/1267460825",
+    "name": "Froide Fontaine",
+    "level": "red",
+    "cost": 41,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3888",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Golf",
+  "officialName": "GOLF",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 83,
+  "osm": [
+   {
+    "id": "way/42838074",
+    "name": "Golf",
+    "level": "red",
+    "cost": 19,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3889",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Grand Renard",
+  "officialName": "GRAND RENARD",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/42838061",
+    "name": "Grand Renard",
+    "level": "red",
+    "cost": 239,
+    "why": "nom"
+   },
+   {
+    "id": "way/1267484595",
+    "name": null,
+    "level": "red",
+    "cost": 448,
+    "why": "proximité"
+   },
+   {
+    "id": "way/908521123",
+    "name": "Grand Renard",
+    "level": "red",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/1149732618",
+    "name": "Grand Renard",
+    "level": "red",
+    "cost": 22,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3881",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Grands Melezes",
+  "officialName": "GRANDS MELEZES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 91,
+  "osm": [
+   {
+    "id": "way/1080443414",
+    "name": "Grands Mélèzes",
+    "level": "blue",
+    "cost": 6,
+    "why": "nom"
+   },
+   {
+    "id": "way/1158640166",
+    "name": null,
+    "level": "red",
+    "cost": 434,
+    "why": "proximité"
+   },
+   {
+    "id": "way/367871537",
+    "name": "Grands Mélèzes",
+    "level": "blue",
+    "cost": 114,
+    "why": "nom"
+   },
+   {
+    "id": "way/49802720",
+    "name": "Grands Mélèzes",
+    "level": "red",
+    "cost": 38,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3890",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Les Coqs",
+  "officialName": "LES COQS",
+  "level": "red",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3891",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Petit Renard",
+  "officialName": "PETIT RENARD",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 67,
+  "osm": [
+   {
+    "id": "way/1149732617",
+    "name": "Petit Renard",
+    "level": "red",
+    "cost": 2,
+    "why": "nom"
+   },
+   {
+    "id": "way/227974226",
+    "name": "Petit Renard",
+    "level": "red",
+    "cost": 51,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3892",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Reches 1",
+  "officialName": "RECHES 1",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 82,
+  "osm": [
+   {
+    "id": "way/1312016993",
+    "name": "Rêches",
+    "level": "red",
+    "cost": 60,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3893",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Reches 2",
+  "officialName": "RECHES 2",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1080295475",
+    "name": null,
+    "level": "red",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/970386249",
+    "name": "Rêches",
+    "level": "red",
+    "cost": 39,
+    "why": "nom"
+   },
+   {
+    "id": "way/971113608",
+    "name": "Rêches",
+    "level": "red",
+    "cost": 54,
+    "why": "nom"
+   },
+   {
+    "id": "way/1152667580",
+    "name": "Rêches",
+    "level": "red",
+    "cost": 43,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3895",
+  "kind": "run",
+  "region": "arc1800",
+  "name": "Vagere",
+  "officialName": "VAGERE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 76,
+  "osm": [
+   {
+    "id": "way/367871534",
+    "name": "Vagère",
+    "level": "red",
+    "cost": 29,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3896",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Dahu",
+  "officialName": "DAHU",
+  "level": null,
+  "liftType": "TRAM",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/363932951",
+    "name": "Dahu",
+    "level": null,
+    "cost": 29,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3897",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Transarc 1",
+  "officialName": "TRANSARC 1",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1344604210",
+    "name": "Transarc I",
+    "level": null,
+    "cost": 35,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3898",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Transarc 2",
+  "officialName": "TRANSARC 2",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L3899",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Villards",
+  "officialName": "VILLARDS",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/324233050",
+    "name": "Villards",
+    "level": null,
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3900",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Carreley",
+  "officialName": "CARRELEY.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/363932952",
+    "name": "Carreley",
+    "level": null,
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3901",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Vagere",
+  "officialName": "VAGERE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 98,
+  "osm": [
+   {
+    "id": "way/15219739",
+    "name": "Vagère",
+    "level": null,
+    "cost": 32,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3902",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Charmettoger",
+  "officialName": "CHARMETTOGER.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/227971860",
+    "name": "Charmettoger",
+    "level": null,
+    "cost": 20,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3903",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "Jardin Alpin",
+  "officialName": "JARDIN ALPIN",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/227963406",
+    "name": "Jardin Alpin",
+    "level": null,
+    "cost": 14,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3905",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "1ere Glisse 1800",
+  "officialName": "1ere GLISSE 1800",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/931397061",
+    "name": "1ere glisse 1800",
+    "level": null,
+    "cost": 363,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3904",
+  "kind": "lift",
+  "region": "arc1800",
+  "name": "1ers Virages 1800",
+  "officialName": "1ers VIRAGES 1800",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/317191114",
+    "name": "1ers virages 1800",
+    "level": null,
+    "cost": 331,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3907",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "1ere Glisse 2000",
+  "officialName": "1ERE GLISSE 2000",
+  "level": "green",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3915",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "1ers Virages (Bas Kl)",
+  "officialName": "1ERS VIRAGES (BAS KL)",
+  "level": "green",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3911",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Chalets",
+  "officialName": "CHALETS",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 84,
+  "osm": [
+   {
+    "id": "way/220863532",
+    "name": "Chalets",
+    "level": "green",
+    "cost": 30,
+    "why": "nom"
+   },
+   {
+    "id": "way/583583820",
+    "name": "Chalets",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   },
+   {
+    "id": "relation/13797393",
+    "name": "Boucle de la retenue Collinaire des Adrets, Chalets",
+    "level": "blue",
+    "cost": 105,
+    "why": "nom"
+   },
+   {
+    "id": "relation/13797393",
+    "name": "Boucle de la retenue Collinaire des Adrets, Chalets",
+    "level": "blue",
+    "cost": 17,
+    "why": "nom"
+   },
+   {
+    "id": "way/583583821",
+    "name": "Chalets",
+    "level": "blue",
+    "cost": 25,
+    "why": "nom"
+   },
+   {
+    "id": "way/155877924",
+    "name": "Chalets",
+    "level": "blue",
+    "cost": 64,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080049570",
+    "name": "Chalets",
+    "level": "green",
+    "cost": 5,
+    "why": "nom"
+   },
+   {
+    "id": "way/508694375",
+    "name": null,
+    "level": "green",
+    "cost": 444,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819542775",
+    "name": "Chalets",
+    "level": "blue",
+    "cost": 180,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3923",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "St Jacques",
+  "officialName": "ST JACQUES",
+  "level": "green",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3910",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Bosse de la Flamme",
+  "officialName": "BOSSE DE LA FLAMME",
+  "level": "blue",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3912",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Col de la Chal",
+  "officialName": "COL DE LA CHAL",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 12,
+  "osm": [
+   {
+    "id": "relation/13772489",
+    "name": "Col de la Chal",
+    "level": "blue",
+    "cost": 283,
+    "why": "nom"
+   },
+   {
+    "id": "way/156257640",
+    "name": "Col de la Chal",
+    "level": "blue",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/236467915",
+    "name": "Col de la Chal",
+    "level": "blue",
+    "cost": 148,
+    "why": "nom"
+   },
+   {
+    "id": "way/156096003",
+    "name": "Col de la Chal",
+    "level": "blue",
+    "cost": 122,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3913",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Dents du Peigne",
+  "officialName": "DENTS DU PEIGNE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 70,
+  "osm": [
+   {
+    "id": "way/156096004",
+    "name": "Dents du Peigne",
+    "level": "blue",
+    "cost": 63,
+    "why": "nom"
+   },
+   {
+    "id": "way/156096005",
+    "name": null,
+    "level": "blue",
+    "cost": 419,
+    "why": "proximité"
+   },
+   {
+    "id": "way/42838051",
+    "name": null,
+    "level": "blue",
+    "cost": 419,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1080055018",
+    "name": "Dents du Peigne",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/1150711143",
+    "name": null,
+    "level": "blue",
+    "cost": 455,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3914",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Edelweiss",
+  "officialName": "EDELWEISS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 72,
+  "osm": [
+   {
+    "id": "way/972045672",
+    "name": null,
+    "level": "blue",
+    "cost": 411,
+    "why": "proximité"
+   },
+   {
+    "id": "way/583583799",
+    "name": "Edelweiss",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   },
+   {
+    "id": "way/970386248",
+    "name": "Edelweiss",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/583583811",
+    "name": "Edelweiss",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1344768059",
+    "name": null,
+    "level": "blue",
+    "cost": 441,
+    "why": "proximité"
+   },
+   {
+    "id": "way/583583801",
+    "name": "Edelweiss",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   },
+   {
+    "id": "way/819164859",
+    "name": "Edelweiss",
+    "level": "blue",
+    "cost": 22,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3916",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Lac des Combes",
+  "officialName": "LAC DES COMBES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1081323849",
+    "name": null,
+    "level": null,
+    "cost": 469,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1081323848",
+    "name": null,
+    "level": null,
+    "cost": 439,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3908",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Marais",
+  "officialName": "MARAIS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "relation/13797393",
+    "name": "Boucle de la retenue Collinaire des Adrets, Marais",
+    "level": "blue",
+    "cost": 187,
+    "why": "nom"
+   },
+   {
+    "id": "way/48830851",
+    "name": null,
+    "level": "blue",
+    "cost": 418,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3917",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Marmottes",
+  "officialName": "MARMOTTES",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/555744877",
+    "name": null,
+    "level": "blue",
+    "cost": 415,
+    "why": "proximité"
+   },
+   {
+    "id": "way/438166564",
+    "name": null,
+    "level": "blue",
+    "cost": 421,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1158735206",
+    "name": null,
+    "level": "blue",
+    "cost": 448,
+    "why": "proximité"
+   },
+   {
+    "id": "way/971778132",
+    "name": null,
+    "level": "blue",
+    "cost": 409,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819164862",
+    "name": "Marmottes",
+    "level": "blue",
+    "cost": 18,
+    "why": "nom"
+   },
+   {
+    "id": "way/156071900",
+    "name": null,
+    "level": "blue",
+    "cost": 434,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1157734514",
+    "name": null,
+    "level": "blue",
+    "cost": 421,
+    "why": "proximité"
+   },
+   {
+    "id": "way/220863530",
+    "name": "Marmottes",
+    "level": "blue",
+    "cost": 67,
+    "why": "nom"
+   },
+   {
+    "id": "way/156076319",
+    "name": null,
+    "level": "blue",
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819164861",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3918",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Piste À Stef",
+  "officialName": "PISTE À STEF",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 79,
+  "osm": [
+   {
+    "id": "way/1081323847",
+    "name": null,
+    "level": null,
+    "cost": 410,
+    "why": "proximité"
+   },
+   {
+    "id": "way/334484749",
+    "name": null,
+    "level": "blue",
+    "cost": 443,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1144432529",
+    "name": null,
+    "level": "blue",
+    "cost": 458,
+    "why": "proximité"
+   },
+   {
+    "id": "way/220863531",
+    "name": null,
+    "level": "blue",
+    "cost": 450,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3919",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Plan",
+  "officialName": "PLAN",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 66,
+  "osm": [
+   {
+    "id": "way/583583809",
+    "name": "Plan",
+    "level": "blue",
+    "cost": 29,
+    "why": "nom"
+   },
+   {
+    "id": "way/386763140",
+    "name": "Plan",
+    "level": "blue",
+    "cost": 132,
+    "why": "nom"
+   },
+   {
+    "id": "way/438166567",
+    "name": null,
+    "level": "blue",
+    "cost": 420,
+    "why": "proximité"
+   },
+   {
+    "id": "way/970166540",
+    "name": null,
+    "level": "blue",
+    "cost": 413,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213282",
+    "name": null,
+    "level": "blue",
+    "cost": 445,
+    "why": "proximité"
+   },
+   {
+    "id": "relation/13797393",
+    "name": "Boucle de la retenue Collinaire des Adrets, Plan",
+    "level": "blue",
+    "cost": 69,
+    "why": "nom"
+   },
+   {
+    "id": "relation/13797393",
+    "name": "Boucle de la retenue Collinaire des Adrets, Plan",
+    "level": "blue",
+    "cost": 27,
+    "why": "nom"
+   },
+   {
+    "id": "way/583583815",
+    "name": "Plan",
+    "level": "blue",
+    "cost": 93,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3920",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Plan des Eaux",
+  "officialName": "PLAN DES EAUX",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 57,
+  "osm": [
+   {
+    "id": "way/971777838",
+    "name": null,
+    "level": "blue",
+    "cost": 428,
+    "why": "proximité"
+   },
+   {
+    "id": "way/48230169",
+    "name": "Plan des Eaux",
+    "level": "blue",
+    "cost": 193,
+    "why": "nom"
+   },
+   {
+    "id": "way/1347377309",
+    "name": null,
+    "level": "blue",
+    "cost": 434,
+    "why": "proximité"
+   },
+   {
+    "id": "way/971777837",
+    "name": null,
+    "level": "blue",
+    "cost": 436,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1347377307",
+    "name": null,
+    "level": "blue",
+    "cost": 437,
+    "why": "proximité"
+   },
+   {
+    "id": "way/971777840",
+    "name": "Plan des Eaux",
+    "level": "blue",
+    "cost": 11,
+    "why": "nom"
+   },
+   {
+    "id": "way/155877929",
+    "name": null,
+    "level": "blue",
+    "cost": 418,
+    "why": "proximité"
+   },
+   {
+    "id": "way/971777841",
+    "name": "Plan des Eaux",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3921",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Plan Vert",
+  "officialName": "PLAN VERT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/367871550",
+    "name": "Plan-Vert",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1150433856",
+    "name": null,
+    "level": "blue",
+    "cost": 420,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3922",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Reservoir",
+  "officialName": "RESERVOIR",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48830855",
+    "name": "Réservoir",
+    "level": "blue",
+    "cost": 14,
+    "why": "nom"
+   },
+   {
+    "id": "way/819541902",
+    "name": "Réservoir",
+    "level": "blue",
+    "cost": 52,
+    "why": "nom"
+   },
+   {
+    "id": "way/156079441",
+    "name": null,
+    "level": "blue",
+    "cost": 433,
+    "why": "proximité"
+   },
+   {
+    "id": "way/156079435",
+    "name": "Réservoir",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081323850",
+    "name": null,
+    "level": null,
+    "cost": 417,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3924",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Vallee de l'Arc 1",
+  "officialName": "VALLEE DE L'ARC 1",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/970166538",
+    "name": "Vallée de l'Arc 1",
+    "level": "blue",
+    "cost": 50,
+    "why": "nom"
+   },
+   {
+    "id": "way/971778133",
+    "name": null,
+    "level": "blue",
+    "cost": 442,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819164863",
+    "name": "Vallée de l'Arc 1",
+    "level": "blue",
+    "cost": 32,
+    "why": "nom"
+   },
+   {
+    "id": "way/1148317816",
+    "name": "Vallée de l'Arc 1",
+    "level": "blue",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/971778134",
+    "name": null,
+    "level": "blue",
+    "cost": 431,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1251048971",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1246919973",
+    "name": null,
+    "level": "blue",
+    "cost": 420,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3925",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Vallee de l'Arc 2",
+  "officialName": "VALLEE DE L'ARC 2",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 91,
+  "osm": [
+   {
+    "id": "way/1080055030",
+    "name": "Vallée de l'Arc 2",
+    "level": "blue",
+    "cost": 177,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3926",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Vallee de l'Arc 3",
+  "officialName": "VALLEE DE L'ARC 3",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 48,
+  "osm": [
+   {
+    "id": "way/558838698",
+    "name": "Vallée de l'Arc 2",
+    "level": "blue",
+    "cost": 34,
+    "why": "nom"
+   },
+   {
+    "id": "way/438141189",
+    "name": "Vallée de l'Arc",
+    "level": "blue",
+    "cost": 20,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080055028",
+    "name": "Vallée de l'Arc 2",
+    "level": "blue",
+    "cost": 52,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3927",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Vallee de l'Arc 4",
+  "officialName": "VALLEE DE L'ARC 4",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 61,
+  "osm": [
+   {
+    "id": "way/819545401",
+    "name": "Vallée de l'Arc 3",
+    "level": "blue",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/819545402",
+    "name": "Vallée de l'Arc 3",
+    "level": "blue",
+    "cost": 60,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3928",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Arandelieres 1",
+  "officialName": "ARANDELIERES 1",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/160450184",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 62,
+    "why": "nom"
+   },
+   {
+    "id": "way/1422097987",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 261,
+    "why": "nom"
+   },
+   {
+    "id": "way/1422097986",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 370,
+    "why": "nom"
+   },
+   {
+    "id": "way/160404893",
+    "name": null,
+    "level": null,
+    "cost": 436,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3929",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Arandelieres 2",
+  "officialName": "ARANDELIERES 2",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 97,
+  "osm": [
+   {
+    "id": "way/1080299167",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 587,
+    "why": "nom"
+   },
+   {
+    "id": "way/160474268",
+    "name": null,
+    "level": null,
+    "cost": 412,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1080299162",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 26,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080299166",
+    "name": "Arandelières",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3931",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Grand Col",
+  "officialName": "GRAND COL",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 75,
+  "osm": [
+   {
+    "id": "way/1080299170",
+    "name": "Grand Col",
+    "level": "red",
+    "cost": 54,
+    "why": "nom"
+   },
+   {
+    "id": "way/1158635344",
+    "name": null,
+    "level": "red",
+    "cost": 435,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1484821620",
+    "name": "Grand Col",
+    "level": "red",
+    "cost": 118,
+    "why": "nom"
+   },
+   {
+    "id": "way/239779749",
+    "name": "Grand Col",
+    "level": "red",
+    "cost": 69,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080055987",
+    "name": "Grand Col",
+    "level": "red",
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3932",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Lac",
+  "officialName": "LAC",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 80,
+  "osm": [
+   {
+    "id": "way/1421522653",
+    "name": "Lac",
+    "level": "red",
+    "cost": 33,
+    "why": "nom"
+   },
+   {
+    "id": "way/1252364700",
+    "name": "Lac",
+    "level": "red",
+    "cost": 21,
+    "why": "nom"
+   },
+   {
+    "id": "way/1421522652",
+    "name": "Lac",
+    "level": "red",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080304356",
+    "name": "Lac",
+    "level": "red",
+    "cost": 31,
+    "why": "nom"
+   },
+   {
+    "id": "way/377283185",
+    "name": "Lac",
+    "level": "red",
+    "cost": 15,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3933",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Muguet",
+  "officialName": "MUGUET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 74,
+  "osm": [
+   {
+    "id": "way/49802721",
+    "name": "Muguet",
+    "level": "red",
+    "cost": 37,
+    "why": "nom"
+   },
+   {
+    "id": "way/710263084",
+    "name": "Muguet",
+    "level": "black",
+    "cost": 139,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3934",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Plagnettes",
+  "officialName": "PLAGNETTES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 54,
+  "osm": [
+   {
+    "id": "way/48229721",
+    "name": "Plagnettes",
+    "level": "red",
+    "cost": 71,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3935",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Secret",
+  "officialName": "SECRET",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/1423953719",
+    "name": "Secret",
+    "level": "red",
+    "cost": 86,
+    "why": "nom"
+   },
+   {
+    "id": "way/681212023",
+    "name": "Secret",
+    "level": "red",
+    "cost": 34,
+    "why": "nom"
+   },
+   {
+    "id": "way/971110913",
+    "name": "Secret",
+    "level": "red",
+    "cost": 35,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3936",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Teppes",
+  "officialName": "TEPPES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 7,
+  "osm": [
+   {
+    "id": "way/48230170",
+    "name": "Teppes",
+    "level": "red",
+    "cost": 113,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3937",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Tuffes",
+  "officialName": "TUFFES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 68,
+  "osm": [
+   {
+    "id": "way/226708644",
+    "name": "Tuffes",
+    "level": "red",
+    "cost": 53,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3938",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Aiguille Rouge",
+  "officialName": "AIGUILLE ROUGE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1344773912",
+    "name": "Aiguille Rouge",
+    "level": "black",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/225902424",
+    "name": "Aiguille Rouge",
+    "level": "black",
+    "cost": 45,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080299165",
+    "name": "Aiguille Rouge",
+    "level": "black",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/249184741",
+    "name": "Aiguille Rouge",
+    "level": "black",
+    "cost": 41,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3946",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Bois de l'Ours",
+  "officialName": "BOIS DE L'OURS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 28,
+  "osm": [
+   {
+    "id": "way/50118203",
+    "name": "Bois de l'Ours",
+    "level": "black",
+    "cost": 106,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3939",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Combes",
+  "officialName": "COMBES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/50118209",
+    "name": "Combes",
+    "level": "black",
+    "cost": 9,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3940",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Comborciere",
+  "officialName": "COMBORCIERE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 38,
+  "osm": [
+   {
+    "id": "way/1544588707",
+    "name": "Comborcière",
+    "level": "black",
+    "cost": 63,
+    "why": "nom"
+   },
+   {
+    "id": "way/241935033",
+    "name": "Comborcière",
+    "level": "black",
+    "cost": 142,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3941",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Cretes",
+  "officialName": "CRETES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 96,
+  "osm": [
+   {
+    "id": "way/1557581191",
+    "name": "Crêtes",
+    "level": "black",
+    "cost": 50,
+    "why": "nom"
+   },
+   {
+    "id": "way/220869858",
+    "name": "Crêtes",
+    "level": "black",
+    "cost": 76,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3942",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Dou de Homme",
+  "officialName": "DOU DE HOMME",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1150161332",
+    "name": "Dou de l'Homme",
+    "level": "black",
+    "cost": 41,
+    "why": "nom"
+   },
+   {
+    "id": "way/1557581190",
+    "name": "Dou de l'homme",
+    "level": "black",
+    "cost": 66,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3943",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Droset",
+  "officialName": "DROSET",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 87,
+  "osm": [
+   {
+    "id": "way/49802722",
+    "name": "Droset",
+    "level": "black",
+    "cost": 26,
+    "why": "nom"
+   },
+   {
+    "id": "way/819837101",
+    "name": "Droset",
+    "level": "black",
+    "cost": 48,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3944",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Génépi",
+  "officialName": "GÉNÉPI",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 59,
+  "osm": [
+   {
+    "id": "way/50118208",
+    "name": "Génépi",
+    "level": "black",
+    "cost": 62,
+    "why": "nom"
+   },
+   {
+    "id": "way/1031029851",
+    "name": "Génépi",
+    "level": "black",
+    "cost": 41,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3945",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Lanches",
+  "officialName": "LANCHES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 46,
+  "osm": [
+   {
+    "id": "way/48830858",
+    "name": "Lanches",
+    "level": "black",
+    "cost": 89,
+    "why": "nom"
+   },
+   {
+    "id": "way/48830858",
+    "name": "Lanches",
+    "level": "black",
+    "cost": 181,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3947",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Refuge",
+  "officialName": "REFUGE",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 0,
+  "osm": [
+   {
+    "id": "way/239779747",
+    "name": "Refuge",
+    "level": "black",
+    "cost": 105,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080055985",
+    "name": "Refuge",
+    "level": "black",
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3948",
+  "kind": "run",
+  "region": "arc2000",
+  "name": "Robert Blanc",
+  "officialName": "ROBERT BLANC",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 69,
+  "osm": [
+   {
+    "id": "way/249184743",
+    "name": "Robert Blanc",
+    "level": "black",
+    "cost": 76,
+    "why": "nom"
+   },
+   {
+    "id": "way/1557581189",
+    "name": "Robert Blanc",
+    "level": "black",
+    "cost": 59,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3949",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Aiguille Rouge",
+  "officialName": "AIGUILLE ROUGE..",
+  "level": null,
+  "liftType": "TRAM",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219868",
+    "name": "Aiguille Rouge",
+    "level": null,
+    "cost": 23,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3950",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Varet",
+  "officialName": "VARET",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219736",
+    "name": "Varet",
+    "level": null,
+    "cost": 3,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3952",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Arcabulle",
+  "officialName": "ARCABULLE",
+  "level": null,
+  "liftType": "DETACHABLE_BUBBLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219958",
+    "name": "Arcabulle",
+    "level": null,
+    "cost": 26,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3953",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Pre St Esprit",
+  "officialName": "PRE ST ESPRIT",
+  "level": null,
+  "liftType": "DETACHABLE_BUBBLE_CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": 4,
+  "osm": [
+   {
+    "id": "way/1158635340",
+    "name": null,
+    "level": null,
+    "cost": 463,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "L3954",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Bois de l'Ours",
+  "officialName": "BOIS DE L'OURS.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": 47,
+  "osm": [
+   {
+    "id": "way/15219957",
+    "name": "Bois de l'Ours",
+    "level": null,
+    "cost": 87,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3955",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Comborciere",
+  "officialName": "COMBORCIERE.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": 47,
+  "osm": [
+   {
+    "id": "way/48230175",
+    "name": "Comborcière",
+    "level": null,
+    "cost": 97,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3956",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Marmottes",
+  "officialName": "MARMOTTES.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219734",
+    "name": "Marmottes",
+    "level": null,
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3957",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Plagnettes",
+  "officialName": "PLAGNETTES.",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48229722",
+    "name": "Plagnettes",
+    "level": null,
+    "cost": 16,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3958",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Grand Col",
+  "officialName": "GRAND COL.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 64,
+  "osm": [
+   {
+    "id": "way/15219743",
+    "name": "Grand Col",
+    "level": null,
+    "cost": 62,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3959",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Lanchettes",
+  "officialName": "LANCHETTES",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48821038",
+    "name": "Lanchettes",
+    "level": null,
+    "cost": 11,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3960",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "St Jacques",
+  "officialName": "ST JACQUES.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "official-georef",
+  "coverage": 27,
+  "osm": [
+   {
+    "id": "way/1201464682",
+    "name": null,
+    "level": null,
+    "cost": 418,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "L3961",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Lac des Combes",
+  "officialName": "LAC DES COMBES",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/570474824",
+    "name": "Lac des Combes",
+    "level": null,
+    "cost": 37,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3962",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Rhodos",
+  "officialName": "RHODOS",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/155711856",
+    "name": "Rhodos",
+    "level": null,
+    "cost": 340,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3964",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Eldorador",
+  "officialName": "ELDORADOR.",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/155711859",
+    "name": "Eldorador",
+    "level": null,
+    "cost": 344,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3965",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Eterlou",
+  "officialName": "ETERLOU",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/155877923",
+    "name": "Éterlou",
+    "level": null,
+    "cost": 21,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3966",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Flamme Olympique",
+  "officialName": "FLAMME OLYMPIQUE",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": null,
+  "osm": [
+   {
+    "id": "way/220861154",
+    "name": "Flamme Olympique",
+    "level": null,
+    "cost": 337,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3963",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Plan Vert",
+  "officialName": "PLAN VERT.",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "osm",
+  "coverage": 50,
+  "osm": [
+   {
+    "id": "way/367871549",
+    "name": "Plan Vert",
+    "level": null,
+    "cost": 70,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3951",
+  "kind": "lift",
+  "region": "arc2000",
+  "name": "Cabriolet",
+  "officialName": "CABRIOLET",
+  "level": null,
+  "liftType": "CABRIOLET_GONDOLA",
+  "source": "osm",
+  "coverage": 92,
+  "osm": [
+   {
+    "id": "way/48830856",
+    "name": "Cabriolet",
+    "level": null,
+    "cost": 38,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P8679",
+  "kind": "run",
+  "region": "peisey",
+  "name": "1ere Glisse Vallandry",
+  "officialName": "1ERE GLISSE VALLANDRY",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 57,
+  "osm": [
+   {
+    "id": "way/1152407523",
+    "name": null,
+    "level": "green",
+    "cost": 432,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3787",
+  "kind": "run",
+  "region": "peisey",
+  "name": "1ers Virages Vallandry",
+  "officialName": "1ERS VIRAGES VALLANDRY",
+  "level": "green",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/819113268",
+    "name": null,
+    "level": "green",
+    "cost": 449,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1150711151",
+    "name": null,
+    "level": "green",
+    "cost": 402,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1150711150",
+    "name": null,
+    "level": "green",
+    "cost": 410,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1150711149",
+    "name": null,
+    "level": "green",
+    "cost": 423,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3786",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Cabri",
+  "officialName": "CABRI",
+  "level": "green",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 31,
+  "osm": [
+   {
+    "id": "way/769363520",
+    "name": null,
+    "level": "green",
+    "cost": 404,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3788",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Barmont",
+  "officialName": "BARMONT",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 60,
+  "osm": [
+   {
+    "id": "way/53224372",
+    "name": "Barmont, Accès Transarc",
+    "level": "blue",
+    "cost": 462,
+    "why": "nom"
+   },
+   {
+    "id": "way/1152667581",
+    "name": "Barmont",
+    "level": "blue",
+    "cost": 514,
+    "why": "nom"
+   },
+   {
+    "id": "way/53224372",
+    "name": "Barmont",
+    "level": "blue",
+    "cost": 416,
+    "why": "nom"
+   },
+   {
+    "id": "way/77821678",
+    "name": "Barmont",
+    "level": "blue",
+    "cost": 256,
+    "why": "nom"
+   },
+   {
+    "id": "way/819156171",
+    "name": "Barmont",
+    "level": "blue",
+    "cost": 10,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3789",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Belvedere 1",
+  "officialName": "BELVEDERE 1",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 96,
+  "osm": [
+   {
+    "id": "way/430933889",
+    "name": null,
+    "level": "blue",
+    "cost": 438,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819146854",
+    "name": "Belvédère",
+    "level": "blue",
+    "cost": 38,
+    "why": "nom"
+   },
+   {
+    "id": "relation/13797391",
+    "name": "Arc1800 vers ND des Vernettes, Belvédère",
+    "level": "blue",
+    "cost": 78,
+    "why": "nom"
+   },
+   {
+    "id": "way/126049344",
+    "name": null,
+    "level": null,
+    "cost": 409,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819148800",
+    "name": "Belvédère",
+    "level": "blue",
+    "cost": 41,
+    "why": "nom"
+   },
+   {
+    "id": "way/819146855",
+    "name": "Belvédère",
+    "level": "blue",
+    "cost": 54,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3790",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Foret 1",
+  "officialName": "FORET 1",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 47,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 72,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 47,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 123,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 31,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 46,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3791",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Foret 2",
+  "officialName": "FORET 2",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 85,
+  "osm": [
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 58,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt",
+    "level": "blue",
+    "cost": 73,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3792",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Grive",
+  "officialName": "GRIVE",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/49965052",
+    "name": null,
+    "level": "blue",
+    "cost": 431,
+    "why": "proximité"
+   },
+   {
+    "id": "way/42838056",
+    "name": "Grive",
+    "level": "blue",
+    "cost": 38,
+    "why": "nom"
+   },
+   {
+    "id": "way/156542690",
+    "name": null,
+    "level": "blue",
+    "cost": 464,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1046269422",
+    "name": null,
+    "level": "blue",
+    "cost": 440,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1464122715",
+    "name": null,
+    "level": "blue",
+    "cost": 442,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3793",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Maitaz",
+  "officialName": "MAITAZ",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1080443416",
+    "name": "Maïtaz",
+    "level": "blue",
+    "cost": 116,
+    "why": "nom"
+   },
+   {
+    "id": "way/819158562",
+    "name": "Maïtaz",
+    "level": "blue",
+    "cost": 29,
+    "why": "nom"
+   },
+   {
+    "id": "way/908460166",
+    "name": null,
+    "level": "blue",
+    "cost": 432,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1080447630",
+    "name": null,
+    "level": "blue",
+    "cost": 437,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1151213302",
+    "name": "Maïtaz",
+    "level": "blue",
+    "cost": 193,
+    "why": "nom"
+   },
+   {
+    "id": "way/1148133466",
+    "name": "Maïtaz",
+    "level": "blue",
+    "cost": 7,
+    "why": "nom"
+   },
+   {
+    "id": "way/819158564",
+    "name": "Maïtaz",
+    "level": "blue",
+    "cost": 14,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3794",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Parchey",
+  "officialName": "PARCHEY",
+  "level": "blue",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3795",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Plan Bois",
+  "officialName": "PLAN BOIS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/42838067",
+    "name": "Plan Bois",
+    "level": "blue",
+    "cost": 15,
+    "why": "nom"
+   },
+   {
+    "id": "way/430185446",
+    "name": "Plan Bois",
+    "level": "blue",
+    "cost": 77,
+    "why": "nom"
+   },
+   {
+    "id": "way/819156172",
+    "name": "Plan Bois",
+    "level": "blue",
+    "cost": 44,
+    "why": "nom"
+   },
+   {
+    "id": "way/430185446",
+    "name": "Plan Bois",
+    "level": "blue",
+    "cost": 62,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3796",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Poney",
+  "officialName": "PONEY",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "relation/13797391",
+    "name": "Arc1800 vers ND des Vernettes, Poney",
+    "level": "blue",
+    "cost": 5,
+    "why": "nom"
+   },
+   {
+    "id": "way/1200589653",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1544591447",
+    "name": null,
+    "level": "blue",
+    "cost": 422,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819142765",
+    "name": "Poney",
+    "level": "blue",
+    "cost": 291,
+    "why": "nom"
+   },
+   {
+    "id": "way/1030803014",
+    "name": "Poney",
+    "level": "blue",
+    "cost": 136,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3797",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Renard",
+  "officialName": "RENARD",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 86,
+  "osm": [
+   {
+    "id": "way/971113612",
+    "name": "Renard",
+    "level": "blue",
+    "cost": 31,
+    "why": "nom"
+   },
+   {
+    "id": "way/971113618",
+    "name": "Renard",
+    "level": "blue",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/1148319652",
+    "name": "Renard",
+    "level": "blue",
+    "cost": 76,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3798",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Rhodos",
+  "officialName": "RHODOS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/42838069",
+    "name": "Rhodos",
+    "level": "blue",
+    "cost": 13,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3799",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Traversee 3",
+  "officialName": "TRAVERSEE 3",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 23,
+  "osm": [
+   {
+    "id": "way/1460352760",
+    "name": null,
+    "level": "blue",
+    "cost": 423,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1148133457",
+    "name": null,
+    "level": "blue",
+    "cost": 401,
+    "why": "proximité"
+   },
+   {
+    "id": "way/1460352761",
+    "name": null,
+    "level": "blue",
+    "cost": 409,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3800",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Aigle",
+  "officialName": "AIGLE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/263348077",
+    "name": "Aigle",
+    "level": "red",
+    "cost": 41,
+    "why": "nom"
+   },
+   {
+    "id": "way/42838055",
+    "name": "Aigle",
+    "level": "red",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3801",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Belette",
+  "officialName": "BELETTE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1150711154",
+    "name": null,
+    "level": "red",
+    "cost": 442,
+    "why": "proximité"
+   },
+   {
+    "id": "way/380399722",
+    "name": "Belette",
+    "level": "red",
+    "cost": 8,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3802",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Combe",
+  "officialName": "COMBE",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 33,
+  "osm": [
+   {
+    "id": "way/820205620",
+    "name": null,
+    "level": "red",
+    "cost": 408,
+    "why": "proximité"
+   },
+   {
+    "id": "way/218231233",
+    "name": "Combe",
+    "level": "red",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/218231232",
+    "name": "Combe",
+    "level": "red",
+    "cost": 112,
+    "why": "nom"
+   },
+   {
+    "id": "way/819142764",
+    "name": "Combe",
+    "level": "red",
+    "cost": 73,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3803",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Morey",
+  "officialName": "MOREY",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 92,
+  "osm": [
+   {
+    "id": "way/50056813",
+    "name": "Morey",
+    "level": "red",
+    "cost": 12,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3804",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Myrtilles",
+  "officialName": "MYRTILLES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 98,
+  "osm": [
+   {
+    "id": "way/156782325",
+    "name": "Myrtilles, Plan Bois",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "relation/18017065",
+    "name": "La Forêt, Myrtilles",
+    "level": "blue",
+    "cost": 6,
+    "why": "nom"
+   },
+   {
+    "id": "way/156782325",
+    "name": "Myrtilles",
+    "level": "red",
+    "cost": 29,
+    "why": "nom"
+   },
+   {
+    "id": "way/156782325",
+    "name": "Myrtilles",
+    "level": "red",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/436944757",
+    "name": "Myrtilles",
+    "level": "red",
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3805",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Ours",
+  "officialName": "OURS",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 86,
+  "osm": [
+   {
+    "id": "way/1246822944",
+    "name": "Ours",
+    "level": "blue",
+    "cost": 34,
+    "why": "nom"
+   },
+   {
+    "id": "way/1246804714",
+    "name": "Ours",
+    "level": "red",
+    "cost": 13,
+    "why": "nom"
+   },
+   {
+    "id": "way/48064820",
+    "name": "Ours",
+    "level": "red",
+    "cost": 18,
+    "why": "nom"
+   },
+   {
+    "id": "way/156542685",
+    "name": "Ours",
+    "level": "red",
+    "cost": 32,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3806",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Ourson",
+  "officialName": "OURSON",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/50056821",
+    "name": null,
+    "level": "red",
+    "cost": 453,
+    "why": "proximité"
+   },
+   {
+    "id": "way/821729128",
+    "name": "Ourson",
+    "level": "red",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P9457",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Perdrix",
+  "officialName": "PERDRIX",
+  "level": "red",
+  "liftType": null,
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3808",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Bosses",
+  "officialName": "BOSSES",
+  "level": "black",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48067013",
+    "name": "Bosses",
+    "level": "black",
+    "cost": 18,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3809",
+  "kind": "run",
+  "region": "peisey",
+  "name": "Ecureuils",
+  "officialName": "ECUREUILS",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 58,
+  "osm": [
+   {
+    "id": "way/1080683191",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 117,
+    "why": "nom"
+   },
+   {
+    "id": "way/1544591445",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 68,
+    "why": "nom"
+   },
+   {
+    "id": "way/770747422",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1544590172",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/49802716",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 29,
+    "why": "nom"
+   },
+   {
+    "id": "way/1080295480",
+    "name": "La Forêt, Écureuils",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/1544590173",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 64,
+    "why": "nom"
+   },
+   {
+    "id": "way/49965054",
+    "name": "Écureuils",
+    "level": "black",
+    "cost": 31,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3810",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Televillage",
+  "officialName": "TELEVILLAGE",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/199575254",
+    "name": "Télévillage",
+    "level": null,
+    "cost": 46,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3814",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Vallandry",
+  "officialName": "VALLANDRY",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 84,
+  "osm": [
+   {
+    "id": "way/15219741",
+    "name": "Vallandry",
+    "level": null,
+    "cost": 42,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3811",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Derby",
+  "officialName": "DERBY",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219740",
+    "name": "Derby",
+    "level": null,
+    "cost": 31,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3812",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Grizzly",
+  "officialName": "GRIZZLY",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 77,
+  "osm": [
+   {
+    "id": "way/32337088",
+    "name": "Grizzly",
+    "level": null,
+    "cost": 50,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3813",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Peisey",
+  "officialName": "PEISEY",
+  "level": null,
+  "liftType": "DETACHABLE_CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219742",
+    "name": "Peisey",
+    "level": null,
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3815",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "2300",
+  "officialName": "2300",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/48064388",
+    "name": "2300",
+    "level": null,
+    "cost": 14,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3816",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Parchey",
+  "officialName": "PARCHEY",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/186247435",
+    "name": "Parchey",
+    "level": null,
+    "cost": 6,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3819",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "1er Virages",
+  "officialName": "1ER VIRAGES",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "L3817",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "Cabri",
+  "officialName": "CABRI.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/49802715",
+    "name": "Cabri",
+    "level": null,
+    "cost": 34,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L8681",
+  "kind": "lift",
+  "region": "peisey",
+  "name": "1ere Glisse",
+  "officialName": "1ERE GLISSE",
+  "level": null,
+  "liftType": "MAGIC_CARPET",
+  "source": "osm",
+  "coverage": 67,
+  "osm": [
+   {
+    "id": "way/1152407522",
+    "name": null,
+    "level": null,
+    "cost": 454,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P72050",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "1ere Glisse Villaroger",
+  "officialName": "1ERE GLISSE VILLAROGER",
+  "level": "green",
+  "liftType": null,
+  "source": "none",
+  "coverage": null,
+  "osm": []
+ },
+ {
+  "id": "P3967",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Les Lys",
+  "officialName": "LES LYS",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 70,
+  "osm": [
+   {
+    "id": "way/769363524",
+    "name": null,
+    "level": "blue",
+    "cost": 425,
+    "why": "proximité"
+   },
+   {
+    "id": "way/367872623",
+    "name": "Aiguille Rouge, Lys",
+    "level": "blue",
+    "cost": 20,
+    "why": "nom"
+   },
+   {
+    "id": "way/803838365",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 36,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081364955",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 23,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081364953",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 60,
+    "why": "nom"
+   },
+   {
+    "id": "way/1084248517",
+    "name": null,
+    "level": "blue",
+    "cost": 453,
+    "why": "proximité"
+   },
+   {
+    "id": "way/367872170",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 22,
+    "why": "nom"
+   },
+   {
+    "id": "way/1460509244",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 35,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081364952",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 24,
+    "why": "nom"
+   },
+   {
+    "id": "way/1460509242",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/128191318",
+    "name": null,
+    "level": "blue",
+    "cost": 420,
+    "why": "proximité"
+   },
+   {
+    "id": "way/971761839",
+    "name": "Lys",
+    "level": "blue",
+    "cost": 76,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3969",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Rhonaz",
+  "officialName": "RHONAZ",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 95,
+  "osm": [
+   {
+    "id": "way/971772426",
+    "name": null,
+    "level": "blue",
+    "cost": 429,
+    "why": "proximité"
+   },
+   {
+    "id": "way/819371479",
+    "name": "Rhonaz",
+    "level": "blue",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/1157734516",
+    "name": null,
+    "level": "blue",
+    "cost": 433,
+    "why": "proximité"
+   },
+   {
+    "id": "way/160459383",
+    "name": null,
+    "level": "blue",
+    "cost": 411,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3970",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Villaroger",
+  "officialName": "VILLAROGER",
+  "level": "blue",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/819371494",
+    "name": "Villaroger",
+    "level": "blue",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/819835132",
+    "name": "Villaroger",
+    "level": "blue",
+    "cost": 98,
+    "why": "nom"
+   },
+   {
+    "id": "way/1311507264",
+    "name": null,
+    "level": "blue",
+    "cost": 446,
+    "why": "proximité"
+   },
+   {
+    "id": "way/220712920",
+    "name": "Villaroger",
+    "level": "blue",
+    "cost": 172,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3971",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Aiguille Rouge",
+  "officialName": "AIGUILLE ROUGE.",
+  "level": "red",
+  "liftType": null,
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/156087137",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 12,
+    "why": "nom"
+   },
+   {
+    "id": "way/819371482",
+    "name": "Lys, Aiguille Rouge",
+    "level": "red",
+    "cost": 19,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081364950",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 301,
+    "why": "nom"
+   },
+   {
+    "id": "way/1081364951",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 190,
+    "why": "nom"
+   },
+   {
+    "id": "way/819545406",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 56,
+    "why": "nom"
+   },
+   {
+    "id": "way/819371481",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/367872174",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 28,
+    "why": "nom"
+   },
+   {
+    "id": "way/48830853",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 2,
+    "why": "nom"
+   },
+   {
+    "id": "way/803838368",
+    "name": "Aiguille Rouge",
+    "level": "black",
+    "cost": 16,
+    "why": "nom"
+   },
+   {
+    "id": "way/819545404",
+    "name": "Aiguille Rouge",
+    "level": "red",
+    "cost": 39,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "P3972",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Sollieres",
+  "officialName": "SOLLIERES",
+  "level": "red",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 52,
+  "osm": [
+   {
+    "id": "way/249185635",
+    "name": "Sollières",
+    "level": "red",
+    "cost": 101,
+    "why": "nom"
+   },
+   {
+    "id": "way/126049348",
+    "name": "Sollières",
+    "level": "red",
+    "cost": 29,
+    "why": "nom"
+   },
+   {
+    "id": "way/1550315510",
+    "name": null,
+    "level": "red",
+    "cost": 467,
+    "why": "proximité"
+   }
+  ]
+ },
+ {
+  "id": "P3974",
+  "kind": "run",
+  "region": "villaroger",
+  "name": "Solliet",
+  "officialName": "SOLLIET",
+  "level": "black",
+  "liftType": null,
+  "source": "osm+official-georef",
+  "coverage": 63,
+  "osm": [
+   {
+    "id": "way/50118213",
+    "name": "Solliet",
+    "level": "black",
+    "cost": 31,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L72014",
+  "kind": "lift",
+  "region": "villaroger",
+  "name": "Villaroger",
+  "officialName": "VILLAROGER.",
+  "level": null,
+  "liftType": "GONDOLA",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/1372011632",
+    "name": "Villaroger",
+    "level": null,
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3975",
+  "kind": "lift",
+  "region": "villaroger",
+  "name": "Droset",
+  "officialName": "DROSET.",
+  "level": null,
+  "liftType": "CHAIRLIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/15219674",
+    "name": "Droset",
+    "level": null,
+    "cost": 7,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3978",
+  "kind": "lift",
+  "region": "villaroger",
+  "name": "Rhonaz",
+  "officialName": "RHONAZ.",
+  "level": null,
+  "liftType": "SURFACE_LIFT",
+  "source": "osm",
+  "coverage": 100,
+  "osm": [
+   {
+    "id": "way/220712919",
+    "name": "Rhonaz",
+    "level": null,
+    "cost": 25,
+    "why": "nom"
+   }
+  ]
+ },
+ {
+  "id": "L3979",
+  "kind": "lift",
+  "region": "villaroger",
+  "name": "Azure",
+  "officialName": "AZURE",
+  "level": null,
+  "liftType": "ROPE_TOW",
+  "source": "official-georef",
+  "coverage": null,
+  "osm": []
+ }
+]
