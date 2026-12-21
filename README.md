@@ -38,7 +38,7 @@ npm test           # tests (dont totaux officiels et itinéraires)
 npm run build && npx cap sync android   # APK : voir .github/workflows/android.yml
 ```
 
-**Signature de l'APK** : la clé n'est pas dans le dépôt. La CI la lit dans les secrets GitHub `ANDROID_KEYSTORE_B64` (fichier `.keystore` encodé en base64) et `ANDROID_KEYSTORE_PASSWORD`. En local, poser le fichier dans `android/app/arcs2k26.keystore` et exporter `ANDROID_KEYSTORE_PASSWORD`.
+**Signature de l'APK** : la clé est dans le dépôt uniquement sous forme chiffrée (`android/app/arcs2k26.keystore.enc`, AES-256 + PBKDF2). La CI la déchiffre avec le secret GitHub `ANDROID_KEYSTORE_KEY` (mot de passe aléatoire de 32 caractères) et lit `ANDROID_KEYSTORE_PASSWORD`. En local : `openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -in android/app/arcs2k26.keystore.enc -out android/app/arcs2k26.keystore` puis exporter `ANDROID_KEYSTORE_PASSWORD`.
 
 Carte : © contributeurs OpenStreetMap (ODbL), via OpenSkiMap. Relief : Terrarium / AWS Open Data.
 

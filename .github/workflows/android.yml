@@ -24,16 +24,24 @@ jobs:
       - run: npx cap sync android
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
-      - name: Clé de signature (secret)
+      - name: Clé de signature
+        env:
+          KS_KEY: ${{ secrets.ANDROID_KEYSTORE_KEY }}
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
         run: |
-          if [ -z "${{ secrets.ANDROID_KEYSTORE_B64 }}" ]; then echo "::error::Secret ANDROID_KEYSTORE_B64 manquant (voir README)"; exit 1; fi
-          # tolère espaces / retours à la ligne ajoutés au copier-coller (téléphone)
-          CLEAN=$(printf '%s' "${{ secrets.ANDROID_KEYSTORE_B64 }}" | tr -cd 'A-Za-z0-9+/=')
-          # diagnostic sans révéler la clé : longueur attendue 3516 caractères
-          echo "Longueur du secret nettoyé : ${#CLEAN} caractères (attendu : 3516)"
-          printf '%s' "$CLEAN" | base64 -d > "$RUNNER_TEMP/arcs2k26.keystore" || { echo "::error::ANDROID_KEYSTORE_B64 illisible (${#CLEAN} caractères au lieu de 3516) : recolle le texte complet"; exit 1; }
+          OUT="$RUNNER_TEMP/arcs2k26.keystore"
+          if [ -n "$KS_KEY" ]; then
+            # clé chiffrée (AES-256, PBKDF2) dans le dépôt, mot de passe de 32 caractères en secret
+            printf '%s' "$KS_KEY" | tr -d ' \r\n\t' > "$RUNNER_TEMP/pass"
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 300000 -in android/app/arcs2k26.keystore.enc -out "$OUT" -pass file:"$RUNNER_TEMP/pass" || { echo "::error::ANDROID_KEYSTORE_KEY incorrect : recolle le mot de passe de 32 caractères"; exit 1; }
+            rm -f "$RUNNER_TEMP/pass"
+          elif [ -n "$KS_B64" ]; then
+            printf '%s' "$KS_B64" | tr -cd 'A-Za-z0-9+/=' | base64 -d > "$OUT" || { echo "::error::ANDROID_KEYSTORE_B64 illisible"; exit 1; }
+          else
+            echo "::error::Secret ANDROID_KEYSTORE_KEY manquant (voir README)"; exit 1
+          fi
           # empreinte de la clé attendue (même clé qu'avant : mises à jour par-dessus l'ancienne version)
-          echo "b69381e2dc2d9a440059b37814be281632c6337522e9cf9524bdee629042953e  $RUNNER_TEMP/arcs2k26.keystore" | sha256sum -c - || { echo "::error::Clé de signature différente de celle attendue : recolle ANDROID_KEYSTORE_B64"; exit 1; }
+          echo "b69381e2dc2d9a440059b37814be281632c6337522e9cf9524bdee629042953e  $OUT" | sha256sum -c - || { echo "::error::Clé de signature différente de celle attendue"; exit 1; }
       - name: Gradle assembleRelease
         working-directory: android
         env:
